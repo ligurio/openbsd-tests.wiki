@@ -1,0 +1,1 @@
+This page describe [OpenBSD specific functionality](http://www.openbsd.org/innovations.html) covered by regress tests in base.
