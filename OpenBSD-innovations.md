@@ -1,6 +1,12 @@
 This page describe [OpenBSD specific functionality](http://www.openbsd.org/innovations.html) covered by regress tests in base.
 
 
+| Programs and subsystems | Regression tests    |
+|-------------------------|:-------------------:|
+| ypbind(8), ypset(8), ypcat(1), ypmatch(1), ypwhich(1)          |
+| ...                     |
+| FIXME                   |
+
 
 
 | Functions              | Regression tests    |
