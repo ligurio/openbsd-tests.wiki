@@ -1,1 +1,21 @@
-* add 'kern.version', 'hw.machine' to report
+* add to a test report:
+- ```kern.version```
+- ```hw.machine```
+- ```hw.vendor```
+- ```hw.product```
+- ```hw.version```
+- ```hw.machine```
+- ```hw_cpus_vendor```
+- ```hw.ncpu```
+- ```hw_cpus_cores```
+- ```hw.physmem```
+- ```hw_swap_size```
+- ```hw_cpus_mhz```
+- ```machdep.cpuvendor```
+- ```hw.model```
+- ```hw.cpuspeed```
+- ```kern.ostype```
+- ```kern.osrelease```
+- ```kern.version```
+- ```kern.hostname```
+- ```hw.machine```
