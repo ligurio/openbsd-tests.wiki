@@ -1,10 +1,19 @@
 ### Requirements for a new test
 
-- it should be not a generic tests but test for an OpenBSD specific functionality (see http://www.openbsd.org/innovations.html)
-- there is no intersection with tests from [regress tests](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
+- it would be better to make a test for an [OpenBSD specific functionality](http://www.openbsd.org/innovations.html) and not a generic test
+- please review existed tests in [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/) and avoid duplication
 - it would be better to make an independent test instead of making a wrapper for a 3rd party tests from OpenBSD ports
 
 ### Ideas for a new test
 
 - analyze interesting cases in [bugs@](http://marc.info/?l=openbsd-bugs&r=1&w=2) and add them to regression
 - analyze [upcoming functionality](http://www.openbsd.org/plus.html) and make tests for it
+- review latest results of code coverage and make tests for uncovered things
+- take a look a this list:
+  - https://github.com/ligurio/openbsd-tests/tree/master/fuse
+  - https://github.com/ligurio/openbsd-tests/blob/master/memtester/Makefile
+  - https://github.com/OpenSMTPD/smtpscript
+  - http://ports.su/www/slowhttptest
+  - https://github.com/nccgroup/umap2
+  - https://github.com/nccgroup/TriforceOpenBSDFuzzer
+  - ACPI testing
