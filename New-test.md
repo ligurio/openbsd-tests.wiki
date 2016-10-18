@@ -10,6 +10,7 @@
 - analyze [upcoming functionality](http://www.openbsd.org/plus.html) and make tests for it
 - review [errata](https://www.openbsd.org/errata.html) and make a tests for weak parts of OpenBSD
 - review latest results of code coverage and make tests for uncovered things
+- review OpenBSD code churn rate and detect the most often updated components 
 - take a look a this list:
   - https://github.com/ligurio/openbsd-tests/tree/master/fuse
   - https://github.com/ligurio/openbsd-tests/blob/master/memtester/Makefile
