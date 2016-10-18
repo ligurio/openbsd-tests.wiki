@@ -2,7 +2,7 @@
 
 - it would be better to make a test for an [OpenBSD specific functionality](http://www.openbsd.org/innovations.html) and not a generic test
 - please review existed tests in [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/) and avoid duplication
-- it would be better to make an independent test instead of making a wrapper for a 3rd party tests from OpenBSD ports
+- it would be better to make an independent test instead of making a wrapper for a [3rd party tests from OpenBSD ports](https://github.com/ligurio/openbsd-tests/wiki/3rd-party-opensource-tests)
 
 ### Ideas for a new test
 
