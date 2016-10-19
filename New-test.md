@@ -9,7 +9,7 @@
 - analyze interesting cases in [bugs@](http://marc.info/?l=openbsd-bugs&r=1&w=2) and add them to regression
 - analyze [upcoming functionality](http://www.openbsd.org/plus.html) and make tests for it
 - review [errata](https://www.openbsd.org/errata.html) and make a tests for weak parts of OpenBSD
-- review latest results of code coverage and make tests for uncovered things
+- review latest results of code coverage and make tests for uncovered things (see [LibreSSL](http://www.opencoverage.net/libressl/index_html/index.html), [OpenSSH](http://www.opencoverage.net/openssh/index_html/index.html))
 - review OpenBSD code churn rate and detect the most often updated components 
 - take a look a this list:
   - https://github.com/ligurio/openbsd-tests/tree/master/fuse
