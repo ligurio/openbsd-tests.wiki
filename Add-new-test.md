@@ -12,8 +12,7 @@
 - review latest results of code coverage and make tests for uncovered things (see [LibreSSL](http://www.opencoverage.net/libressl/index_html/index.html), [OpenSSH](http://www.opencoverage.net/openssh/index_html/index.html))
 - review OpenBSD code churn rate and detect the most often updated components 
 - take a look a this list:
-  - https://github.com/ligurio/openbsd-tests/tree/master/fuse
-  - https://github.com/ligurio/openbsd-tests/blob/master/memtester/Makefile
+  - fusexmp.c
   - https://github.com/OpenSMTPD/smtpscript
   - http://ports.su/www/slowhttptest
   - https://github.com/nccgroup/umap2
