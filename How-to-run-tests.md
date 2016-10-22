@@ -1,8 +1,12 @@
 ### Setup an environment
 
-- requirements from http://www.openbsd.org/report.html
+- ```sysctl ddb.console=1```
+- ```sysctl ddb.panic=1```
+- ```sysctl ddb.log=1```
 - ```ulimit -u```
-- attach serial console
-- install required test dependencies
-- Power Distribution Unit in case of running tests on a bare metal
-- add SSH keys to the SUT
+- [setup a serial console](https://www.openbsd.org/faq/faq7.html#SerCon)
+
+### Run tests
+
+- git clone XXX
+- ...
