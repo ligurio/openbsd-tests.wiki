@@ -19,3 +19,4 @@
 - ```kern.version```
 - ```kern.hostname```
 - ```hw.machine```
+* measure code coverage ([FreeBSD](https://bronevichok.ru/trash/gcov.diff), [Linux kernel](http://ltp.cvs.sourceforge.net/viewvc/ltp/utils/analysis/gcov-kernel/linux-2.4.21-gcov.patch?revision=1.1&view=markup))
