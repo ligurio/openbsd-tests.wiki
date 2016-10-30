@@ -1,22 +1,7 @@
 * add to a test report:
-- ```kern.version```
-- ```hw.machine```
-- ```hw.vendor```
-- ```hw.product```
-- ```hw.version```
-- ```hw.machine```
-- ```hw_cpus_vendor```
-- ```hw.ncpu```
-- ```hw_cpus_cores```
-- ```hw.physmem```
-- ```hw_swap_size```
-- ```hw_cpus_mhz```
-- ```machdep.cpuvendor```
-- ```hw.model```
-- ```hw.cpuspeed```
-- ```kern.ostype```
-- ```kern.osrelease```
-- ```kern.version```
-- ```kern.hostname```
-- ```hw.machine```
 * measure code coverage ([FreeBSD](https://bronevichok.ru/trash/gcov.diff), [Linux kernel](http://ltp.cvs.sourceforge.net/viewvc/ltp/utils/analysis/gcov-kernel/linux-2.4.21-gcov.patch?revision=1.1&view=markup))
+* fuzz configs (sshd -t -f  /etc/ssh/sshd_config)
+* fuzz libexpat with [xmlfuzzer](http://komar.bitcheese.net/en/code/xmlfuzzer)
+* take a look on kvm-units and make unit tests for vmd
+* block device with fault-injection
+* fault-injection of ntpd with libfaketime
