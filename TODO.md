@@ -6,3 +6,8 @@
 * [ ] take a look on kvm-units and make unit tests for vmd
 * [ ] block device with fault-injection
 * [ ] fault-injection of ntpd with libfaketime
+* [ ] fusexmp.c
+* [ ] https://github.com/OpenSMTPD/smtpscript
+* [ ] http://ports.su/www/slowhttptest
+* [ ] https://github.com/nccgroup/umap2
+* [ ] https://github.com/nccgroup/TriforceOpenBSDFuzzer
