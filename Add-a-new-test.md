@@ -8,7 +8,7 @@
 - analyze a list of the [OpenBSD specific functionality](http://www.openbsd.org/innovations.html) and focus on these components instead of widespread things
 - analyze interesting cases in [bugs@](http://marc.info/?l=openbsd-bugs&r=1&w=2) and add them to regression
 - analyze upcoming functionality and make tests for it
- * http://www.openbsd.org/plus.html
+ * https://www.openbsd.org/plus.html
  * https://www.openbsd.org/faq/current.html
  * http://ftp.openbsd.org/pub/OpenBSD/`uname -r`/Changelogs/
 - review [errata](https://www.openbsd.org/errata.html) and make a tests for weak parts of OpenBSD
