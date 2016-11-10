@@ -11,3 +11,4 @@
 * [ ] http://ports.su/www/slowhttptest
 * [ ] https://github.com/nccgroup/umap2
 * [ ] https://github.com/nccgroup/TriforceOpenBSDFuzzer
+* [ ] kemufuzzer
