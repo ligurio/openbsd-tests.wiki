@@ -1,3 +1,4 @@
+https://www.openbsd.org/errata.html
 
 | Release                                          | Subsystems/Components       |
 |--------------------------------------------------|-----------------------------|
