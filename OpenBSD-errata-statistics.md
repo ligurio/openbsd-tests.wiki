@@ -1,5 +1,5 @@
 arch
-
+```
 2.1 - 11
 2.2 - 0
 2.3 - 2
@@ -40,6 +40,7 @@ arch
 5.8 - 0
 5.9 - 0
 6.0 - 0
+```
 
 ### 2.2 [patches](https://www.openbsd.org/errata22.html)
 
