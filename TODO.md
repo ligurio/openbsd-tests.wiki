@@ -1,7 +1,6 @@
 * [x] add information about environment to a test report
 * [x] tests with fuzzing sysctl keys
 * [ ] measure code coverage
-* [ ] fuzz configs (sshd -t -f  /etc/ssh/sshd_config)
 * [ ] fuzz libexpat with [xmlfuzzer](http://komar.bitcheese.net/en/code/xmlfuzzer)
 * [ ] take a look on kvm-units and make unit tests for vmd
 * [ ] block device with fault-injection
@@ -11,4 +10,4 @@
 * [ ] http://ports.su/www/slowhttptest
 * [ ] https://github.com/nccgroup/umap2
 * [ ] https://github.com/nccgroup/TriforceOpenBSDFuzzer
-* [ ] kemufuzzer
+* [ ] [kemufuzzer](https://github.com/jrmuizel/kemufuzzer)
