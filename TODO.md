@@ -2,7 +2,7 @@
 * [x] tests with fuzzing sysctl keys
 * [ ] measure code coverage
 * [ ] fuzz libexpat with [xmlfuzzer](http://komar.bitcheese.net/en/code/xmlfuzzer)
-* [ ] take a look on kvm-units and make unit tests for vmd
+* [ ] [kvm-units](http://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf)
 * [ ] block device with fault-injection
 * [ ] fault-injection of ntpd with libfaketime
 * [ ] fusexmp.c
