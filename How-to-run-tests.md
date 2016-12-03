@@ -9,6 +9,8 @@
 - ```sysctl ddb.log=1```
 - ```ulimit -u```
 
+or make these actions automatically with Ansible [playbook](https://github.com/ligurio/openbsd-cookbooks/blob/master/prepenv.yml)
+
 ### Run tests
 
 - git clone XXX
