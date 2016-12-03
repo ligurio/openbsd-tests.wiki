@@ -1,6 +1,6 @@
 ### Userspace
 
-- add options to the /etc/mk.conf:
+- add configuration parameters:
 ```
 $ cat << EOF > /etc/mk.conf
 .if defined(COVERAGE)
