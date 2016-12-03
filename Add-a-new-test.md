@@ -13,5 +13,5 @@
  * https://www.openbsd.org/faq/current.html
  * http://ftp.openbsd.org/pub/OpenBSD/`uname -r`/Changelogs/
 - review [errata](https://www.openbsd.org/errata.html) and make a tests for weak parts of OpenBSD
-- review latest results of code coverage and make tests for uncovered things (see [LibreSSL](http://www.opencoverage.net/libressl/index_html/index.html), [OpenSSH](http://www.opencoverage.net/openssh/index_html/index.html))
+- review latest results of code coverage and make tests for uncovered things (see https://github.com/ligurio/openbsd-tests/wiki/Code-coverage)
 - review OpenBSD code churn rate and make tests for the most often updated components
