@@ -1,6 +1,6 @@
 ### Userspace
 
-- add configuration parameters:
+- Add configuration parameters:
 ```
 $ cat << EOF > /etc/mk.conf
 .if defined(COVERAGE)
@@ -12,7 +12,7 @@ LIBS+= -lgcov
 .endif
 .endif
 ```
-- Since version 5.9 OpenBSD includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data.
+- Since version 5.9 OpenBSD includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data. You will get SIGABRT in testing program on attempt to run tests with it:
 ```
 Testing suffix "/usr/bin/gcc" "xx"
 ===> bc
@@ -29,14 +29,14 @@ tee(79812): syscall 5 "rpath"
 Abort trap (core dumped)
 #
 ```
-
-- follow steps [release(8)](http://man.openbsd.org/release) and build OpenBSD userspace. One note: don't do 'make obj' to place obj files in the same directory where sources:
+- To avoid this we need to add promise **wpath** to each program where it absent.
+- Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place.
 ```
 make COVERAGE=1 build
 make install
 make regress
 ```
-- install [gcovr](http://gcovr.com/) and gather coverage information to a single report:
+- Install [gcovr](http://gcovr.com/) and gather coverage information to a single report:
 ```gcovr --html --html-details -o coverage.html -v -g -k -r .```
 
 * [LibreSSL](http://www.opencoverage.net/libressl/index_html/index.html)
