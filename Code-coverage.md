@@ -13,7 +13,11 @@ LIBS+= -lgcov
 .endif
 ```
 - follow steps [release(8)](http://man.openbsd.org/release) and build OpenBSD userspace. One note: don't do 'make obj' to place obj files in the same directory where sources:
-```make COVERAGE=1 build```
+```
+make COVERAGE=1 build
+make install
+make regress
+```
 - install [gcovr](http://gcovr.com/) and gather coverage information to a single report:
 ```gcovr --html --html-details -o coverage.html -v -g -k -r .```
 
