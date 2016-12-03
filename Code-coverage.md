@@ -30,6 +30,9 @@ Abort trap (core dumped)
 #
 ```
 - To avoid this we need to add promise **wpath** to each program where it absent.
+```
+# find . -name "*.c" | while read i; do addpromise.py $i; done
+```
 - Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place.
 ```
 make COVERAGE=1 build
