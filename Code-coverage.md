@@ -41,7 +41,7 @@ make regress
 make -c usr.sbin/ssh/unittests
 make -c gnu/gcc/testsuite
 ```
-- Install [gcovr](http://gcovr.com/) and gather coverage information to a single report:
+- Now we are ready to gather code coverage information to the report. I found [gcovr](http://gcovr.com/) more useful than standard lcov utility. You can install it using pip. Then execute with following options:
 ```
 gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root /usr/src/usr.bin/ .
 ```
