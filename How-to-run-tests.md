@@ -32,4 +32,7 @@ or automatically using Ansible [playbook](https://github.com/ligurio/openbsd-coo
 
 - pip install pytest-html
 - git clone https://github.com/ligurio/openbsd-tests/
-- pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=report-`date +%Y-%m-%d`.xml --failed-first
+- run tests:
+```
+pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=report-`date +%Y-%m-%d`.xml --failed-first
+```
