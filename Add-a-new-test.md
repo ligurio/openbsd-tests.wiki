@@ -6,7 +6,10 @@
 ### Ideas for a new test
 
 - analyze a list of the [OpenBSD specific functionality](http://www.openbsd.org/innovations.html) and focus on these components instead of widespread things
-- make a focus on applications where set SUID bit
+- make a focus on applications where set SUID bit:
+```
+find / -user root -perm -4000 -print
+```
 - analyze interesting cases in [bugs@](http://marc.info/?l=openbsd-bugs&r=1&w=2) and add them to regression
 - analyze upcoming functionality and make tests for it:
  * https://www.openbsd.org/plus.html
