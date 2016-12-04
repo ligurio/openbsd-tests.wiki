@@ -1,4 +1,4 @@
-#### Patches per arch
+#### Total number of patches per arch
 
 ```
 2.1 - 11
