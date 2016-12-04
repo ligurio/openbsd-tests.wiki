@@ -42,7 +42,9 @@ make -c usr.sbin/ssh/unittests
 make -c gnu/gcc/testsuite
 ```
 - Install [gcovr](http://gcovr.com/) and gather coverage information to a single report:
-```gcovr --html --html-details -o coverage.html -v -g -k -r .```
+```
+gcovr  --html --html-details --output=coverage.html --verbose --keep --print-summary  -r /usr/src/usr.bin/ .
+```
 
 * [LibreSSL](http://www.opencoverage.net/libressl/index_html/index.html)
 * [OpenSSH](http://www.opencoverage.net/openssh/index_html/index.html)
