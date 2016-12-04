@@ -38,6 +38,8 @@ Abort trap (core dumped)
 make COVERAGE=1 build
 make install
 make regress
+make -c usr.sbin/ssh/unittests
+make -c gnu/gcc/testsuite
 ```
 - Install [gcovr](http://gcovr.com/) and gather coverage information to a single report:
 ```gcovr --html --html-details -o coverage.html -v -g -k -r .```
