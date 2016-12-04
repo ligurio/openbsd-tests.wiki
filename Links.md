@@ -10,4 +10,4 @@
   * [tools/regression](https://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/tools/regression)
 - OpenBSD
   * [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
-  * Alexander Bluhm (bluhm@): [Continuous Integration](http://bluhm.genua.de/regress/results/regress.html) and performance: [PF routing](http://bluhm.genua.de/hpf/results/gs700_obsd_routing.html), [PF proxy](http://bluhm.genua.de/hpf/results/gs700_obsd_proxy.html) and [IPsec](http://bluhm.genua.de/hpf/results/gs700_obsd_ipsec.html) tests
+  * Continuous Integration by Alexander Bluhm (bluhm@): [functional](http://bluhm.genua.de/regress/results/regress.html) and performance tests: [PF routing](http://bluhm.genua.de/hpf/results/gs700_obsd_routing.html), [PF proxy](http://bluhm.genua.de/hpf/results/gs700_obsd_proxy.html) and [IPsec](http://bluhm.genua.de/hpf/results/gs700_obsd_ipsec.html) tests
