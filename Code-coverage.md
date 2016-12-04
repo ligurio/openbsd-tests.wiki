@@ -29,7 +29,7 @@ tee(79812): syscall 5 "rpath"
 Abort trap (core dumped)
 #
 ```
-- To avoid this we need to add promise **wpath** to each program where it absent.
+- To avoid this we need to add promise **wpath** to each program where it absent. From my experience there are three promises required: wpath, rpath and cpath.
 ```
 # find . -name "*.c" -type f | while read i; do addpromise.py $i; done
 ```
