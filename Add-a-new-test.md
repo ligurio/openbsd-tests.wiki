@@ -15,6 +15,6 @@ find / -user root -perm -4000 -print
  * https://www.openbsd.org/plus.html
  * https://www.openbsd.org/faq/current.html
  * http://ftp.openbsd.org/pub/OpenBSD/`uname -r`/Changelogs/
-- review [errata](https://www.openbsd.org/errata.html) and make a tests for weak parts of OpenBSD
-- review latest results of code coverage and make tests for uncovered things (see https://github.com/ligurio/openbsd-tests/wiki/Code-coverage)
+- review [errata](https://github.com/ligurio/openbsd-tests/wiki/OpenBSD-errata-statistics) and make a tests for a less reliable parts of OpenBSD
+- review [latest results of code coverage](https://github.com/ligurio/openbsd-tests/wiki/Code-coverage) and make tests for  less covered parts
 - review OpenBSD code churn rate and make tests for the most often updated components
