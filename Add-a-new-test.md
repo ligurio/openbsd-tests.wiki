@@ -1,7 +1,7 @@
 ### Requirements for a new test
 
-- avoid intersection with tests from [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
-- make an independent test instead of making a wrapper on [3rd party opensource tests](https://github.com/ligurio/openbsd-tests/wiki/3rd-party-opensource-tests) (see also [discussion in misc@](http://marc.info/?l=openbsd-ports&m=139473415510474&w=2))
+- avoid intersection with a tests in the [tree](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
+- do your best to make an independent tests instead of making a wrapper around [3rd party opensource tests](https://github.com/ligurio/openbsd-tests/wiki/3rd-party-opensource-tests), OpenBSD developers [claims](http://marc.info/?l=openbsd-ports&m=139473415510474&w=2) that it is difficult to maintain tests based on 3rd party tests.
 
 ### Ideas for a new test
 
