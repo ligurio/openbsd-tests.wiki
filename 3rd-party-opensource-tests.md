@@ -1,5 +1,3 @@
-Я давно занимаюсь портированием тестов для других POSIX операционных систем
-на OpenBSD. Здесь будет список тестов, которые портированы или планируется порт для OpenBSD.
 
 #### Legend
 * PORTS TREE - test ported to OpenBSD and committed to official OpenBSD ports tree
@@ -9,7 +7,7 @@
 * BASE - test is present in OpenBSD base and available right after installation
 
 ### Network
-* TODO packetdrill
+* packetdrill
 * PORTS TREE [isic - IP stack integrity checker](http://ports.su/security/isic)
 * PORTS TREE [iperf - tool for measuring maximum TCP and UDP bandwidth](http://ports.su/net/iperf)
 * PORTS TREE [netperf - network performance benchmark](http://ports.su/benchmarks/netperf)
@@ -116,7 +114,7 @@
 * TODO [smtpscript](https://github.com/poolpOrg/smtpscript)
 * TODO [dnsblast](https://github.com/jedisct1/dnsblast)
 * [tests for tools related to ELF](http://sourceforge.net/p/elftoolchain/wiki/Home/)
-* [gcc testsuite](http://gcc.gnu.org/testing/)
-* [pcc testsuite](http://pcc.ludd.ltu.se/standards_and_regression_testing/)
+* [GCC testsuite](http://gcc.gnu.org/testing/)
+* [PCC testsuite](http://pcc.ludd.ltu.se/standards_and_regression_testing/)
 * [USB test from Solaris](http://sourceforge.net/projects/openusb/files/)
 * [usbstress](http://www.lrr.in.tum.de/Par/arch/usb/download/usbstress/)
