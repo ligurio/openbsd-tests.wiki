@@ -51,19 +51,21 @@ gcovr --html --html-details --output=coverage.html --verbose --keep --print-summ
 
 ### Kernel (WIP)
 
+NOTE: No one project don't measure code coverage on the regular basis.
+
 #### Linux
 
-* Sponsored by IBM company, see http://ltp.sourceforge.net/documentation/technical_papers/gcov-ols2003.pdf
+* Work sponsored by IBM company, see http://ltp.sourceforge.net/documentation/technical_papers/gcov-ols2003.pdf
 * Patch - http://ltp.cvs.sourceforge.net/viewvc/ltp/utils/analysis/gcov-kernel/linux-2.4.21-gcov.patch?revision=1.1&view=markup
 
 #### FreeBSD
 
 * Patches made by Jun Su (junsu_at_delphij.net) on 2004, see https://lists.freebsd.org/pipermail/cvs-src/2004-May/024403.html
+* Patch - https://web.archive.org/web/20040814160933/http://www.arbornet.org/~junsu/gcov.diff
+* kernbb - http://bxr.su/DragonFly/usr.sbin/kernbb/
 * https://blog.delphij.net/2004/02/phkfreebsdorg-n.html
 * https://blog.delphij.net/archives.old/000141.html
-* Patch - https://web.archive.org/web/20040814160933/http://www.arbornet.org/~junsu/gcov.diff
 * Jun Su (junsu_at_delphij.net) http://unix.derkeiler.com/Mailing-Lists/FreeBSD/current/2004-02/1832.html
-* kernbb - http://bxr.su/DragonFly/usr.sbin/kernbb/
 * Embedded http://sysrun.haifa.il.ibm.com/hrl/greps2007/papers/gcov-on-an-embedded-system.pdf
 
 #### OpenBSD
@@ -71,7 +73,7 @@ gcovr --html --html-details --output=coverage.html --verbose --keep --print-summ
 * https://gcc.gnu.org/onlinedocs/gcc/Gcov.html
 * https://gcc.gnu.org/onlinedocs/gcc-3.0/gcc_8.html
 * http://stackoverflow.com/posts/19583205/revisions
-* https://bronevichok.ru/trash/gcov.diff
+* WIP patch - https://bronevichok.ru/trash/gcov.diff
 * ld.script - https://sourceware.org/binutils/docs/ld/Output-Section-Keywords.html#Output-Section-Keywords
 * Есть .ctors и .dtors () - sections holds initialized pointers to the C++ (de | con)structor functions.
 
