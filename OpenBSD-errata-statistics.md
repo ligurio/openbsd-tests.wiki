@@ -80,3 +80,7 @@
 5.3 - 15
 5.4 - 17
 ```
+
+#### Total number of patches per component
+
+TODO
