@@ -47,9 +47,9 @@ tee(79812): syscall 5 "rpath"
 Abort trap (core dumped)
 #
 ```
-- To avoid this we need to add additional promises to each program where it absent. From my experience there are three promises required: wpath, rpath and cpath.
+- To avoid this we need to add additional promises to each program where it absent. From my experience there are three promises required: wpath, rpath and cpath. We assume that ${BSDSRCDIR} is "/usr/src".
 ```
-# find . -name "*.c" -type f | while read i; do addpromise.py $i; done
+# find /usr/src -name "*.c" -type f | while read i; do addpromise.py $i; done
 ```
 - Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place.
 ```
