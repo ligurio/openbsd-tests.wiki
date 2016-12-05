@@ -3,12 +3,30 @@
 - Add configuration parameters:
 ```
 $ cat << EOF > /etc/mk.conf
+# http://www.vniigim.ru/~andr/openbsd/docs/howto-mkconf.html
+
 .if defined(COVERAGE)
 .if ${.CURDIR} == ${BSDSRCDIR}
 SKIPDIR+= lib libexec gnu regress
 CFLAGS+= -fprofile-arcs -ftest-coverage
 LDFLAGS+= --coverage
 LIBS+= -lgcov
+DPADD+= -lgcov
+LDADD+= -lgcov
+# https://gcc.gnu.org/onlinedocs/gcc/Gcov-Data-Files.html
+CLEANFILES+= *.gcda *.gcno
+.endif
+.endif
+
+COVERAGE_SKIP_TARGETS?= lib libexec gnu regress
+.if defined(COVERAGE)
+.if ${.CURDIR} == ${BSDSRCDIR}
+        @for entry in ${COVERAGE_SKIP_TARGETS}; do \
+                set -e; if ${.CURDIR} != ${BSDSRCDIR}/$${entry}; then \
+                        CFLAGS+= -fprofile-arcs -ftest-coverage \
+                        FLAGS+= --coverage \
+                fi; \
+        done
 .endif
 .endif
 ```
