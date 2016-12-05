@@ -60,27 +60,20 @@ NOTE: No one project don't measure code coverage on the regular basis.
 
 #### FreeBSD
 
-* Patches made by Jun Su (junsu_at_delphij.net) on 2004, see https://lists.freebsd.org/pipermail/cvs-src/2004-May/024403.html
+* Patches [made](http://unix.derkeiler.com/Mailing-Lists/FreeBSD/current/2004-02/1832.html) by Jun Su (junsu_at_delphij.net) on 2004
 * Patch - https://web.archive.org/web/20040814160933/http://www.arbornet.org/~junsu/gcov.diff
-* kernbb - http://bxr.su/DragonFly/usr.sbin/kernbb/
-* https://blog.delphij.net/2004/02/phkfreebsdorg-n.html
-* https://blog.delphij.net/archives.old/000141.html
-* Jun Su (junsu_at_delphij.net) http://unix.derkeiler.com/Mailing-Lists/FreeBSD/current/2004-02/1832.html
-* Embedded http://sysrun.haifa.il.ibm.com/hrl/greps2007/papers/gcov-on-an-embedded-system.pdf
+* http://sysrun.haifa.il.ibm.com/hrl/greps2007/papers/gcov-on-an-embedded-system.pdf
+* kernbb sources - http://bxr.su/DragonFly/usr.sbin/kernbb/
 
 #### OpenBSD
 
-* https://gcc.gnu.org/onlinedocs/gcc/Gcov.html
-* https://gcc.gnu.org/onlinedocs/gcc-3.0/gcc_8.html
-* http://stackoverflow.com/posts/19583205/revisions
 * WIP patch - https://bronevichok.ru/trash/gcov.diff
+* http://stackoverflow.com/posts/19583205/revisions
 * ld.script - https://sourceware.org/binutils/docs/ld/Output-Section-Keywords.html#Output-Section-Keywords
-* Есть .ctors и .dtors () - sections holds initialized pointers to the C++ (de | con)structor functions.
 
-http://man.openbsd.org/man5/elf.5
-http://man.openbsd.org/man4/options.4
-http://man.openbsd.org/man1/addr2line.1
+[elf(5)](http://man.openbsd.org/man5/elf.5), [options(4)](http://man.openbsd.org/man4/options.4), [addr2line(1)](http://man.openbsd.org/man1/addr2line.1)
 
+- The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf, customize kernbb sources to make code coverage gathering possible 
 - Build a custom kernel https://www.openbsd.org/faq/faq5.html
 ```
 $ COPTS="-fprofile-arcs -ftest-coverage -O0" make
