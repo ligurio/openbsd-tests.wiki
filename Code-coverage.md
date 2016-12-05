@@ -73,7 +73,7 @@ NOTE: No one project don't measure code coverage on the regular basis.
 
 [elf(5)](http://man.openbsd.org/man5/elf.5), [options(4)](http://man.openbsd.org/man4/options.4), [addr2line(1)](http://man.openbsd.org/man1/addr2line.1)
 
-- The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf, customize kernbb sources to make code coverage gathering possible 
+- The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf, customize kernbb sources to make code coverage gathering possible. Perhaps we can implement kernbb functionality in [kgmon(8)](http://man.openbsd.org/kgmon.8).
 - Build a custom kernel https://www.openbsd.org/faq/faq5.html
 ```
 $ COPTS="-fprofile-arcs -ftest-coverage -O0" make
