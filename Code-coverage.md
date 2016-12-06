@@ -44,6 +44,10 @@ make -C regress
 make COVERAGE=1 -C lib
 make install
 make -C regress/lib
+
+make COVERAGE=1 -C libexec
+make install
+make -C regress/libexec
 ```
 - Now we are ready to gather code coverage information to the report. I found [gcovr](http://gcovr.com/) more useful than standard lcov utility. You can install it using pip. Then execute with following options:
 ```
