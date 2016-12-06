@@ -5,7 +5,7 @@
 $ cat << EOF > /etc/mk.conf
 .if defined(COVERAGE)
 .if ${.CURDIR} == ${BSDSRCDIR}
-SKIPDIR+= lib libexec gnu regress games
+SKIPDIR+= lib libexec gnu regress games sys
 CFLAGS+= -fprofile-arcs -ftest-coverage
 LDFLAGS+= --coverage
 LIBS+= -lgcov
