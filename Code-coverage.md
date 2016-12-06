@@ -13,18 +13,6 @@ LDADD+= -lgcov
 CLEANFILES+= *.gcda *.gcno
 .endif
 .endif
-
-COVERAGE_SKIP_TARGETS?= lib libexec gnu regress
-.if defined(COVERAGE)
-.if ${.CURDIR} == ${BSDSRCDIR}
-        @for entry in ${COVERAGE_SKIP_TARGETS}; do \
-                set -e; if ${.CURDIR} != ${BSDSRCDIR}/$${entry}; then \
-                        CFLAGS+= -fprofile-arcs -ftest-coverage \
-                        FLAGS+= --coverage \
-                fi; \
-        done
-.endif
-.endif
 ```
 - Since version 5.9 OpenBSD includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data. You will get SIGABRT in testing program on attempt to run tests with it:
 ```
@@ -51,13 +39,12 @@ Abort trap (core dumped)
 ```
 make COVERAGE=1 build
 make install
-make regress
-make -c usr.sbin/ssh/unittests
-make -c gnu/gcc/testsuite
+make -C regress
+make -C gnu/gcc/testsuite
 ```
 - Now we are ready to gather code coverage information to the report. I found [gcovr](http://gcovr.com/) more useful than standard lcov utility. You can install it using pip. Then execute with following options:
 ```
-gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root /usr/src/usr.bin/ .
+gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
 ```
 
 * [LibreSSL](http://www.opencoverage.net/libressl/index_html/index.html)
