@@ -1,4 +1,3 @@
-### Reference
 
 - FreeBSD
   * [QA community](https://wiki.freebsd.org/TestSuite)
