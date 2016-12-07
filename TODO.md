@@ -1,10 +1,7 @@
 * [x] add information about environment to a test report
-* [ ] measure code coverage
-* [ ] firmware testing (see https://launchpad.net/~firmware-testing-team/)
+* [x] measure code coverage
 * [ ] fuzz libexpat with [xmlfuzzer](http://komar.bitcheese.net/en/code/xmlfuzzer)
-* [ ] [kvm-units](http://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf) http://www.linux-kvm.org/page/KVM-unit-tests
-* [ ] block device with fault-injection
-* [ ] fault-injection of ntpd with libfaketime
-* [ ] fusexmp.c
-* [ ] http://ports.su/www/slowhttptest
+* [ ] [kvm-units](http://www.linux-kvm.org/page/KVM-unit-tests], [slides](https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf)
+* [ ] make a block device with fault-injection
+* [ ] [fusexmp.c](https://www.cs.hmc.edu/~geoff/classes/hmc.cs137.201601/homework/fuse/fusexmp.c)
 * [ ] [kemufuzzer](https://github.com/jrmuizel/kemufuzzer)
