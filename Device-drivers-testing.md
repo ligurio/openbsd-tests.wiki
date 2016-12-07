@@ -11,3 +11,4 @@
 - KLEE + firmware?
 - https://www.usenix.org/conference/usenixsecurity13/technical-sessions/paper/davidson
 - http://angr.io/
+- OpenBSD http://firmware.openbsd.org/firmware/
