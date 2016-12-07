@@ -75,18 +75,24 @@ NOTE: No one project don't measure code coverage on the regular basis.
 
 #### OpenBSD
 
-* WIP patch - https://bronevichok.ru/trash/gcov.diff
-* http://stackoverflow.com/posts/19583205/revisions
-* ld.script - https://sourceware.org/binutils/docs/ld/Output-Section-Keywords.html#Output-Section-Keywords
+The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf, customize kernbb sources to make code coverage gathering possible. Perhaps we can implement kernbb functionality in [kgmon(8)](http://man.openbsd.org/kgmon.8).
 
-[elf(5)](http://man.openbsd.org/man5/elf.5), [options(4)](http://man.openbsd.org/man4/options.4), [addr2line(1)](http://man.openbsd.org/man1/addr2line.1)
+* OpenBSD kernel WIP patch - https://bronevichok.ru/trash/gcov.diff
 
-- The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf, customize kernbb sources to make code coverage gathering possible. Perhaps we can implement kernbb functionality in [kgmon(8)](http://man.openbsd.org/kgmon.8).
-- Build a custom kernel https://www.openbsd.org/faq/faq5.html
+- Build a custom kernel 
 ```
 $ COPTS="-fprofile-arcs -ftest-coverage -O0" make
 CLAGS += ($CFLAGS $LPROF_FLAGS)
 ```
 where LPROF_FLAGS is "-fprofile-arcs -ftest-coverage"
 If you only want to gcov some file, for example, kern_proc.c. After a 
-normal compiling, delete kern_proc.o. Then set the above compile option, and run make again. 
+normal compiling, delete kern_proc.o. Then set the above compile option, and run make again.
+
+### References
+
+- [elf(5)](http://man.openbsd.org/man5/elf.5)
+- [options(4)](http://man.openbsd.org/man4/options.4)
+- [addr2line(1)](http://man.openbsd.org/man1/addr2line.1)
+- [OpenBSD FAQ - Building the System from Source](https://www.openbsd.org/faq/faq5.html)
+- [GNU ld](https://sourceware.org/binutils/docs/ld/Output-Section-Keywords.html#Output-Section-Keywords)
+- [ld(1)](http://man.openbsd.org/ld)
