@@ -1,0 +1,3 @@
+- Use OpenBSD
+- Donate money for running OpenBSD instances in Exoscale
+- Contribute a new test
