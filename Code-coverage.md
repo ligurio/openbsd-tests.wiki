@@ -71,7 +71,6 @@ NOTE: No one project don't measure code coverage on the regular basis.
 
 * Patches [made](http://unix.derkeiler.com/Mailing-Lists/FreeBSD/current/2004-02/1832.html) by Jun Su (junsu_at_delphij.net) on 2004
 * Patch - https://web.archive.org/web/20040814160933/http://www.arbornet.org/~junsu/gcov.diff
-* http://sysrun.haifa.il.ibm.com/hrl/greps2007/papers/gcov-on-an-embedded-system.pdf
 * kernbb sources - http://bxr.su/DragonFly/usr.sbin/kernbb/
 
 #### OpenBSD
@@ -97,3 +96,4 @@ normal compiling, delete kern_proc.o. Then set the above compile option, and run
 - [OpenBSD FAQ - Building the System from Source](https://www.openbsd.org/faq/faq5.html)
 - [GNU ld](https://sourceware.org/binutils/docs/ld/Output-Section-Keywords.html#Output-Section-Keywords)
 - [ld(1)](http://man.openbsd.org/ld)
+- [Gcov on an embedded system](http://sysrun.haifa.il.ibm.com/hrl/greps2007/papers/gcov-on-an-embedded-system.pdf)
