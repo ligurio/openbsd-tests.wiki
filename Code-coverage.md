@@ -79,6 +79,7 @@ The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf,
 
 * OpenBSD kernel WIP patch - https://bronevichok.ru/trash/gcov.diff
 * kgmon http://bxr.su/OpenBSD/usr.sbin/kgmon/
+* http://bxr.su/FreeBSD/sys/conf/ldscript.amd64
 
 ### References
 
