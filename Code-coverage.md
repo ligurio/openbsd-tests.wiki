@@ -79,15 +79,6 @@ The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf,
 
 * OpenBSD kernel WIP patch - https://bronevichok.ru/trash/gcov.diff
 
-- Build a custom kernel 
-```
-$ COPTS="-fprofile-arcs -ftest-coverage -O0" make
-CLAGS += ($CFLAGS $LPROF_FLAGS)
-```
-where LPROF_FLAGS is "-fprofile-arcs -ftest-coverage"
-If you only want to gcov some file, for example, kern_proc.c. After a 
-normal compiling, delete kern_proc.o. Then set the above compile option, and run make again.
-
 ### References
 
 - [elf(5)](http://man.openbsd.org/man5/elf.5)
