@@ -77,7 +77,6 @@ NOTE: No one project don't measure code coverage on the regular basis.
 
 The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf, customize kernbb sources to make code coverage gathering possible. Perhaps we can implement kernbb functionality in [kgmon(8)](http://man.openbsd.org/kgmon.8).
 
-* OpenBSD kernel WIP patch - https://bronevichok.ru/trash/gcov.diff
 * kgmon http://bxr.su/OpenBSD/usr.sbin/kgmon/
 * http://bxr.su/FreeBSD/sys/conf/ldscript.amd64
 
