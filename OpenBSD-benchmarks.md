@@ -11,6 +11,8 @@
    - malloc
    - free
 
+http://bulk.fefe.de/scalability/
+
 - Crypto functions
 
 - coredump creation speed
