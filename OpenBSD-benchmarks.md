@@ -16,3 +16,4 @@
 Resources
 
 - [NetBSD benchmarks](http://www.feyrer.de/NetBSD/bx/blosxom.cgi/index.front?-tags=benchmark)
+- [3rd party benchmarks on OpenBSD](http://openports.se/benchmarks)
