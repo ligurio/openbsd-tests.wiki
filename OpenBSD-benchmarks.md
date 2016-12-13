@@ -11,6 +11,8 @@
    - malloc
    - free
 
+- Crypto functions
+
 - coredump creation speed
 
 Resources
