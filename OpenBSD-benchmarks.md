@@ -10,3 +10,5 @@
 - Memory:
    - malloc
    - free
+
+- coredump creation speed
