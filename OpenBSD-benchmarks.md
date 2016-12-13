@@ -12,3 +12,7 @@
    - free
 
 - coredump creation speed
+
+Resources
+
+- [NetBSD benchmarks](http://www.feyrer.de/NetBSD/bx/blosxom.cgi/index.front?-tags=benchmark)
