@@ -6,3 +6,7 @@
 - Filesystem operations:
    - fsync
    - rm/mkdir
+
+- Memory:
+   - malloc
+   - free
