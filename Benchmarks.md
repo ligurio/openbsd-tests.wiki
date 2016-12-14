@@ -1,3 +1,5 @@
+### Components requires benchmarking
+
 - Network:
    - Packet Filter
    - Routing
@@ -17,7 +19,7 @@ http://bulk.fefe.de/scalability/
 
 - coredump creation speed
 
-Resources
+### Resources
 
 - [NetBSD benchmarks](http://www.feyrer.de/NetBSD/bx/blosxom.cgi/index.front?-tags=benchmark)
 - [3rd party benchmarks on OpenBSD](http://openports.se/benchmarks)
