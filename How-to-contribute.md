@@ -1,4 +1,3 @@
 - Use OpenBSD and [report](https://www.openbsd.org/report.html) any found issues
-- Donate money for running OpenBSD instances in Exoscale
 - Contribute [a new test](https://github.com/ligurio/openbsd-tests/wiki/Add-a-new-test)
-- Run OpenBSD tests or 3rd party [tools](https://github.com/ligurio/openbsd-tests/wiki/Tools) and investigate found issues
+- Run these tests or 3rd party [tools](https://github.com/ligurio/openbsd-tests/wiki/Tools) and investigate found issues
