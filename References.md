@@ -1,3 +1,6 @@
+- Linux
+  * https://www.kernel.org/doc/ols/2009/ols2009-pages-209-220.pdf
+  * https://www.kernel.org/doc/ols/2008/ols2008v2-pages-91-100.pdf
 - FreeBSD
   * [QA community](https://wiki.freebsd.org/TestSuite)
   * regression tests: [tools/regression](https://svnweb.freebsd.org/base/head/tools/regression/), [tests](https://svnweb.freebsd.org/base/head/tests/)
@@ -9,5 +12,4 @@
   * regression tests: [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
   * [Continuous Integration](http://bluhm.genua.de/) made by Alexander Bluhm (bluhm@)
   * https://github.com/qbit/orts (?)
-
 - [Searchable *BSD dmesgs](http://dmesgd.nycbug.org/index.cgi)
