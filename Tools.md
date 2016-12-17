@@ -16,5 +16,4 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 ### Functional tests
 
-- [smtpscript](https://github.com/OpenSMTPD/smtpscript)
 - see [3rd-party-opensource-tests](https://github.com/ligurio/openbsd-tests/wiki/3rd-party-opensource-tests) ported to the OpenBSD
