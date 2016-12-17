@@ -1,3 +1,3 @@
 - Use OpenBSD and [report](https://www.openbsd.org/report.html) any found issues
 - Contribute [a new test](https://github.com/ligurio/openbsd-tests/wiki/Add-a-new-test)
-- Run these tests or 3rd party [tools](https://github.com/ligurio/openbsd-tests/wiki/Tools) and investigate found issues
+- Run these tests or 3rd party [tools](https://github.com/ligurio/openbsd-tests/wiki/Tools), investigate found issues and [report](https://www.openbsd.org/report.html) them to OpenBSD developers 
