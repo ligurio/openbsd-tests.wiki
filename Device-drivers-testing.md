@@ -1,12 +1,10 @@
+### Driver testing
 
-#### Drivers
+- Windows: [Microsoft’s Static Driver Verifier](https://msdn.microsoft.com/en-us/windows/hardware/drivers/devtest/static-driver-verifier)
+- Ubuntu: [Firmware TestSuite](https://wiki.ubuntu.com/FirmwareTestSuite) ([slides](http://www.uefi.org/sites/default/files/resources/fwts_uefi_0920_2013.pdf))
+- [SymDrive](http://research.cs.wisc.edu/sonar/projects/symdrive/) - Testing Drivers without Devices
 
-- Microsoft’s Static Driver Verifier
-- Ubuntu: https://wiki.ubuntu.com/FirmwareTestSuite [slides](http://www.uefi.org/sites/default/files/resources/fwts_uefi_0920_2013.pdf)
-- [SymDrive: Testing Drivers without Devices](http://pages.cs.wisc.edu/~kadav/new2/pdfs/symdrive.pdf)
+### Firmware testing
 
-#### Firmwares
-
-- http://pages.cs.wisc.edu/~davidson/fie/ - https://www.usenix.org/conference/usenixsecurity13/technical-sessions/paper/davidson
-- http://angr.io/
-- OpenBSD http://firmware.openbsd.org/firmware/
+- [FiE](http://pages.cs.wisc.edu/~davidson/fie/) ([FIE on Firmware: Finding Vulnerabilities in Embedded Systems Using Symbolic Execution](https://www.usenix.org/conference/usenixsecurity13/technical-sessions/paper/davidson))
+- [OpenBSD firmwares](http://firmware.openbsd.org/firmware/)
