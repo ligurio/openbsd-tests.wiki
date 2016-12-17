@@ -5,20 +5,13 @@
 * [net/iperf](http://ports.su/net/iperf)
 * [benchmarks/netperf](http://ports.su/benchmarks/netperf)
 * [benchmarks/netperf-wrapper](http://ports.su/benchmarks/netperf-wrapper)
+
 * [RedHat LNST](http://lnst-project.org)
 * TODO [IKE implementations testing](http://n.ethz.ch/~ptsankov/fuzzing/index.html)
 * TODO [IKE](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
 
 ### Storage
 
-* TODO [fsync perf](https://github.com/hostmaster/POC_fsyncperf)
-* TODO [Pawel Jakub Dawidek’s POSIX file system test suite](http://people.freebsd.org/~pjd/pjdfstest/)
-* SKIP [SCSI fault injection](http://sourceforge.net/projects/scsifaultinjtst/) Depends on SystemTap.
-* [XFS tests](http://git.kernel.org/cgit/fs/xfs/xfstests-dev.git)
-* [File System Stress Testing Framework](http://code.google.com/p/file-system-stress-testing-framework/)
-* [NFS tests from Solaris](http://hub.opensolaris.org/bin/view/Community+Group+nfs/tests)
-* [NFS connectathon testsuite](http://www.connectathon.org/nfstests.html) Dead?
-* DONE [NFS tests](http://linux-nfs.org/wiki/index.php/NFStest)
 * [sysutils/fsstress](http://ports.su/sysutils/fsstress)
 * [sysutils/iogen](http://ports.su/sysutils/iogen)
 * [benchmarks/iozone](http://ports.su/benchmarks/iozone)
@@ -27,6 +20,14 @@
 * [benchmarks/ubench](http://ports.su/benchmarks/ubench)
 * [benchmarks/sysbench](http://ports.su/benchmarks/sysbench,pgsql)
 * [benchmarks/fs_mark](http://ports.su/benchmarks/fs_mark)
+
+* TODO [fsync perf](https://github.com/hostmaster/POC_fsyncperf)
+* TODO [Pawel Jakub Dawidek’s POSIX file system test suite](http://people.freebsd.org/~pjd/pjdfstest/)
+* SKIP [SCSI fault injection](http://sourceforge.net/projects/scsifaultinjtst/)
+* [XFS tests](http://git.kernel.org/cgit/fs/xfs/xfstests-dev.git)
+* [File System Stress Testing Framework](http://code.google.com/p/file-system-stress-testing-framework/)
+* [NFS connectathon testsuite](http://www.connectathon.org/nfstests.html) Dead?
+* DONE [NFS tests](http://linux-nfs.org/wiki/index.php/NFStest)
 * DONE [fsx](http://codemonkey.org.uk/projects/fsx/)
 * DONE [postmark](http://fsbench.filesystems.org)
 * TODO [fio](http://freecode.com/projects/fio)
@@ -38,31 +39,36 @@
 
 ### Graphics
 
+* [x11/waffle](http://ports.su/graphics/waffle)
+* [xenocara/app/x11perf](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/x11perf/)
+* [xenocara/app/glxgears](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/glxgears/)
+* [x11/rendercheck](http://ports.su/x11/rendercheck)
+
 * [Conformance](http://www.mesa3d.org/conform.html)
 * TODO [isfast](http://www.berkelium.com/OpenGL/isfast.html)
 * TODO [machtest](http://cumbia.informatik.uni-stuttgart.de/machtest/)
 * [tutors](http://user.xmission.com/~nate/tutors.html)
 * [demos](http://cs.anu.edu.au/people/Hugh.Fisher/shaders/)
-* TODO [X Testing](http://www.freedesktop.org/wiki/Software/XTesting/)
 * [touchpad tests](http://git.chromium.org/gitweb/?p=chromiumos/platform/touchpad-tests.git;a=summary)
 * TODO [mesa-demos](http://cgit.freedesktop.org/mesa/demos)
-* TODO [piglit - OpenGL driver testing framework](http://cgit.freedesktop.org/piglit)
 * TODO [XTS - X Test Suite, tests for core protocol conformance](http://cgit.freedesktop.org/xorg/test/xts/)
 * TODO [Intel GPU tools](http://cgit.freedesktop.org/xorg/app/intel-gpu-tools/)
 * DONE [glean](http://glean.sourceforge.net/whatis.html)
-* [xenocara/app/x11perf](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/x11perf/)
-* [xenocara/app/glxgears](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/glxgears/)
-* DONE [rendercheck](http://cgit.freedesktop.org/xorg/app/rendercheck/)
 
 ### Common tests
+
+* [sysutils/memtester](http://ports.su/sysutils/memtester)
+* [sysutils/stress](http://ports.su/sysutils/stress)
+* [sysutils/crashme](http://ports.su/sysutils/crashme)
+* [misc/zzuf](http://ports.su/misc/zzuf)
+* [www/slowhttptest](http://ports.su/www/slowhttptest)
+* [benchmarks/siege](http://ports.su/benchmarks/siege)
+* [benchmarks/smtp-benchmark](http://ports.su/benchmarks/smtp-benchmark)
 
 * https://github.com/s-hironobu/mcb
 * [interbench](http://ck.kolivas.org/apps/interbench/)
 * DONE [abi-compliance-checker](http://ispras.linuxbase.org/index.php/ABI_compliance_checker/)
 * [unixbench](http://code.google.com/p/byte-unixbench/)
-* [sysutils/memtester](http://ports.su/sysutils/memtester)
-* [sysutils/stress](http://ports.su/sysutils/stress)
-* [sysutils/crashme](http://ports.su/sysutils/crashme)
 * TODO [Open Posix Testsuite](http://posixtest.sourceforge.net)
 * SKIP? [Virtual Memory touching](http://hoytech.com/vmtouch/)
 * SKIP? [mmtests](https://github.com/gormanm/mmtests)
@@ -73,18 +79,13 @@
 * [simple mmap test](http://people.freebsd.org/~jkim/mmap_test.c)
 * [entropy - pseudorandom number sequence test program](http://www.fourmilab.ch/random/)
 * [dieharder - random number test suite](http://www.phy.duke.edu/~rgb/General/dieharder.php)
-* [testu01 - empirical statistical testing of uniform random number generators](http://www.iro.umontreal.ca/~simardr/testu01/tu01.html)
-* [misc/zzuf](http://ports.su/misc/zzuf)
+* [testu01 - empirical statistical testing of uniform random number generators](http://www.iro.umontreal.c/~simardr/testu01/tu01.html)
 * [micro libc benchmark](https://github.com/vext01/openbsd-libc-benchmarks)
 * [nsd testsuite](https://github.com/miekg/ldns/tree/master/examples/nsd-test)
 * [osstest](http://manuals.opensound.com/usersguide/osstest.html)
 * TODO [wrk](https://github.com/wg/wrk)
-* [www/slowhttptest](http://ports.su/www/slowhttptest)
-* [benchmarks/siege](http://ports.su/benchmarks/siege)
 * TODO [httpress](https://bitbucket.org/yarosla/httpress/wiki/Home)
 * TODO [http-stress](https://bitbucket.org/vstakhov/http-stress)
-* DONE [nginx regression testsuite](http://hg.nginx.org/nginx/)
-* [benchmarks/smtp-benchmark](http://ports.su/benchmarks/smtp-benchmark)
 * TODO [smtpscript](https://github.com/poolpOrg/smtpscript)
 * TODO [dnsblast](https://github.com/jedisct1/dnsblast)
 * [tests for tools related to ELF](http://sourceforge.net/p/elftoolchain/wiki/Home/)
