@@ -8,10 +8,10 @@
 
 ### Network
 * packetdrill
-* PORTS TREE [isic - IP stack integrity checker](http://ports.su/security/isic)
-* PORTS TREE [iperf - tool for measuring maximum TCP and UDP bandwidth](http://ports.su/net/iperf)
-* PORTS TREE [netperf - network performance benchmark](http://ports.su/benchmarks/netperf)
-* PORTS TREE [netperf-wrapper - test network latency under load via netperf](http://ports.su/benchmarks/netperf-wrapper)
+* [security/isic](http://ports.su/security/isic)
+* [net/iperf](http://ports.su/net/iperf)
+* [benchmarks/netperf](http://ports.su/benchmarks/netperf)
+* [benchmarks/netperf-wrapper](http://ports.su/benchmarks/netperf-wrapper)
 * [RedHat LNST](http://lnst-project.org)
 * SKIP pkt-gen (Linux-only test)
 * TODO [IKE implementations testing](http://n.ethz.ch/~ptsankov/fuzzing/index.html)
@@ -19,22 +19,21 @@
 
 ### Storage
 * TODO [fsync perf](https://github.com/hostmaster/POC_fsyncperf)
-* [FreeBSD performance tests](http://www.freebsd.org/ru/ports/benchmarks.html)
 * TODO [Pawel Jakub Dawidek’s POSIX file system test suite](http://people.freebsd.org/~pjd/pjdfstest/)
 * SKIP [SCSI fault injection](http://sourceforge.net/projects/scsifaultinjtst/) Depends on SystemTap.
-* TODO [XFS tests](https://github.com/dmonakhov/xfstests)
+* [XFS tests](http://git.kernel.org/cgit/fs/xfs/xfstests-dev.git)
 * [File System Stress Testing Framework](http://code.google.com/p/file-system-stress-testing-framework/)
 * [NFS tests from Solaris](http://hub.opensolaris.org/bin/view/Community+Group+nfs/tests)
 * [NFS connectathon testsuite](http://www.connectathon.org/nfstests.html) Dead?
 * DONE [NFS tests](http://linux-nfs.org/wiki/index.php/NFStest)
-* PORTS TREE [fsstress](http://ports.su/sysutils/fsstress)
-* PORTS TREE [iogen](http://ports.su/sysutils/iogen)
-* PORTS TREE [iozone](http://ports.su/benchmarks/iozone)
-* PORTS TREE [bonnie](http://ports.su/benchmarks/bonnie)
-* PORTS TREE [bonnie++](http://ports.su/benchmarks/bonnie++)
-* PORTS TREE [ubench](http://ports.su/benchmarks/ubench)
-* PORTS TREE [sysbench](http://ports.su/benchmarks/sysbench,pgsql)
-* PORTS TREE [fs_mark](http://ports.su/benchmarks/fs_mark)
+* [sysutils/fsstress](http://ports.su/sysutils/fsstress)
+* [sysutils/iogen](http://ports.su/sysutils/iogen)
+* [benchmarks/iozone](http://ports.su/benchmarks/iozone)
+* [benchmarks/bonnie](http://ports.su/benchmarks/bonnie)
+* [benchmarks/bonnie++](http://ports.su/benchmarks/bonnie++)
+* [benchmarks/ubench](http://ports.su/benchmarks/ubench)
+* [benchmarks/sysbench](http://ports.su/benchmarks/sysbench,pgsql)
+* [benchmarks/fs_mark](http://ports.su/benchmarks/fs_mark)
 * DONE [fsx](http://codemonkey.org.uk/projects/fsx/)
 * TODO fusexmp (testing FUSE by mounting filesystem in loopback) See PSBM-15157
 * DONE [postmark](http://fsbench.filesystems.org)
