@@ -13,6 +13,8 @@
   * https://github.com/qbit/orts (?)
   * [Planet OpenBSD](https://bronevichok.ru/openbsd-planet/)
 - [Searchable *BSD dmesgs](http://dmesgd.nycbug.org/index.cgi)
+- Solaris
+  * regression tests: https://bitbucket.org/illumos/illumos-stc
 - Linux (Linux Test Project)
   * https://www.kernel.org/doc/ols/2009/ols2009-pages-209-220.pdf
   * https://www.kernel.org/doc/ols/2008/ols2008v2-pages-91-100.pdf
