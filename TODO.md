@@ -7,3 +7,4 @@
 * [ ] [kemufuzzer](https://github.com/jrmuizel/kemufuzzer)
 * [ ] [In-depth fuzz testing of IKE implementations](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
 * [ ] [abi-compliance-checker](http://ispras.linuxbase.org/index.php/ABI_compliance_checker/)
+* [ ] [touchpad-tests](https://chromium.googlesource.com/chromiumos/platform/touchpad-tests/)
