@@ -1,22 +1,24 @@
-### Prepare environment
+### Test environment
 
-#### Cloud image
+There are two types of environment: physical hardware and virtual instance. There are some pros at contras for each of them. Definitely physical hardware is better because it is an environment used by the most part of OpenBSD users and with physical hardware you avoid bugs and side effects brought to you by virtualization. But not everyone are ready to buy and have [machine room](http://miod.online.fr/machineroom/index.html) for testing purpose. So using virtualization is a tradeoff here.
 
-- Create image with latest OpenBSD snapshot using Packer
-- There are several [cloud providers](https://www.packer.io/docs/templates/provisioners.html) who support custom images: CloudStack, Amazon EC2, GCE, Digital Ocean, Azure
-- Upload image to the cloud
+### Where to run OpenBSD
 
-#### Hardware
+#### Virtual instance in a cloud
 
-- [Setup a serial console](https://www.openbsd.org/faq/faq7.html#SerCon)
-- Connect hardware server to Power Distribution Unit and use IPMI if it possible. Embedded hardware [watchdog(4)](http://man.openbsd.org/OpenBSD-current/man4/watchdog.4) would be useful too.
+There are many cloud providers which allows to use your own images: Amazon EC2, Google Cloud Engine, Digital Ocean, Azure and providers using CloudStack (for example Exoscale, I use it personally).
+Regular testing requires rebuilding image with OpenBSD and there are few ways for this. First one is using [Packer](https://www.packer.io/). It allows to build image in a proper format for any of [cloud providers](https://www.packer.io/docs/templates/provisioners.html). Example of Packer config for the OpenBSD is in the repository. Feel free to use it. Second one is building AWS image using [script](https://github.com/ajacoutot/aws-openbsd) from ajacoutot@.
 
-### Setup an environment
+#### Physical hardware
 
-- Install latest critical updates [openup](http://www.mtier.org/solutions/apps/openup/) (syspatch?) in case of testing OpenBSD release version
-- Setup [ipmi(4)](http://man.openbsd.org/ipmi.4)
-- Setup [watchdogd(8)](http://man.openbsd.org/watchdogd.8)
-- Make some adjustments manually:
+Using physical hardware requires some resources from you: power energy, free space. You should have infrastructure to allow install and upgrade OpenBSD in unattended mode on your hardware. Learn [autoinstall(8)](http://man.openbsd.org/autoinstall) for details. Using [serial console](https://www.openbsd.org/faq/faq7.html#SerCon) connected to system under test is highly recommended.
+
+### Tuning OpenBSD
+
+It is recommended to tune OpenBSD no matter where you will run it. Steps below helps you to investigate problems in case of bugs.
+- IPMI in hardware may help you to get remote access to the display and keyboard when operating system is unaccessible. Learn manpage [ipmi(4)](http://man.openbsd.org/ipmi.4) to know how to setup it.
+- hardware watchdog help machines automatically recover from system hangs. Watchdog is useful when IPMI device is not available in your hardware. Learn [watchdogd(8)](http://man.openbsd.org/watchdogd.8) for the details.
+- steps below helps to gather required information before [sending bug report](https://www.openbsd.org/report.html).
   - ```sysctl ddb.console=1```
   - ```sysctl ddb.panic=1```
   - ```sysctl ddb.log=1```
