@@ -1,4 +1,5 @@
 ### Network
+
 * [packetdrill](https://github.com/google/packetdrill)
 * [security/isic](http://ports.su/security/isic)
 * [net/iperf](http://ports.su/net/iperf)
@@ -9,6 +10,7 @@
 * TODO [IKE](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
 
 ### Storage
+
 * TODO [fsync perf](https://github.com/hostmaster/POC_fsyncperf)
 * TODO [Pawel Jakub Dawidek’s POSIX file system test suite](http://people.freebsd.org/~pjd/pjdfstest/)
 * SKIP [SCSI fault injection](http://sourceforge.net/projects/scsifaultinjtst/) Depends on SystemTap.
@@ -35,6 +37,7 @@
 * [lmbench](http://lmbench.sourceforge.net/)
 
 ### Graphics
+
 * [Conformance](http://www.mesa3d.org/conform.html)
 * TODO [isfast](http://www.berkelium.com/OpenGL/isfast.html)
 * TODO [machtest](http://cumbia.informatik.uni-stuttgart.de/machtest/)
@@ -52,8 +55,8 @@
 * DONE [rendercheck](http://cgit.freedesktop.org/xorg/app/rendercheck/)
 
 ### Common tests
+
 * https://github.com/s-hironobu/mcb
-* [capsicum tests](https://github.com/google/capsicum-test)
 * [interbench](http://ck.kolivas.org/apps/interbench/)
 * DONE [abi-compliance-checker](http://ispras.linuxbase.org/index.php/ABI_compliance_checker/)
 * [unixbench](http://code.google.com/p/byte-unixbench/)
@@ -61,8 +64,6 @@
 * [sysutils/stress](http://ports.su/sysutils/stress)
 * [sysutils/crashme](http://ports.su/sysutils/crashme)
 * TODO [Open Posix Testsuite](http://posixtest.sourceforge.net)
-* SKIP [stress2](http://people.freebsd.org/~pho/stress/)
-* [Ubuntu regressions tests](http://bazaar.launchpad.net/~ubuntu-bugcontrol/qa-regression-testing/master/files/head:/)
 * SKIP? [Virtual Memory touching](http://hoytech.com/vmtouch/)
 * SKIP? [mmtests](https://github.com/gormanm/mmtests)
 * [vmregress](http://www.csn.ul.ie/~mel/projects/vmregress/)
