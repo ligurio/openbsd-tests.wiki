@@ -36,10 +36,10 @@
 * [xenocara/app/glxgears](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/glxgears/)
 * [x11/rendercheck](http://ports.su/x11/rendercheck)
 * [glean](http://glean.sourceforge.net/whatis.html) [WIP](https://github.com/jasperla/openbsd-wip/tree/master/sysutils/glean)
-* TODO [The SGI OpenGL conformance tests](http://www.mesa3d.org/conform.html)
-* TODO [mesa-demos](http://cgit.freedesktop.org/mesa/demos)
+* [mesa-demos](http://cgit.freedesktop.org/mesa/demos) [WIP](https://github.com/jasperla/openbsd-wip/tree/master/graphics/mesa-demos)
+* [Intel GPU tools](http://cgit.freedesktop.org/xorg/app/intel-gpu-tools/) [WIP](https://github.com/jasperla/openbsd-wip/tree/master/sysutils/intel-gpu-tools)
 * TODO [XTS - X Test Suite, tests for core protocol conformance](http://cgit.freedesktop.org/xorg/test/xts/)
-* TODO [Intel GPU tools](http://cgit.freedesktop.org/xorg/app/intel-gpu-tools/)
+* TODO [The SGI OpenGL conformance tests](http://www.mesa3d.org/conform.html)
 
 ### Common tests
 
