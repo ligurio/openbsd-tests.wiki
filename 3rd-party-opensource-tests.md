@@ -1,19 +1,10 @@
-
-#### Legend
-* PORTS TREE - test ported to OpenBSD and committed to official OpenBSD ports tree
-* TODO - we can try to port that test to OpenBSD
-* SKIP - there are some reasons to inablity to create port for that test
-* DONE - port is ready. but was not committed to the official OpenBSD ports tree
-* BASE - test is present in OpenBSD base and available right after installation
-
 ### Network
-* packetdrill
+* [packetdrill](https://github.com/google/packetdrill)
 * [security/isic](http://ports.su/security/isic)
 * [net/iperf](http://ports.su/net/iperf)
 * [benchmarks/netperf](http://ports.su/benchmarks/netperf)
 * [benchmarks/netperf-wrapper](http://ports.su/benchmarks/netperf-wrapper)
 * [RedHat LNST](http://lnst-project.org)
-* SKIP pkt-gen (Linux-only test)
 * TODO [IKE implementations testing](http://n.ethz.ch/~ptsankov/fuzzing/index.html)
 * TODO [IKE](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
 
@@ -35,7 +26,6 @@
 * [benchmarks/sysbench](http://ports.su/benchmarks/sysbench,pgsql)
 * [benchmarks/fs_mark](http://ports.su/benchmarks/fs_mark)
 * DONE [fsx](http://codemonkey.org.uk/projects/fsx/)
-* TODO fusexmp (testing FUSE by mounting filesystem in loopback) See PSBM-15157
 * DONE [postmark](http://fsbench.filesystems.org)
 * TODO [fio](http://freecode.com/projects/fio)
 * SKIP [fsfuzzer](https://github.com/sughodke/fsfuzzer)
