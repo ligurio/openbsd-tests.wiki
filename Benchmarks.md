@@ -10,6 +10,7 @@
    - malloc
    - free
    - mmap (https://people.freebsd.org/~jkim/mmap_test.c)
+   - memcached (https://github.com/s-hironobu/mcb)
 - [micro libc benchmark](https://github.com/vext01/openbsd-libc-benchmarks)
 - [futex test](https://git.kernel.org/cgit/linux/kernel/git/dvhart/futextest.git)
 - http://bulk.fefe.de/scalability/
