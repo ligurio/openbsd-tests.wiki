@@ -6,7 +6,7 @@
   * regression tests: [src/regress](http://cvsweb.netbsd.org/bsdweb.cgi/src/tests/?only_with_tag=MAIN#dirlist)
   * [Planet NetBSD](http://netbsd.fi/)
 - DragonFlyBSD
-  * regression tests: [tools/regression](https://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/tools/regression)
+  * regression tests: [tools/regression](https://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/tools/regression), [regression test](https://www.dragonflybsd.org/docs/developer/RegressionTest/)
 - OpenBSD
   * regression tests: [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
   * [Continuous Integration](http://bluhm.genua.de/) made by Alexander Bluhm (bluhm@)
