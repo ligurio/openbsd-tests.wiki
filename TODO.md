@@ -1,5 +1,7 @@
 * [x] add information about environment to a test report
-* [x] measure code coverage
+* [x] measure userspace code coverage
+* [x] make a port of gcovr
+* [ ] measure kernel code coverage
 * [ ] fuzz libexpat with [xmlfuzzer](http://komar.bitcheese.net/en/code/xmlfuzzer)
 * [ ] [kvm-units](http://www.linux-kvm.org/page/KVM-unit-tests), [slides](https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf)
 * [ ] make a block device with fault-injection
