@@ -5,3 +5,4 @@
 * [ ] make a block device with fault-injection
 * [ ] [fusexmp.c](https://www.cs.hmc.edu/~geoff/classes/hmc.cs137.201601/homework/fuse/fusexmp.c)
 * [ ] [kemufuzzer](https://github.com/jrmuizel/kemufuzzer)
+* [ ] [In-depth fuzz testing of IKE implementations](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
