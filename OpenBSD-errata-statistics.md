@@ -1,4 +1,4 @@
-This page aggregates statistics regarding [OpenBSD Errata and Patches](https://www.openbsd.org/errata.html). Such information help to understand the most weak places of the OpenBSD and helps to focus software testing efforts.
+This page aggregates statistics regarding [OpenBSD Errata and Patches](https://www.openbsd.org/errata.html). Such information helps to understand the most weak places of the OpenBSD and helps to focus software testing efforts.
 
 <blockquote class="imgur-embed-pub" lang="en" data-id="a/q72d8"><a href="//imgur.com/q72d8"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
 
