@@ -1,22 +1,18 @@
-### Components requires benchmarking
+### Ideas
 
-- Network:
-   - Packet Filter
-   - Routing
-   - Create new interface
-
-- Filesystem operations:
+- Packet Filter
+- network routing
+- create new interface
+- filesystem operations:
    - fsync
    - rm/mkdir
-
-- Memory:
+- memory:
    - malloc
    - free
-
-http://bulk.fefe.de/scalability/
-
-- Crypto functions
-
+- [micro libc benchmark](https://github.com/vext01/openbsd-libc-benchmarks)
+- [futex test](https://git.kernel.org/cgit/linux/kernel/git/dvhart/futextest.git)
+- http://bulk.fefe.de/scalability/
+- crypto functions
 - coredump creation speed
 
 ### Resources
