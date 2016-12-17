@@ -1,1 +1,0 @@
-This page contains bugs catched during OpenBSD testing.
