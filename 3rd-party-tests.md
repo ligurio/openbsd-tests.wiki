@@ -6,10 +6,6 @@
 * [benchmarks/netperf](http://ports.su/benchmarks/netperf)
 * [benchmarks/netperf-wrapper](http://ports.su/benchmarks/netperf-wrapper)
 
-* [RedHat LNST](http://lnst-project.org)
-* TODO [IKE implementations testing](http://n.ethz.ch/~ptsankov/fuzzing/index.html)
-* TODO [IKE](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
-
 ### Storage
 
 * [sysutils/fsstress](http://ports.su/sysutils/fsstress)
