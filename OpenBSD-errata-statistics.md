@@ -8,14 +8,4 @@ This page aggregates statistics regarding [OpenBSD Errata and Patches](https://w
 
 ![Top 10 userspace components](http://i.imgur.com/2kms1aM.png)
 
-```
-xc/programs - 7
-xc/extras - 5
-xc/lib - 5
-xlock
-xserver/Xext - 2
-lib/libXfont/src/bitmap - 3
-lib/libXfont/src/fc
-```
-
 - [OpenBSD 2014 in numbers](https://bronevichok.ru/blog/2015/02/05/openbsd-2014-by-the-numbers.html)
