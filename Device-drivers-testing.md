@@ -3,6 +3,7 @@
 - Windows: [Microsoft’s Static Driver Verifier](https://msdn.microsoft.com/en-us/windows/hardware/drivers/devtest/static-driver-verifier)
 - Ubuntu: [Firmware TestSuite](https://wiki.ubuntu.com/FirmwareTestSuite) ([slides](http://www.uefi.org/sites/default/files/resources/fwts_uefi_0920_2013.pdf))
 - [SymDrive](http://research.cs.wisc.edu/sonar/projects/symdrive/) - Testing Drivers without Devices
+- [The SCSI fault injection test](https://sourceforge.net/projects/scsifaultinjtst/?source=typ_redirect)
 
 ### Firmware testing
 
