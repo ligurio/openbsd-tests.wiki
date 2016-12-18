@@ -2,6 +2,9 @@ See also benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 ### Network
 
+* [net/queryperf](http://ports.su/net/queryperf)
+* [net/netrate](http://ports.su/net/netrate)
+* [net/nload](http://ports.su/net/nload)
 * [security/isic](http://ports.su/security/isic)
 * [net/iperf](http://ports.su/net/iperf)
 * [packetdrill](https://github.com/google/packetdrill)
@@ -36,8 +39,12 @@ See also benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 ### Common tests
 
+* [devel/csmith](http://ports.su/devel/csmith)
+* [devel/afl](http://ports.su/devel/afl)
 * [sysutils/memtester](http://ports.su/sysutils/memtester)
+* [sysutils/memtest86+](http://ports.su/sysutils/memtest86+)
 * [sysutils/stress](http://ports.su/sysutils/stress)
+* [sysutils/torture](http://ports.su/sysutils/torture)
 * [sysutils/crashme](http://ports.su/sysutils/crashme)
 * [misc/vttest](http://ports.su/misc/vttest)
 * [misc/zzuf](http://ports.su/misc/zzuf)
