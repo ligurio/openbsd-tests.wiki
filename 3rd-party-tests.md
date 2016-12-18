@@ -21,7 +21,7 @@
 * [postmark](http://fsbench.filesystems.org) [WIP](https://github.com/jasperla/openbsd-wip/tree/master/sysutils/postmark)
 * TODO [XFS tests](http://git.kernel.org/cgit/fs/xfs/xfstests-dev.git)
 * TODO [File System Stress Testing Framework](http://code.google.com/p/file-system-stress-testing-framework/)
-* TODO [fio](http://freecode.com/projects/fio)
+* TODO [fio](http://git.kernel.dk/?p=fio.git)
 * SKIP [fsfuzzer](https://github.com/sughodke/fsfuzzer)
 * TODO [filebench](http://sourceforge.net/projects/filebench/)
 * TODO [tiobench](http://sourceforge.net/projects/tiobench/)
