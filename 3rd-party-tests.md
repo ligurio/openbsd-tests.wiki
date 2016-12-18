@@ -2,9 +2,9 @@ See also benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 ### Network
 
-* [packetdrill](https://github.com/google/packetdrill)
 * [security/isic](http://ports.su/security/isic)
 * [net/iperf](http://ports.su/net/iperf)
+* [packetdrill](https://github.com/google/packetdrill)
 
 ### Storage
 
