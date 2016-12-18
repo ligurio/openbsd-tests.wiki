@@ -39,6 +39,7 @@ See also benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * [sysutils/memtester](http://ports.su/sysutils/memtester)
 * [sysutils/stress](http://ports.su/sysutils/stress)
 * [sysutils/crashme](http://ports.su/sysutils/crashme)
+* [misc/vttest](http://ports.su/misc/vttest)
 * [misc/zzuf](http://ports.su/misc/zzuf)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
 * TODO [unixbench](http://code.google.com/p/byte-unixbench/)
