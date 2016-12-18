@@ -1,21 +1,15 @@
+See also benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
+
 ### Network
 
 * [packetdrill](https://github.com/google/packetdrill)
 * [security/isic](http://ports.su/security/isic)
 * [net/iperf](http://ports.su/net/iperf)
-* [benchmarks/netperf](http://ports.su/benchmarks/netperf)
-* [benchmarks/netperf-wrapper](http://ports.su/benchmarks/netperf-wrapper)
 
 ### Storage
 
 * [sysutils/fsstress](http://ports.su/sysutils/fsstress)
 * [sysutils/iogen](http://ports.su/sysutils/iogen)
-* [benchmarks/iozone](http://ports.su/benchmarks/iozone)
-* [benchmarks/bonnie](http://ports.su/benchmarks/bonnie)
-* [benchmarks/bonnie++](http://ports.su/benchmarks/bonnie++)
-* [benchmarks/ubench](http://ports.su/benchmarks/ubench)
-* [benchmarks/sysbench](http://ports.su/benchmarks/sysbench,pgsql)
-* [benchmarks/fs_mark](http://ports.su/benchmarks/fs_mark)
 * [NFS tests](http://linux-nfs.org/wiki/index.php/NFStest) [WIP](https://github.com/jasperla/openbsd-wip/blob/master/sysutils/nfstest/Makefile)
 * [fsx](http://codemonkey.org.uk/projects/fsx/) [WIP](https://github.com/jasperla/openbsd-wip/tree/master/sysutils/fsx)
 * [postmark](http://fsbench.filesystems.org) [WIP](https://github.com/jasperla/openbsd-wip/tree/master/sysutils/postmark)
@@ -47,8 +41,6 @@
 * [sysutils/crashme](http://ports.su/sysutils/crashme)
 * [misc/zzuf](http://ports.su/misc/zzuf)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
-* [benchmarks/siege](http://ports.su/benchmarks/siege)
-* [benchmarks/smtp-benchmark](http://ports.su/benchmarks/smtp-benchmark)
 * TODO [unixbench](http://code.google.com/p/byte-unixbench/)
 * TODO [Open Posix Testsuite](http://posixtest.sourceforge.net)
 * TODO [entropy](http://www.fourmilab.ch/random/)
