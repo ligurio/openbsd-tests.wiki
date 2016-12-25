@@ -64,8 +64,8 @@ NOTE: No one project don't measure code coverage on the regular basis.
 
 #### Linux
 
-* Work sponsored by IBM company, see http://ltp.sourceforge.net/documentation/technical_papers/gcov-ols2003.pdf
-* Patch - http://ltp.cvs.sourceforge.net/viewvc/ltp/utils/analysis/gcov-kernel/linux-2.4.21-gcov.patch?revision=1.1&view=markup
+* Work sponsored by IBM company, see [paper](http://ltp.sourceforge.net/documentation/technical_papers/gcov-ols2003.pdf)
+* [Patch](http://ltp.cvs.sourceforge.net/viewvc/ltp/utils/analysis/gcov-kernel/linux-2.4.21-gcov.patch?revision=1.1&view=markup) with code coverage support
 
 #### FreeBSD
 
