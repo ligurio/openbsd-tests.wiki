@@ -4,6 +4,7 @@
 * [x] new snapshots monitoring
 * [ ] run regular scan-build
 * [ ] run regular userspace code coverage measurement
+* [ ] setup CI with these tasks: compilation, scan-build and gcov
 * [ ] measure kernel code coverage
 * [ ] [Tiny SCSI emulator](https://hackaday.io/project/18974-tiny-scsi-emulator)
 * [ ] fuzz libexpat with [xmlfuzzer](http://komar.bitcheese.net/en/code/xmlfuzzer)
