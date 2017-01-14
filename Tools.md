@@ -1,3 +1,4 @@
+This page describes different techniques and tools aimed to improved OpenBSD quality. 
 There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 ### Fuzzing tools
@@ -73,12 +74,15 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * [misc/vttest](http://ports.su/misc/vttest)
 * [misc/zzuf](http://ports.su/misc/zzuf)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
-* TODO [unixbench](http://code.google.com/p/byte-unixbench/)
-* TODO [Open Posix Testsuite](http://posixtest.sourceforge.net)
-* TODO [entropy](http://www.fourmilab.ch/random/)
-* TODO [dieharder](http://www.phy.duke.edu/~rgb/General/dieharder.php)
-* TODO [wrk](https://github.com/wg/wrk)
-* TODO [httpress](https://bitbucket.org/yarosla/httpress/wiki/Home)
-* TODO [http-stress](https://bitbucket.org/vstakhov/http-stress)
-* TODO [smtpscript](https://github.com/poolpOrg/smtpscript)
-* TODO [dnsblast](https://github.com/jedisct1/dnsblast)
+
+Useful tests not ported to OpenBSD:
+
+* [unixbench](http://code.google.com/p/byte-unixbench/)
+* [Open Posix Testsuite](http://posixtest.sourceforge.net)
+* [entropy](http://www.fourmilab.ch/random/)
+* [dieharder](http://www.phy.duke.edu/~rgb/General/dieharder.php)
+* [wrk](https://github.com/wg/wrk)
+* [httpress](https://bitbucket.org/yarosla/httpress/wiki/Home)
+* [http-stress](https://bitbucket.org/vstakhov/http-stress)
+* [smtpscript](https://github.com/poolpOrg/smtpscript)
+* [dnsblast](https://github.com/jedisct1/dnsblast)
