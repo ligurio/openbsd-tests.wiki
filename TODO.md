@@ -2,6 +2,8 @@
 * [x] measure userspace code coverage
 * [x] make a port of gcovr
 * [x] new snapshots monitoring
+* [ ] run regular scan-build
+* [ ] run regular userspace code coverage measurement
 * [ ] measure kernel code coverage
 * [ ] [Tiny SCSI emulator](https://hackaday.io/project/18974-tiny-scsi-emulator)
 * [ ] fuzz libexpat with [xmlfuzzer](http://komar.bitcheese.net/en/code/xmlfuzzer)
