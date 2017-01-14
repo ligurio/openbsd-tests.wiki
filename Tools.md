@@ -17,7 +17,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 ### Formal verification
 
-- [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html)
+- [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html), [source code](https://github.com/mmcco/Verified-BPF)
 
 ### Benchmarks
 
