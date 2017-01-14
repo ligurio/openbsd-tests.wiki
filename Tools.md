@@ -14,6 +14,10 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 - cppcheck http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b
 - Coccinelle http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b
 
+### Formal verification
+
+- [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html)
+
 ### Benchmarks
 
 See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
