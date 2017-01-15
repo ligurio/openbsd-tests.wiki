@@ -4,6 +4,7 @@
 * [x] new snapshots monitoring
 * [ ] run regular scan-build
 * [ ] run regular userspace code coverage measurement
+* [ ] make environment automatically in a cloud. Example https://gist.github.com/ligurio/8dcfb9672d74e73f84bade39110dceae
 * [ ] setup CI with these tasks: compilation, scan-build and gcov
 * [ ] measure kernel code coverage
 * [ ] [Tiny SCSI emulator](https://hackaday.io/project/18974-tiny-scsi-emulator)
