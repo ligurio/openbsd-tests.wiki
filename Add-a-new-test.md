@@ -6,7 +6,7 @@
 ### Ideas for a new test
 
 - analyze a list of the [OpenBSD specific functionality](http://www.openbsd.org/innovations.html) and focus on these components instead of widespread things
-- make a focus on applications where set SUID bit:
+- make a focus on applications with SUID bit:
 ```
 find / -user root -perm -4000 -print
 ```
