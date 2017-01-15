@@ -11,7 +11,39 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 - GCC (```CFLAGS+= -Wall -Werror``` by default)
 - Coverity http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4
-- Clang http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b
+- scan-build (clang) http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b
+```
+#!/bin/sh
+#dir_name=bulk-scan-`date "+%Y-%m-%d-%H.%M.%S"`
+dir_name=/tmp/bulk-scan
+mkdir ${dir_name}
+
+doas rm -rf /usr/obj/*
+cd /usr/src
+make obj
+
+for x in /usr/src/bin/!(CVS|Makefile*) \
+	/usr/src/sbin/!(CVS|Makefile*) \
+	/usr/src/usr.bin/!(CVS|Makefile*) \
+	/usr/src/usr.sbin/!(CVS|Makefile*)
+do
+	cd $x
+	if [[ $? -ne 0 ]]; then
+		continue
+	fi
+	path=`echo $x | awk '{ print substr($0, 9) }'`
+	make clean
+	mkdir -p ${dir_name}${path}
+	scan-build -disable-checker deadcode.DeadStores \
+		   -disable-checker core.NullDereference \
+		   -disable-checker unix.API \
+		   -disable-checker security.insecureAPI.mktemp \
+		   -o ${dir_name}${path} make -j2
+done
+
+find $dir_name -empty -type d | xargs rmdir
+```
+
 - cppcheck http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b
 - Coccinelle http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b
 
