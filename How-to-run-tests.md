@@ -26,6 +26,8 @@ It is recommended to tune OpenBSD no matter where you will run it. Steps below h
 
 or automatically using Ansible [playbook](https://github.com/ligurio/openbsd-cookbooks/blob/master/prepenv.yml):
 ```
+# cat inventory 
+exoscale ansible_host=xxx.xxx.xxx.xxx ansible_user=root ansible_python_interpreter=/usr/local/bin/python
 # ansible exoscale -m raw -a "export PKG_PATH=http://ftp.eu.openbsd.org/pub/OpenBSD/6.0/packages/amd64/; pkg_add py-simplejson; ln -sf /usr/local/bin/python2.7 /usr/local/bin/python" -i inventory
 # ansible-playbook exoscale prepenv.yml -i inventory
 ```
