@@ -42,5 +42,5 @@ git clone https://github.com/ligurio/openbsd-tests/
 ```
 - And finally execute tests:
 ```
-pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=report-`date +%Y-%m-%d`.xml --failed-first
+pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=report-`date +%Y-%m-%d`.xml
 ```
