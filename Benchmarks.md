@@ -1,7 +1,10 @@
 ### Possible targets
 
-- Packet Filter
-- network routing
+- network
+   - Packet Filter
+   - packet forwarding
+   - proxy
+   - network routing
 - filesystem operations:
    - fsync (https://github.com/hostmaster/POC_fsyncperf)
    - rm/mkdir
