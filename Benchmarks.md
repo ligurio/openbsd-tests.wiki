@@ -19,7 +19,8 @@
 
 ### Resources
 
-- http://bulk.fefe.de/scalability/, http://bulk.fefe.de/lk2006/talk.pdf
+- http://bulk.fefe.de/scalability/
+- [Benchmarks, Round 2](http://bulk.fefe.de/lk2006/talk.pdf) - Linux-Kongress, 2006
 - [NetBSD benchmarks](http://www.feyrer.de/NetBSD/bx/blosxom.cgi/index.front?-tags=benchmark)
 - [3rd party benchmarks on OpenBSD](http://openports.se/benchmarks)
 - [3rd party benchmarks on FreeBSD](https://www.freebsd.org/ports/benchmarks.html)
