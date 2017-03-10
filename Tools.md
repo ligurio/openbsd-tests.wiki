@@ -83,6 +83,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * TODO [tiobench](http://sourceforge.net/projects/tiobench/)
 * TODO [ffsb](http://sourceforge.net/projects/ffsb/)
 * TODO [lmbench](http://lmbench.sourceforge.net/)
+* TODO [NFSometer](http://linux-nfs.org/wiki/index.php/NFSometer)
 
 #### Graphics
 
