@@ -98,7 +98,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 #### Hypervisor
 
 * [kemufuzzer](https://github.com/jrmuizel/kemufuzzer) - is a tool to test system virtual machines based on emulation or direct native execution ([paper](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)).
-* [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests)
+* [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests) ([slides](https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf))
 
 #### Common tests
 
@@ -113,7 +113,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * [misc/zzuf](http://ports.su/misc/zzuf)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
 
-Useful tests not ported to OpenBSD:
+#### Useful tests not ported to OpenBSD:
 
 * [unixbench](http://code.google.com/p/byte-unixbench/)
 * [Open Posix Testsuite](http://posixtest.sourceforge.net)
