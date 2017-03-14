@@ -95,6 +95,11 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * TODO [XTS - X Test Suite, tests for core protocol conformance](http://cgit.freedesktop.org/xorg/test/xts/)
 * TODO [The SGI OpenGL conformance tests](http://www.mesa3d.org/conform.html)
 
+#### Hypervisor
+
+* [kemufuzzer](https://github.com/jrmuizel/kemufuzzer) - is a tool to test system virtual machines based on emulation or direct native execution ([paper](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)).
+* [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests)
+
 #### Common tests
 
 * [devel/csmith](http://ports.su/devel/csmith)
