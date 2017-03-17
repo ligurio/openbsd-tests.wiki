@@ -97,6 +97,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 * [kemufuzzer](https://github.com/jrmuizel/kemufuzzer) - is a tool to test system virtual machines based on emulation or direct native execution ([paper](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)).
 * [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests) ([slides](https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf))
+* run: sysutils/memtester, sysutils/memtest86+, sysutils/crashme
 
 #### Common tests
 
