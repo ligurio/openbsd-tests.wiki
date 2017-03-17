@@ -62,7 +62,6 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 * [net/queryperf](http://ports.su/net/queryperf)
 * [net/netrate](http://ports.su/net/netrate)
-* [net/nload](http://ports.su/net/nload)
 * [security/isic](http://ports.su/security/isic)
 * [net/iperf](http://ports.su/net/iperf)
 * TODO [packetdrill](https://github.com/google/packetdrill)
