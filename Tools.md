@@ -86,7 +86,6 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 #### Graphics
 
-* [x11/waffle](http://ports.su/graphics/waffle)
 * [xenocara/app/x11perf](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/x11perf/)
 * [xenocara/app/glxgears](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/glxgears/)
 * [x11/rendercheck](http://ports.su/x11/rendercheck)
