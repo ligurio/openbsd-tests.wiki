@@ -1,3 +1,5 @@
+The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right now list contains only possible parts for such benchmarks.
+
 ### Possible targets
 
 - network
