@@ -1,1 +1,2 @@
-Welcome to the OpenBSD QA wiki!
+## Welcome to the OpenBSD QA wiki!
+
