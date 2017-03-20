@@ -55,6 +55,8 @@ make -C regress/libexec
 gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
 ```
 
+OpenBSD 6.0 code coverage results - https://ligurio.github.io/openbsd-tests/
+
 * [LibreSSL](http://www.opencoverage.net/libressl/index_html/index.html)
 * [OpenSSH](http://www.opencoverage.net/openssh/index_html/index.html)
 
