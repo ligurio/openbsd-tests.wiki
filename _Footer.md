@@ -1,0 +1,1 @@
+[Planet OpenBSD](http://openbsdnow.org/) | [bronevichok.ru](http://bronevichok.ru/)
