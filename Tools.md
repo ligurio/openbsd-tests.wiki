@@ -95,9 +95,17 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 #### Hypervisor
 
-* [kemufuzzer](https://github.com/jrmuizel/kemufuzzer) - is a tool to test system virtual machines based on emulation or direct native execution ([paper](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)).
-* [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests) ([slides](https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf))
+* [kemufuzzer](https://github.com/jrmuizel/kemufuzzer) - is a tool to test system virtual machines based on emulation or direct native execution
+  * [Testing CPU Emulators](http://roberto.greyhats.it/pubs/issta09.pdf)
+  * [Testing system virtual machines](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)
+  * [A fistful of red-pills: How to automatically generate procedures to detect CPU emulators](http://roberto.greyhats.it/pubs/woot09.pdf)
+* [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests)
+  * https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf
 * run: sysutils/memtester, sysutils/memtest86+, sysutils/crashme
+* QTest https://www.linux-kvm.org/images/4/43/03x09-TestingQEMU.pdf
+* QEMU disk images http://wiki.qemu-project.org/Testing/System_Images
+* [Cardinal Pill Testing of System Virtual Machines](https://www.usenix.org/sites/default/files/conference/protected-files/sec14_slides_shi-hao.pdf)
+
 
 #### Common tests
 
