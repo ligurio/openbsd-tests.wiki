@@ -4,4 +4,4 @@
 * [ ] [fusexmp.c](https://www.cs.hmc.edu/~geoff/classes/hmc.cs137.201601/homework/fuse/fusexmp.c)
 * [ ] [In-depth fuzz testing of IKE implementations](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
 * [ ] [abi-compliance-checker](http://ispras.linuxbase.org/index.php/ABI_compliance_checker/)
-* [ ] [touchpad-tests](https://chromium.googlesource.com/chromiumos/platform/touchpad-tests/)
+* [ ] [chromium touchpad-tests](https://chromium.googlesource.com/chromiumos/platform/touchpad-tests/)
