@@ -91,6 +91,9 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * [glean](http://glean.sourceforge.net/whatis.html) [WIP](https://github.com/jasperla/openbsd-wip/tree/master/sysutils/glean)
 * TODO [XTS - X Test Suite, tests for core protocol conformance](http://cgit.freedesktop.org/xorg/test/xts/)
 * TODO [The SGI OpenGL conformance tests](http://www.mesa3d.org/conform.html)
+* [GLFuzz](http://www.imperialinnovations.co.uk/media/uploads/files/8213-GLFuzz-WP.pdf)
+  * http://glslsandbox.com/
+  * http://webglreport.com/
 
 #### Hypervisor
 
