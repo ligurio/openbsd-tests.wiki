@@ -109,7 +109,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * [Cardinal Pill Testing of System Virtual Machines](https://www.usenix.org/sites/default/files/conference/protected-files/sec14_slides_shi-hao.pdf)
 * LTP http://wiki.qemu-project.org/Testing/LTP
 * [Virtualization nanobenchmarks](https://www.vmware.com/pdf/asplos235_adams.pdf)
-
+* [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
 
 #### Common tests
 
