@@ -10,8 +10,10 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 ### Static analysis
 
 - GCC (```CFLAGS+= -Wall -Werror``` by default)
-- Coverity http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4
-- scan-build (clang) http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b
+- Coverity [experience](http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4)
+- scan-build (clang), [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
+<details> 
+  <summary>scan-build script</summary>
 ```
 #!/bin/sh
 #dir_name=bulk-scan-`date "+%Y-%m-%d-%H.%M.%S"`
@@ -43,9 +45,10 @@ done
 
 find $dir_name -empty -type d | xargs rmdir
 ```
+</details>
 
-- cppcheck http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b
-- Coccinelle http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b
+- cppcheck [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
+- Coccinelle [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
 
 ### Formal verification
 
