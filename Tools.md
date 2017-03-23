@@ -108,6 +108,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * QEMU disk images http://wiki.qemu-project.org/Testing/System_Images
 * [Cardinal Pill Testing of System Virtual Machines](https://www.usenix.org/sites/default/files/conference/protected-files/sec14_slides_shi-hao.pdf)
 * LTP http://wiki.qemu-project.org/Testing/LTP
+* [Virtualization nanobenchmarks](https://www.vmware.com/pdf/asplos235_adams.pdf)
 
 
 #### Common tests
