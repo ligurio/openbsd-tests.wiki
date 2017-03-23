@@ -1,12 +1,6 @@
 This page describes different techniques and tools aimed to improved OpenBSD quality. 
 There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
-### Fuzzing tools
-
-- [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
-- devel/afl, see [cvs@](https://www.marc.info/?l=openbsd-cvs&r=1&s=afl&q=b&w=2)
-- [trinity syscall fuzzer](https://github.com/ligurio/trinity) - it is actually an OpenBSD port of Linux kernel syscall fuzzer. It works but I didn't found serious bugs with it.
-
 ### Static analysis
 
 - GCC (```CFLAGS+= -Wall -Werror``` by default)
@@ -53,17 +47,13 @@ find $dir_name -empty -type d | xargs rmdir
 - cppcheck, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
 - Coccinelle, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
 
-### Formal verification
-
-- [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html), [source code](https://github.com/mmcco/Verified-BPF)
-
 ### Benchmarks
 
 See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 ### Functional tests
 
-#### Network
+#### Network subsystem
 
 * [net/queryperf](http://ports.su/net/queryperf)
 * [net/netrate](http://ports.su/net/netrate)
@@ -72,7 +62,9 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * TODO [packetdrill](https://github.com/google/packetdrill)
 * TODO https://github.com/shivrai/TCP-IP-Regression-TestSuite
 
-#### Storage
+* [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html), [source code](https://github.com/mmcco/Verified-BPF)
+
+#### Storage subsystem
 
 * [sysutils/fsstress](http://ports.su/sysutils/fsstress)
 * [sysutils/iogen](http://ports.su/sysutils/iogen)
@@ -89,7 +81,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * TODO [lmbench](http://lmbench.sourceforge.net/)
 * TODO [NFSometer](http://linux-nfs.org/wiki/index.php/NFSometer)
 
-#### Graphics
+#### Graphics subsystem
 
 * [xenocara/app/x11perf](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/x11perf/)
 * [xenocara/app/glxgears](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/glxgears/)
@@ -121,6 +113,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 * [devel/csmith](http://ports.su/devel/csmith)
 * [devel/afl](http://ports.su/devel/afl)
+* [devel/afl](http://ports.su/devel/afl), see [cvs@](https://www.marc.info/?l=openbsd-cvs&r=1&s=afl&q=b&w=2)
 * [sysutils/memtester](http://ports.su/sysutils/memtester)
 * [sysutils/memtest86+](http://ports.su/sysutils/memtest86+)
 * [sysutils/stress](http://ports.su/sysutils/stress)
@@ -129,6 +122,10 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * [misc/vttest](http://ports.su/misc/vttest)
 * [misc/zzuf](http://ports.su/misc/zzuf)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
+
+* [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
+* [trinity syscall fuzzer](https://github.com/ligurio/trinity) - it is actually an OpenBSD port of Linux kernel syscall fuzzer. It works but I didn't found serious bugs with it.
+
 
 #### Useful tests not ported to OpenBSD:
 
