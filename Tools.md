@@ -108,6 +108,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * LTP http://wiki.qemu-project.org/Testing/LTP
 * [Virtualization nanobenchmarks](https://www.vmware.com/pdf/asplos235_adams.pdf)
 * [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
+* https://github.com/rcvalle/vmmfuzzer
 
 #### Common tests
 
