@@ -113,6 +113,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 #### Common tests
 
+* https://github.com/mpieuchot/libpthread-regress
 * [devel/csmith](http://ports.su/devel/csmith)
 * [devel/afl](http://ports.su/devel/afl)
 * [devel/afl](http://ports.su/devel/afl), see [cvs@](https://www.marc.info/?l=openbsd-cvs&r=1&s=afl&q=b&w=2)
