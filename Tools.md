@@ -113,6 +113,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 * [Virtualization nanobenchmarks](https://www.vmware.com/pdf/asplos235_adams.pdf)
 * [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
 * USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/)
+* [Testing the Xen Hypervisor and Linux Virtual Machines](https://www.kernel.org/doc/ols/2005/ols2005v1-pages-279-288.pdf)
 
 #### Common tests
 
