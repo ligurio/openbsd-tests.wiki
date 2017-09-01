@@ -49,7 +49,8 @@ find $dir_name -empty -type d | xargs rmdir
 
 ### Benchmarks
 
-See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
+* See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
+* [File and Storage System Benchmarking Portal](http://fsbench.filesystems.org/)
 
 ### Functional tests
 
