@@ -99,6 +99,7 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
   * [Testing CPU Emulators](http://roberto.greyhats.it/pubs/issta09.pdf)
   * [Testing system virtual machines](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)
   * [A fistful of red-pills: How to automatically generate procedures to detect CPU emulators](http://roberto.greyhats.it/pubs/woot09.pdf)
+* https://github.com/xoreaxeaxeax/sandsifter
 * [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests)
   * https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf
 * run: sysutils/memtester, sysutils/memtest86+, sysutils/crashme
