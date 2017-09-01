@@ -118,19 +118,15 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
 
 * https://github.com/mpieuchot/libpthread-regress
 * [devel/csmith](http://ports.su/devel/csmith)
-* [devel/afl](http://ports.su/devel/afl)
 * [devel/afl](http://ports.su/devel/afl), see [cvs@](https://www.marc.info/?l=openbsd-cvs&r=1&s=afl&q=b&w=2)
 * [sysutils/memtester](http://ports.su/sysutils/memtester)
 * [sysutils/memtest86+](http://ports.su/sysutils/memtest86+)
 * [sysutils/stress](http://ports.su/sysutils/stress)
 * [sysutils/torture](http://ports.su/sysutils/torture)
-* [sysutils/crashme](http://ports.su/sysutils/crashme)
 * [misc/vttest](http://ports.su/misc/vttest)
 * [misc/zzuf](http://ports.su/misc/zzuf)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
-
 * [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
-* [trinity syscall fuzzer](https://github.com/ligurio/trinity) - it is actually an OpenBSD port of Linux kernel syscall fuzzer. It works but I didn't found serious bugs with it.
 
 
 #### Useful tests not ported to OpenBSD:
