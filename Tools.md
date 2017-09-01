@@ -99,17 +99,19 @@ See benchmarks [ported](http://ports.su/benchmarks) to OpenBSD.
   * [Testing CPU Emulators](http://roberto.greyhats.it/pubs/issta09.pdf)
   * [Testing system virtual machines](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)
   * [A fistful of red-pills: How to automatically generate procedures to detect CPU emulators](http://roberto.greyhats.it/pubs/woot09.pdf)
-* https://github.com/xoreaxeaxeax/sandsifter
 * [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests)
   * https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf
-* run: sysutils/memtester, sysutils/memtest86+, sysutils/crashme
+* sysutils/memtester, sysutils/memtest86+
+* Fuzzers:
+  * sysutils/crashme
+  * https://github.com/rcvalle/vmmfuzzer
+  * https://github.com/xoreaxeaxeax/sandsifter
 * QTest https://www.linux-kvm.org/images/4/43/03x09-TestingQEMU.pdf
 * QEMU disk images http://wiki.qemu-project.org/Testing/System_Images
 * [Cardinal Pill Testing of System Virtual Machines](https://www.usenix.org/sites/default/files/conference/protected-files/sec14_slides_shi-hao.pdf)
 * LTP http://wiki.qemu-project.org/Testing/LTP
 * [Virtualization nanobenchmarks](https://www.vmware.com/pdf/asplos235_adams.pdf)
 * [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
-* https://github.com/rcvalle/vmmfuzzer
 * USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/)
 
 #### Common tests
