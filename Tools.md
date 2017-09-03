@@ -115,6 +115,7 @@ find $dir_name -empty -type d | xargs rmdir
 * [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
 * USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/)
 * [Testing the Xen Hypervisor and Linux Virtual Machines](https://www.kernel.org/doc/ols/2005/ols2005v1-pages-279-288.pdf)
+* [When virtualization encounters AFL](https://www.blackhat.com/docs/eu-16/materials/eu-16-Li-When-Virtualization-Encounters-AFL-A-Portable-Virtual-Device-Fuzzing-Framework-With-AFL.pdf)
 
 #### Common tests
 
