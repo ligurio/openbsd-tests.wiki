@@ -16,6 +16,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 ### Functional tests
 
+* see [WIP ports](https://github.com/ligurio/openbsd-wip/blob/master/README.md#testing-tools)
 * [net/queryperf](http://ports.su/net/queryperf)
 * [net/netrate](http://ports.su/net/netrate)
 * [security/isic](http://ports.su/security/isic)
