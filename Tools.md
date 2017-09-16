@@ -18,29 +18,29 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 ### Functional tests
 
 * see [WIP ports](https://github.com/ligurio/openbsd-wip/blob/master/README.md#testing-tools)
+* [devel/csmith](http://ports.su/devel/csmith)
+* [devel/afl](http://ports.su/devel/afl), see [cvs@](https://www.marc.info/?l=openbsd-cvs&r=1&s=afl&q=b&w=2)
+* [misc/vttest](http://ports.su/misc/vttest)
+* [misc/zzuf](http://ports.su/misc/zzuf)
 * [net/queryperf](http://ports.su/net/queryperf)
 * [net/netrate](http://ports.su/net/netrate)
-* [security/isic](http://ports.su/security/isic)
 * [net/iperf](http://ports.su/net/iperf)
+* [security/isic](http://ports.su/security/isic)
+* [sysutils/memtester](http://ports.su/sysutils/memtester)
+* [sysutils/memtest86+](http://ports.su/sysutils/memtest86+)
+* [sysutils/stress](http://ports.su/sysutils/stress)
+* [sysutils/torture](http://ports.su/sysutils/torture)
 * [sysutils/fsstress](http://ports.su/sysutils/fsstress)
 * [sysutils/iogen](http://ports.su/sysutils/iogen)
 * [xenocara/app/x11perf](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/x11perf/)
 * [xenocara/app/glxgears](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/glxgears/)
 * [x11/rendercheck](http://ports.su/x11/rendercheck)
-* [glean](http://glean.sourceforge.net/whatis.html) [WIP](https://github.com/jasperla/openbsd-wip/tree/master/sysutils/glean)
+* [www/slowhttptest](http://ports.su/www/slowhttptest)
+
+* https://github.com/mpieuchot/libpthread-regress
 * [GLFuzz](http://www.imperialinnovations.co.uk/media/uploads/files/8213-GLFuzz-WP.pdf)
   * http://glslsandbox.com/
   * http://webglreport.com/
-* https://github.com/mpieuchot/libpthread-regress
-* [devel/csmith](http://ports.su/devel/csmith)
-* [devel/afl](http://ports.su/devel/afl), see [cvs@](https://www.marc.info/?l=openbsd-cvs&r=1&s=afl&q=b&w=2)
-* [sysutils/memtester](http://ports.su/sysutils/memtester)
-* [sysutils/memtest86+](http://ports.su/sysutils/memtest86+)
-* [sysutils/stress](http://ports.su/sysutils/stress)
-* [sysutils/torture](http://ports.su/sysutils/torture)
-* [misc/vttest](http://ports.su/misc/vttest)
-* [misc/zzuf](http://ports.su/misc/zzuf)
-* [www/slowhttptest](http://ports.su/www/slowhttptest)
 * [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
 
 #### Formal verification
