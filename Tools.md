@@ -3,12 +3,16 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 ### Static analysis
 
-- GCC (```CFLAGS+= -Wall -Werror``` by default)
-- Coverity, [experience](http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4)
-- scan-build (clang), [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
-- cppcheck, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
-- Coccinelle, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
-- [shellcheck](http://www.shellcheck.net/)
+- C:
+  - GCC (```CFLAGS+= -Wall -Werror``` by default)
+  - Coverity, [experience](http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4)
+  - scan-build (clang), [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
+  - cppcheck, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
+  - Coccinelle, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
+- Shell:
+  - [shellcheck](http://www.shellcheck.net/)
+- Makefile:
+  - [SyMake](http://home.engineering.iastate.edu/~atamrawi/SYMake/SyMake-ICSE12-Demo.pdf)?
 
 ### Benchmarks
 
