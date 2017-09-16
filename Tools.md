@@ -8,6 +8,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 - scan-build (clang), [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
 - cppcheck, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
 - Coccinelle, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
+- [shellcheck](http://www.shellcheck.net/)
 
 ### Benchmarks
 
