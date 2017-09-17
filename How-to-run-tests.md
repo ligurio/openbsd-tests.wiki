@@ -13,6 +13,13 @@ Regular testing requires rebuilding image with OpenBSD and there are few ways fo
 
 Using physical hardware requires some resources from you: power energy, free space. You should have infrastructure to allow install and upgrade OpenBSD in unattended mode on your hardware. Learn [autoinstall(8)](http://man.openbsd.org/autoinstall) for details. Using [serial console](https://www.openbsd.org/faq/faq7.html#SerCon) connected to system under test is highly recommended.
 
+Paid access to hardware:
+
+- x86_64 - many
+- MIPS - Oracle (?)
+- Power - [SoftLayer](https://www.ibm.com/cloud-computing/bluemix/power-servers)
+- ARM - [Scaleway](https://community.online.net/t/openbsd-on-a-vc1/1933)
+
 ### Tuning OpenBSD
 
 It is recommended to tune OpenBSD no matter where you will run it. Steps below helps you to investigate problems in case of bugs.
