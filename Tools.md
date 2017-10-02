@@ -54,22 +54,23 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 #### Hypervisor
 
 * [kemufuzzer](https://github.com/jrmuizel/kemufuzzer) - is a tool to test system virtual machines based on emulation or direct native execution
-  * [Testing CPU Emulators](http://roberto.greyhats.it/pubs/issta09.pdf)
-  * [Testing system virtual machines](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)
-  * [A fistful of red-pills: How to automatically generate procedures to detect CPU emulators](http://roberto.greyhats.it/pubs/woot09.pdf)
-* [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests)
-  * https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf
+* [kvm-unit-tests](http://www.linux-kvm.org/page/KVM-unit-tests), slides [KVM unit tests. Past, present, and future](https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf)
 * sysutils/memtester, sysutils/memtest86+
 * Fuzzers:
   * sysutils/crashme
   * https://github.com/rcvalle/vmmfuzzer
   * https://github.com/xoreaxeaxeax/sandsifter
-* QTest https://www.linux-kvm.org/images/4/43/03x09-TestingQEMU.pdf
 * QEMU disk images http://wiki.qemu-project.org/Testing/System_Images
-* [Cardinal Pill Testing of System Virtual Machines](https://www.usenix.org/sites/default/files/conference/protected-files/sec14_slides_shi-hao.pdf)
 * LTP http://wiki.qemu-project.org/Testing/LTP
-* [Virtualization nanobenchmarks](https://www.vmware.com/pdf/asplos235_adams.pdf)
-* [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
 * USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/)
-* [Testing the Xen Hypervisor and Linux Virtual Machines](https://www.kernel.org/doc/ols/2005/ols2005v1-pages-279-288.pdf)
-* [When virtualization encounters AFL](https://www.blackhat.com/docs/eu-16/materials/eu-16-Li-When-Virtualization-Encounters-AFL-A-Portable-Virtual-Device-Fuzzing-Framework-With-AFL.pdf)
+* Papers:
+  * [Testing the Xen Hypervisor and Linux Virtual Machines](https://www.kernel.org/doc/ols/2005/ols2005v1-pages-279-288.pdf)
+  * [When virtualization encounters AFL](https://www.blackhat.com/docs/eu-16/materials/eu-16-Li-When-Virtualization-Encounters-AFL-A-Portable-Virtual-Device-Fuzzing-Framework-With-AFL.pdf)
+  * [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
+  * [Virtualization nanobenchmarks](https://www.vmware.com/pdf/asplos235_adams.pdf)
+  * [Cardinal Pill Testing of System Virtual Machines](https://www.usenix.org/sites/default/files/conference/protected-files/sec14_slides_shi-hao.pdf)
+  * QTest https://www.linux-kvm.org/images/4/43/03x09-TestingQEMU.pdf
+  * [Model based tests generation for processor verification](https://www.aaai.org/Papers/IAAI/1994/IAAI94-010.pdf)
+  * KEmufuzzer: [Testing CPU Emulators](http://roberto.greyhats.it/pubs/issta09.pdf)
+  * KEmufuzzer: [Testing system virtual machines](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)
+  * KEmufuzzer: [A fistful of red-pills: How to automatically generate procedures to detect CPU emulators](http://roberto.greyhats.it/pubs/woot09.pdf)
