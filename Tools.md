@@ -12,7 +12,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 - Shell:
   - [shellcheck](http://www.shellcheck.net/)
 - Makefile:
-  - [SyMake](http://home.engineering.iastate.edu/~atamrawi/SYMake/SyMake-ICSE12-Demo.pdf)?
+  - [SyMake](http://home.engineering.iastate.edu/~atamrawi/SYMake/SyMake-ICSE12-Demo.pdf), [checkmake](https://github.com/mrtazz/checkmake) ?
 
 ### Benchmarks
 
