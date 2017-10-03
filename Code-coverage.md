@@ -84,6 +84,7 @@ The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf,
 
 ### References
 
+- [Clang 6: Source-based Code Coverage](https://clang.llvm.org/docs/SourceBasedCodeCoverage.html)
 - [elf(5)](http://man.openbsd.org/man5/elf.5)
 - [options(4)](http://man.openbsd.org/man4/options.4)
 - [addr2line(1)](http://man.openbsd.org/man1/addr2line.1)
