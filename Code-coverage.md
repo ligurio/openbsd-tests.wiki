@@ -31,7 +31,7 @@ tee(79812): syscall 5 "rpath"
 Abort trap (core dumped)
 #
 ```
-- To avoid this we need to add additional promises to each program where it absent. From my experience there are three promises required: wpath, rpath and cpath. We assume that ${BSDSRCDIR} is "/usr/src".
+- To avoid this we need to add additional promises to each program where it absent using script [addpromise.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/addpromise.py). From my experience only three promises are required: wpath, rpath and cpath. We assume that ${BSDSRCDIR} is "/usr/src".
 ```
 # find /usr/src \( -path /usr/src/gnu -o -path /usr/src/games -o -path /usr/src/regress -o -path /usr/src/sys \) -prune -o -name '*.c' -type f | while read i; do addpromise.py $i; done
 
