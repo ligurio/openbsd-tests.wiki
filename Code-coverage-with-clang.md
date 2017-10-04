@@ -10,6 +10,9 @@ clang(1) says you can choose runtime lib:
               library ("libgcc.a" or "libclang_rt.builtins.*.a").
 ```
 
+libcompiler_rt is in OpenBSD source tree, but without libprofile - src/lib/libcompiler_rt
+
+
 You can install compiler-rt yourself from https://github.com/llvm-mirror/compiler-rt: 
 ```
 # ls -1 /usr/local/lib/openbsd/*rt*
