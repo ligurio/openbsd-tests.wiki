@@ -22,3 +22,34 @@ You can install compiler-rt yourself from https://github.com/llvm-mirror/compile
 But it is compiled without required functions. See output of ```objdump -t /usr/local/lib/openbsd/libclang_rt.builtins-x86_64.a | grep llvm_gcda```
 
 libgcc is still in a build: /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
+
+
+
+```
+# https://github.com/yaneurabeya/scratch/tree/master/coverage-with-shared-libs-freebsd
+#
+.if defined(COVERAGE)
+
+.if ${.CURDIR} == ${BSDSRCDIR}
+SKIPDIR+=       lib libexec gnu regress games sys
+.endif
+
+CC=/usr/bin/gcc
+CFLAGS+=        --coverage # the same: -fprofile-arcs -ftest-coverage
+CLEANFILES+=    *.gcda *.gcno coverage.info
+
+.if ${COMPILER_VERSION} == "clang"
+LDADD+=         /usr/lib/libprofile_rt.a
+.elif ${COMPILER_VERSION} == "gcc4"
+LDADD+=         -lgcov
+LIBS+=          -lgcov
+#LDADD+=/usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
+.endif
+
+get-coverage: .PHONY
+        lcov --gcov-tool ${GCOV} --capture \
+            --directory ${.OBJDIR} --output-file ${.OBJDIR}/coverage.info
+        genhtml coverage.info --output-directory output
+
+.endif # COVERAGE
+```
