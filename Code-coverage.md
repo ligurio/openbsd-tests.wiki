@@ -102,6 +102,9 @@ The idea is simple: make a patch for OpenBSD kernel, ld.script and /etc/mk.conf,
 
 ### References
 
+- FreeBSD: 
+  - https://reviews.freebsd.org/D9168
+  - https://github.com/yaneurabeya/scratch/tree/master/coverage-with-shared-libs-freebsd
 - [llvm-profdata](https://llvm.org/docs/CommandGuide/llvm-profdata.html)
 - [Clang 6: Source-based Code Coverage](https://clang.llvm.org/docs/SourceBasedCodeCoverage.html)
 - [elf(5)](http://man.openbsd.org/man5/elf.5)
