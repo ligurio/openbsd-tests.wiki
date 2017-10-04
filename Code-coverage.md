@@ -34,8 +34,26 @@ Abort trap (core dumped)
 - To avoid this we need to add additional promises to each program where it absent using script [addpromise.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/addpromise.py). From my experience only three promises are required: wpath, rpath and cpath. We assume that ${BSDSRCDIR} is "/usr/src".
 ```
 # find /usr/src \( -path /usr/src/gnu -o -path /usr/src/games -o -path /usr/src/regress -o -path /usr/src/sys \) -prune -o -name '*.c' -type f | while read i; do addpromise.py $i; done
-
 ```
+
+For example cat(1) source file will look after this like:
+```
+diff --git a/bin/cat/cat.c b/bin/cat/cat.c
+index ed28a7f44bf..9a1d17c4a2f 100644
+--- a/bin/cat/cat.c
++++ b/bin/cat/cat.c
+@@ -63,7 +63,7 @@ main(int argc, char *argv[])
+ {
+        int ch;
+
+-       if (pledge("stdio rpath", NULL) == -1)
++       if (pledge("stdio rpath cpath wpath", NULL) == -1)
+                err(1, "pledge");
+
+        while ((ch = getopt(argc, argv, "benstuv")) != -1)
+```
+
+
 - Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place.
 ```
 make COVERAGE=1
