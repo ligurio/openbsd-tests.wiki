@@ -55,3 +55,6 @@ get-coverage: .PHONY
 
 .endif # COVERAGE
 ```
+
+
+it is works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
