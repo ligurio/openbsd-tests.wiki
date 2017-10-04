@@ -20,3 +20,5 @@ You can install compiler-rt yourself from https://github.com/llvm-mirror/compile
 /usr/local/lib/openbsd/libclang_rt.builtins-x86_64.a
 ```
 But it is compiled without required functions. See output of ```objdump -t /usr/local/lib/openbsd/libclang_rt.builtins-x86_64.a | grep llvm_gcda```
+
+libgcc is still in a build: /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
