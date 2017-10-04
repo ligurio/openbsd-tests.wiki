@@ -38,11 +38,13 @@ CC=/usr/bin/gcc
 CFLAGS+=        --coverage # the same: -fprofile-arcs -ftest-coverage
 CLEANFILES+=    *.gcda *.gcno coverage.info
 
+COMPILER_VERSION?="clang"
+
 .if ${COMPILER_VERSION} == "clang"
-LDADD+=         /usr/lib/libprofile_rt.a
-.elif ${COMPILER_VERSION} == "gcc4"
-LDADD+=         -lgcov
-LIBS+=          -lgcov
+LDADD+=/usr/lib/libprofile_rt.a
+.elif ${COMPILER_VERSION} == "gcc4" || ${COMPILER_VERSION} == "gcc3"
+LDADD+=-lgcov
+LIBS+=-lgcov
 #LDADD+=/usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
 .endif
 
