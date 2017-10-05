@@ -34,17 +34,20 @@ libgcc is still in a build: /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libg
 SKIPDIR+=       lib libexec gnu regress games sys
 .endif
 
-CC=/usr/bin/gcc
 CFLAGS+=        --coverage # the same: -fprofile-arcs -ftest-coverage
-CLEANFILES+=    *.gcda *.gcno coverage.info
+CLEANFILES+=    *.gcov *.gcda *.gcno coverage.info
 
 COMPILER_VERSION?="clang"
 
 .if ${COMPILER_VERSION} == "clang"
-LDADD+=/usr/lib/libprofile_rt.a
+#LDADD+=/usr/lib/libprofile_rt.a
+#LDADD+=/usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
+#LIBS+=-lclang_rt.profile -lc
+LDADD+=-lclang_rt.profile -lc
+LDFLAGS+=-lclang_rt.profile -lc
 .elif ${COMPILER_VERSION} == "gcc4" || ${COMPILER_VERSION} == "gcc3"
 LDADD+=-lgcov
-LIBS+=-lgcov
+#LIBS+=-lgcov
 #LDADD+=/usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
 .endif
 
@@ -58,3 +61,5 @@ get-coverage: .PHONY
 
 
 it is works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
+
+```CFLAGS="--coverage -g" LDADD="-lclang_rt.profile -lc" COVERAGE=1 make```
