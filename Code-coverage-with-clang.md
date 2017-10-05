@@ -62,4 +62,4 @@ get-coverage: .PHONY
 
 it is works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
 
-```CFLAGS="--coverage -g" LDADD="-lclang_rt.profile -lc" COVERAGE=1 make```
+```cd bin/cat; CFLAGS="--coverage -g" LDADD="-lclang_rt.profile -lc" COVERAGE=1 make```
