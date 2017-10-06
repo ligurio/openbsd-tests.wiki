@@ -40,6 +40,7 @@ get-coverage: .PHONY
 - works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
 - lcov marks: LCOV_EXCL_START and LCOV_EXCL_STOP
 
+### Clang
 
 - unfortunately [libcompiler_rt](https://cvsweb.openbsd.org/cgi-bin/cvsweb/src/lib/libcompiler_rt/) is in OpenBSD source tree, but without required functions (libprofile)
 - ```git clone https://github.com/llvm-mirror/compiler-rt```
@@ -71,8 +72,10 @@ index 2c395c0fe..e44e7362e 100644
 - ```cd /usr/src; COMPILER_VERSION=clang COVERAGE=1 make```
 - ```gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html```
 
+### GCC
+
 - continue to use gcc library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
-- ```clang -lgcov --coverage -rtlib=libgcc cat.c```
+- ```COMPILER_VERSION=gcc4 COVERAGE=1 make```
 
 
 ### Resources
