@@ -15,11 +15,12 @@
 
 * regression tests: [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
 * [Continuous Integration](http://bluhm.genua.de/) made by Alexander Bluhm (bluhm@)
-* https://github.com/qbit/orts (?)
 * [OpenBSD Testing Infrastructure Behind bluhm.genua.de](https://www.youtube.com/watch?v=VMDPyD0FYq8) - Jan Klemkow, EuroBSDcon 2017
-* [Evaluating implementations of SSH by means of model-based testing](http://www.cs.ru.nl/bachelorscripties/2012/Erik_Boss___3007731___Evaluating_implementations_of_SSH_by_means_of_model-based_testing.pdf)
-* [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html), [source code](https://github.com/mmcco/Verified-BPF)
+* [Evaluating implementations of SSH by means of model-based testing](http://www.cs.ru.nl/bachelorscripties/2012/Erik_Boss___3007731___Evaluating_implementations_of_SSH_by_means_of_model-based_testing.pdf) - Erik Boss
+* [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html) - 
+Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 * [System Test Suites](http://www.undeadly.org/cgi?action=article&sid=20030104040723&mode=expanded) - Undeadly, 2003
+* https://github.com/qbit/orts (?)
 
 ## Solaris
 
