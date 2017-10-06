@@ -12,16 +12,12 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 
 * [Add a new test](wiki/Add-a-new-test)
 * [Benchmarks](wiki/Benchmarks)
-* Code coverage:
-  - [Userspace code coverage](wiki/Code-coverage)
-  - [Userspace code coverage with Clang](wiki/Code-coverage-with-clang)
-  - [Kernel code coverage](wiki/Kernel-code-coverage)
+* [Code coverage](wiki/Code-coverage)
 * [Device drivers testing](wiki/Device-drivers-testing)
 * [How to contribute](wiki/How-to-contribute)
 * [How to run tests](wiki/How-to-run-tests)
 * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
 * [Tools](wiki/Tools)
 * [Resource leaks](wiki/Resource-leaks)
-
 * [References](wiki/References)
 * [TODO](wiki/TODO)
