@@ -1,4 +1,4 @@
-### How-to
+### How-To
 
 - [Userspace code coverage](Userspace-code-coverage)
 - [Kernel code coverage](Kernel-code-coverage)
