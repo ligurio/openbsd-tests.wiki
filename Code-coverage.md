@@ -19,5 +19,5 @@ addr2line.1)
 - [ld(1)](http://man.openbsd.org/ld)
 - [elf(5)](http://man.openbsd.org/man5/elf.5)
 - [options(4)](http://man.openbsd.org/man4/options.4)
-- [addr2line(1)](http://man.openbsd.org/man1/
+- [addr2line(1)](http://man.openbsd.org/man1/)
 - [lcov(1) exclusion marks](http://ltp.sourceforge.net/coverage/lcov/geninfo.1.php): LCOV_EXCL_START, LCOV_EXCL_STOP etc
