@@ -63,3 +63,6 @@ get-coverage: .PHONY
 it is works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
 
 ```cd bin/cat; CFLAGS="--coverage -g" LDADD="-lclang_rt.profile -lc" COVERAGE=1 make```
+
+- //LCOV_EXCL_START
+- //LCOV_EXCL_STOP
