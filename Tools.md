@@ -70,3 +70,4 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
   * KEmufuzzer: [Testing CPU Emulators](http://roberto.greyhats.it/pubs/issta09.pdf)
   * KEmufuzzer: [Testing system virtual machines](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)
   * KEmufuzzer: [A fistful of red-pills: How to automatically generate procedures to detect CPU emulators](http://roberto.greyhats.it/pubs/woot09.pdf)
+  * Floating-Point Verification: [FPgen](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.68.7675&rep=rep1&type=pdf) and [fptest](https://hackage.haskell.org/package/fptest)
