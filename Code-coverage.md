@@ -1,5 +1,5 @@
-- [Userspace code coverage](wiki/Userspace-code-coverage)
-- [Kernel code coverage](wiki/Kernel-code-coverage)
+- [Userspace code coverage](Userspace-code-coverage)
+- [Kernel code coverage](Kernel-code-coverage)
 
 
 - OpenBSD code coverage results - https://ligurio.github.io/openbsd-tests/
