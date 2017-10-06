@@ -58,7 +58,7 @@ get-coverage: .PHONY
 
 .endif # COVERAGE
 ```
-
+- see llvm-profdata(1) and llvm-cov(1)
 
 it is works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
 
