@@ -126,9 +126,3 @@ index 2c395c0fe..e44e7362e 100644
 
 - continue to use gcc library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
 - ```COMPILER_VERSION=gcc4 COVERAGE=1 make```
-
-### Resources
-
-- https://github.com/yaneurabeya/scratch/tree/master/coverage-with-shared-libs-freebsd
-- See llvm-profdata(1) and llvm-cov(1)
-- lcov marks: LCOV_EXCL_START and LCOV_EXCL_STOP
