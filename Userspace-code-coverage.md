@@ -16,7 +16,7 @@ COMPILER_VERSION?="clang"
 .if ${COMPILER_VERSION} == "clang"
 LDADD+=         -lclang_rt.profile -lc
 #LDFLAGS+=      -lclang_rt.profile -lc
-#LIBS+=         -lclang_rt.profile -lc
+LIBS+=         -lclang_rt.profile -lc
 .elif ${COMPILER_VERSION} == "gcc4" || ${COMPILER_VERSION} == "gcc3"
 LDADD+=         -lgcov
 LDFLAGS+=       -lgcov
@@ -31,7 +31,7 @@ get-coverage: .PHONY
 .endif # COVERAGE
 ```
 
-- Since version 5.9 OpenBSD includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data. You will get SIGABRT in testing program on attempt to run tests with it:
+- Since version OpenBSD 5.9includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data. You will get SIGABRT in target testing binary on attempt to run tests with it:
 ```
 Testing suffix "/usr/bin/gcc" "xx"
 ===> bc
@@ -48,7 +48,7 @@ tee(79812): syscall 5 "rpath"
 Abort trap (core dumped)
 #
 ```
-- To avoid this we need to add additional promises to each program where it absent using script [addpromise.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/addpromise.py). From my experience only three promises are required: wpath, rpath and cpath. We assume that ${BSDSRCDIR} is "/usr/src".
+- To avoid such issues we need to add additional promises to each program where it absent using script [addpromise.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/addpromise.py). From my experience only four promises are required: wpath, rpath, cpath and flock. We assume that ${BSDSRCDIR} is "/usr/src".
 ```
 # find /usr/src \( -path /usr/src/gnu -o -path /usr/src/games -o -path /usr/src/regress -o -path /usr/src/sys \) -prune -o -name '*.c' -type f | while read i; do addpromise.py $i; done
 ```
@@ -69,9 +69,7 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 
         while ((ch = getopt(argc, argv, "benstuv")) != -1)
 ```
-
-
-- Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place.
+- Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place. Don't forget to apply patch with adding *-lclang_rt.profile* to LDFLAGS in separate Makefiles.
 ```
 # cd /usr/src
 # COVERAGE=1 COMPILER_VERSION="clang" make clean
