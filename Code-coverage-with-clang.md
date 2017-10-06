@@ -1,5 +1,3 @@
-libcompiler_rt is in OpenBSD source tree, but without required functions (libprofile) - src/lib/libcompiler_rt
-
 ```
 .if defined(COVERAGE)                                  
 
@@ -43,8 +41,9 @@ get-coverage: .PHONY
 - lcov marks: LCOV_EXCL_START and LCOV_EXCL_STOP
 
 
+- unfortunately [libcompiler_rt](https://cvsweb.openbsd.org/cgi-bin/cvsweb/src/lib/libcompiler_rt/) is in OpenBSD source tree, but without required functions (libprofile)
 - ```git clone https://github.com/llvm-mirror/compiler-rt```
-- Apply patch:
+- apply patch:
 ```
 diff --git a/cmake/config-ix.cmake b/cmake/config-ix.cmake
 index 2c395c0fe..e44e7362e 100644
