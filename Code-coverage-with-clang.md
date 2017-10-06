@@ -1,54 +1,33 @@
-clang(1) says you can choose runtime lib:
-```
-       -rtlib=<library>
-              Specify the compiler runtime library to use; supported options
-              are libgcc and compiler-rt. If not specified, platform default
-              will be used.
-
-       -print-libgcc-file-name
-              Print the library path for the currently used compiler runtime
-              library ("libgcc.a" or "libclang_rt.builtins.*.a").
-```
-
-libcompiler_rt is in OpenBSD source tree, but without libprofile - src/lib/libcompiler_rt
-
-
-You can install compiler-rt yourself from https://github.com/llvm-mirror/compiler-rt: 
-```
-# ls -1 /usr/local/lib/openbsd/*rt*
-/usr/local/lib/openbsd/libclang_rt.builtins-i386.a
-/usr/local/lib/openbsd/libclang_rt.builtins-x86_64.a
-```
-But it is compiled without required functions. See output of ```objdump -t /usr/local/lib/openbsd/libclang_rt.builtins-x86_64.a | grep llvm_gcda```
-
-libgcc is still in a build: /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
-
-
+libcompiler_rt is in OpenBSD source tree, but without required functions (libprofile) - src/lib/libcompiler_rt
 
 ```
-# https://github.com/yaneurabeya/scratch/tree/master/coverage-with-shared-libs-freebsd
-#
-.if defined(COVERAGE)
+.if defined(COVERAGE)                                  
 
-.if ${.CURDIR} == ${BSDSRCDIR}
+#.if ${.CURDIR} == ${BSDSRCDIR}
+.if ${.CURDIR} == "/usr/src/src"
 SKIPDIR+=       lib libexec gnu regress games sys
+SKIPDIR+=       usr.sbin/bind usr.sbin/nsd usr.sbin/unbound
 .endif
 
-CFLAGS+=        --coverage # the same: -fprofile-arcs -ftest-coverage
+# -fprofile-arcs -ftest-coverage
+# -fprofile-instr-generate -fcoverage-mapping
+CFLAGS+=        --coverage
 CLEANFILES+=    *.gcov *.gcda *.gcno coverage.info
 
 COMPILER_VERSION?="clang"
 
+LDADD+=         -lclang_rt.profile -lc
+LDFLAGS+=       -lclang_rt.profile -lc
+LIBS+=          -lclang_rt.profile -lc
+
 .if ${COMPILER_VERSION} == "clang"
-#LDADD+=/usr/lib/libprofile_rt.a
-#LDADD+=/usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
-#LIBS+=-lclang_rt.profile -lc
-LDADD+=-lclang_rt.profile -lc
-LDFLAGS+=-lclang_rt.profile -lc
+LDADD+=         -lclang_rt.profile -lc
+LDFLAGS+=       -lclang_rt.profile -lc
+LIBS+=          -lclang_rt.profile -lc
 .elif ${COMPILER_VERSION} == "gcc4" || ${COMPILER_VERSION} == "gcc3"
-LDADD+=-lgcov
-#LIBS+=-lgcov
-#LDADD+=/usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a
+LDADD+=         -lgcov
+LDFLAGS+=       -lgcov
+LIBS+=          -lgcov
 .endif
 
 get-coverage: .PHONY
@@ -58,11 +37,46 @@ get-coverage: .PHONY
 
 .endif # COVERAGE
 ```
-- see llvm-profdata(1) and llvm-cov(1)
 
-it is works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
 
-```cd bin/cat; CFLAGS="--coverage -g" LDADD="-lclang_rt.profile -lc" COVERAGE=1 make```
+- works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
+- lcov marks: LCOV_EXCL_START and LCOV_EXCL_STOP
 
-- //LCOV_EXCL_START
-- //LCOV_EXCL_STOP
+
+- ```git clone https://github.com/llvm-mirror/compiler-rt```
+- Apply patch:
+```
+diff --git a/cmake/config-ix.cmake b/cmake/config-ix.cmake
+index 2c395c0fe..e44e7362e 100644
+--- a/cmake/config-ix.cmake
++++ b/cmake/config-ix.cmake
+@@ -525,12 +525,14 @@ else()
+ endif()
+
+ if (PROFILE_SUPPORTED_ARCH AND NOT LLVM_USE_SANITIZER AND
+-    OS_NAME MATCHES "Darwin|Linux|FreeBSD|Windows|Android")
++    OS_NAME MATCHES "Darwin|Linux|FreeBSD|OpenBSD|Windows|Android")
+   set(COMPILER_RT_HAS_PROFILE TRUE)
+ else()
+   set(COMPILER_RT_HAS_PROFILE FALSE)
+ endif()
+
++set(COMPILER_RT_HAS_PROFILE TRUE)
++
+ if (COMPILER_RT_HAS_SANITIZER_COMMON AND TSAN_SUPPORTED_ARCH AND
+     OS_NAME MATCHES "Darwin|Linux|FreeBSD|Android")
+   set(COMPILER_RT_HAS_TSAN TRUE)
+```
+- ```mkdir build; cd build; cmake ../; make install```
+- ```ln -s /usr/local/lib/openbsd/libclang_rt.profile-x86_64.a /usr/lib/libclang_rt.profile.a```
+- ```cd /usr/src; COMPILER_VERSION=clang COVERAGE=1 make```
+- ```gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html```
+
+- continue to use gcc library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
+- ```clang -lgcov --coverage -rtlib=libgcc cat.c```
+
+
+### Resources
+
+- https://github.com/yaneurabeya/scratch/tree/master/coverage-with-shared-libs-freebsd
+- See llvm-profdata(1) and llvm-cov(1)
