@@ -9,7 +9,7 @@
   * regression tests: [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
   * [Continuous Integration](http://bluhm.genua.de/) made by Alexander Bluhm (bluhm@)
   * https://github.com/qbit/orts (?)
-  * ["OpenBSD Testing Infrastructure Behind bluhm.genua.de"](https://www.youtube.com/watch?v=VMDPyD0FYq8) - Jan Klemkow, EuroBSDcon 2017
+  * [OpenBSD Testing Infrastructure Behind bluhm.genua.de](https://www.youtube.com/watch?v=VMDPyD0FYq8) - Jan Klemkow, EuroBSDcon 2017
   * [Evaluating implementations of SSH by means of model-based testing](http://www.cs.ru.nl/bachelorscripties/2012/Erik_Boss___3007731___Evaluating_implementations_of_SSH_by_means_of_model-based_testing.pdf)
 - [Searchable *BSD dmesgs](http://dmesgd.nycbug.org/index.cgi)
 - Solaris
