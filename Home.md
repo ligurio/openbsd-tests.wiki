@@ -14,8 +14,8 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 * [Benchmarks](wiki/Benchmarks)
 * Code coverage:
   - [Userspace code coverage](wiki/Code-coverage)
-  - [userspace code coverage with Clang](wiki/Code-coverage-with-clang)
-  - [Kernel code coverage]()
+  - [Userspace code coverage with Clang](wiki/Code-coverage-with-clang)
+  - [Kernel code coverage](wiki/Kernel-code-coverage)
 * [Device drivers testing](wiki/Device-drivers-testing)
 * [How to contribute](wiki/How-to-contribute)
 * [How to run tests](wiki/How-to-run-tests)
