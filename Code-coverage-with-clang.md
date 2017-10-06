@@ -1,8 +1,7 @@
 ```
-.if defined(COVERAGE)                                  
+.if defined(COVERAGE)
 
-#.if ${.CURDIR} == ${BSDSRCDIR}
-.if ${.CURDIR} == "/usr/src/src"
+.if ${.CURDIR} == ${BSDSRCDIR}
 SKIPDIR+=       lib libexec gnu regress games sys
 SKIPDIR+=       usr.sbin/bind usr.sbin/nsd usr.sbin/unbound
 .endif
@@ -14,14 +13,10 @@ CLEANFILES+=    *.gcov *.gcda *.gcno coverage.info
 
 COMPILER_VERSION?="clang"
 
-LDADD+=         -lclang_rt.profile -lc
-LDFLAGS+=       -lclang_rt.profile -lc
-LIBS+=          -lclang_rt.profile -lc
-
 .if ${COMPILER_VERSION} == "clang"
 LDADD+=         -lclang_rt.profile -lc
-LDFLAGS+=       -lclang_rt.profile -lc
-LIBS+=          -lclang_rt.profile -lc
+#LDFLAGS+=      -lclang_rt.profile -lc
+#LIBS+=         -lclang_rt.profile -lc
 .elif ${COMPILER_VERSION} == "gcc4" || ${COMPILER_VERSION} == "gcc3"
 LDADD+=         -lgcov
 LDFLAGS+=       -lgcov
@@ -35,10 +30,6 @@ get-coverage: .PHONY
 
 .endif # COVERAGE
 ```
-
-
-- works! - ```gcc --coverage -lgcc --coverage cat.c -o cat```
-- lcov marks: LCOV_EXCL_START and LCOV_EXCL_STOP
 
 ### Clang
 
@@ -77,8 +68,8 @@ index 2c395c0fe..e44e7362e 100644
 - continue to use gcc library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
 - ```COMPILER_VERSION=gcc4 COVERAGE=1 make```
 
-
 ### Resources
 
 - https://github.com/yaneurabeya/scratch/tree/master/coverage-with-shared-libs-freebsd
 - See llvm-profdata(1) and llvm-cov(1)
+- lcov marks: LCOV_EXCL_START and LCOV_EXCL_STOP
