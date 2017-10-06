@@ -78,10 +78,7 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 # COVERAGE=1 COMPILER_VERSION="clang" make
 # make install
 # cd regress; make
-```
-- Now we are ready to gather code coverage information to the report. I found [gcovr](http://gcovr.com/) more useful than standard lcov utility. You can install it using pip. Then execute with following options:
-```
-gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
+# gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
 ```
 
 ### Clang
@@ -111,10 +108,14 @@ index 2c395c0fe..e44e7362e 100644
      OS_NAME MATCHES "Darwin|Linux|FreeBSD|Android")
    set(COMPILER_RT_HAS_TSAN TRUE)
 ```
-- ```mkdir build; cd build; cmake ../; make install```
-- ```ln -s /usr/local/lib/openbsd/libclang_rt.profile-x86_64.a /usr/lib/libclang_rt.profile.a```
-- ```cd /usr/src; COMPILER_VERSION=clang COVERAGE=1 make```
-- ```gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html```
+
+```
+# mkdir build; cd build; cmake ../; make install
+# ln -s /usr/local/lib/openbsd/libclang_rt.profile-x86_64.a /usr/lib/libclang_rt.profile.a
+# cd /usr/src; COMPILER_VERSION=clang COVERAGE=1 make
+# make install
+# gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html
+```
 
 ### GCC
 
