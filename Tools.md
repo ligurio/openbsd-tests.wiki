@@ -47,10 +47,6 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
   * http://webglreport.com/
 * [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
 
-#### Formal verification
-
-* [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html), [source code](https://github.com/mmcco/Verified-BPF)
-
 #### Hypervisor
 
 * [kemufuzzer](https://github.com/jrmuizel/kemufuzzer) - is a tool to test system virtual machines based on emulation or direct native execution
