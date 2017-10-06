@@ -12,7 +12,10 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 
 * [Add a new test](wiki/Add-a-new-test)
 * [Benchmarks](wiki/Benchmarks)
-* [Code coverage](wiki/Code-coverage)
+* Code coverage:
+  - [Userspace code coverage](wiki/Code-coverage)
+  - [userspace code coverage with Clang](wiki/Code-coverage-with-clang)
+  - [Kernel code coverage]()
 * [Device drivers testing](wiki/Device-drivers-testing)
 * [How to contribute](wiki/How-to-contribute)
 * [How to run tests](wiki/How-to-run-tests)
