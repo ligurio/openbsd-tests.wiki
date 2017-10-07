@@ -1,4 +1,6 @@
 * [ ] Code coverage with Clang (required https://compiler-rt.llvm.org/)
+* [ ] CloudStack executor for shell scripts. See https://gist.github.com/ligurio/8dcfb9672d74e73f84bade39110dceae
+* [ ] Google Benchmarks and atomics
 * [ ] OpenBSD kernel code coverage
 * [ ] Make environment automatically in a cloud. [Example](https://gist.github.com/ligurio/8dcfb9672d74e73f84bade39110dceae)
 * [ ] Setup CI connected to CloudStack
