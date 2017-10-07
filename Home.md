@@ -12,6 +12,7 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 
 * [Add a new test](wiki/Add-a-new-test)
 * [Benchmarks](wiki/Benchmarks)
+* [Benchmarks results](wiki/Benchmarks-results)
 * [Code coverage](wiki/Code-coverage)
 * [Device drivers testing](wiki/Device-drivers-testing)
 * [How to contribute](wiki/How-to-contribute)
