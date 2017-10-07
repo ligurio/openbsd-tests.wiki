@@ -21,6 +21,7 @@
 Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 * [System Test Suites](http://www.undeadly.org/cgi?action=article&sid=20030104040723&mode=expanded) - Undeadly, 2003
 * https://github.com/qbit/orts (?)
+* [In-depth fuzz testing of IKE implementations](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
 
 ## Solaris
 
