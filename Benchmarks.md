@@ -20,6 +20,8 @@ The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right no
 - crypto functions (openssl speed?)
 - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
+- https://github.com/google/benchmark
+
 
 ### Resources
 
