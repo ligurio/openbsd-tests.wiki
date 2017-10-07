@@ -19,11 +19,11 @@ The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right no
 - [micro libc benchmark](https://github.com/vext01/openbsd-libc-benchmarks)
 - crypto functions (openssl speed?)
 - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
-- BSD licensed tests from LTP https://github.com/linux-test-project/ltp
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
 
 ### Resources
 
+- [File and Storage System Benchmarking Portal](http://fsbench.filesystems.org/)
 - [Benchmark Comparison of NetBSD 2.0 and FreeBSD 5.3](http://www.feyrer.de/NetBSD/gmcgarry/)  - Gregory McGarry
 - [Benchmarks, Round 2](http://bulk.fefe.de/lk2006/talk.pdf) - Linux-Kongress, 2006
 - [Benchmarking BSD and Linux](http://bulk.fefe.de/scalability/) - F. von Leitner 
