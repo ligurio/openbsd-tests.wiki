@@ -1,6 +1,6 @@
 The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right now list contains only possible parts for such benchmarks.
 
-### Possible targets
+### Possible targets/tests
 
 - network
    - Packet Filter
@@ -10,6 +10,7 @@ The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right no
 - filesystem operations:
    - fsync (https://github.com/hostmaster/POC_fsyncperf)
    - rm/mkdir
+   - [fsx](https://codemonkey.org.uk/projects/fsx/)
 - memory:
    - malloc
    - free
@@ -18,6 +19,8 @@ The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right no
 - [micro libc benchmark](https://github.com/vext01/openbsd-libc-benchmarks)
 - [futex test](https://git.kernel.org/cgit/linux/kernel/git/dvhart/futextest.git)
 - crypto functions (openssl speed?)
+- [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
+- BSD licensed tests from LTP https://github.com/linux-test-project/ltp
 
 ### Resources
 
