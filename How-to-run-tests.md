@@ -1,3 +1,5 @@
+![OpenBSD testing pipeline]https://github.com/ligurio/openbsd-tests/blob/master/tools/process_diagram.svg
+
 ### Test environment
 
 There are two types of environment: physical hardware and virtual instance. There are some pros at contras for each of them. Definitely physical hardware is better because it is an environment used by the most part of OpenBSD users and with physical hardware you avoid bugs and side effects brought to you by virtualization. But not everyone are ready to buy and have [machine room](http://miod.online.fr/machineroom/index.html) for testing purpose. So using virtualization is a tradeoff here.
