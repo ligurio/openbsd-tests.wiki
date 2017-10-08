@@ -29,8 +29,8 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 
 ## Linux (Linux Test Project)
 
-* https://www.kernel.org/doc/ols/2009/ols2009-pages-209-220.pdf
-* https://www.kernel.org/doc/ols/2008/ols2008v2-pages-91-100.pdf
+* [Putting LTP to test—Validating both the Linux kernel and Test-cases](https://www.kernel.org/doc/ols/2009/ols2009-pages-209-220.pdf)
+* [Building a Robust Linux kernel piggybacking The Linux Test Project](https://www.kernel.org/doc/ols/2008/ols2008v2-pages-91-100.pdf)
 * https://launchpad.net/qa-regression-testing
 
 * [Searchable *BSD dmesgs](http://dmesgd.nycbug.org/index.cgi)
