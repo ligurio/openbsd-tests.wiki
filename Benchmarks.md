@@ -1,27 +1,27 @@
-The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right now list contains only possible parts for such benchmarks.
+The idea is simple - make a microbenchmarks for important OpenBSD components.
 
-### Possible targets/tests
+### Possible targets/tests:
 
-- network
-   - Packet Filter
+- Network
    - packet forwarding
-   - proxy
    - network routing
+   - BPF packet drop
+   - BPF acquisition time (per packet)
+   - Packet drop ratio with read delay
+   - BPF read overhead (2 cores)
+   - BPF read overhead (1 core)
    - BPF perf http://repnop.org/bpf.html
-- filesystem operations:
+- Filesystem operations:
    - fsync (https://github.com/hostmaster/POC_fsyncperf)
    - rm/mkdir
    - [fsx](https://codemonkey.org.uk/projects/fsx/)
-- memory:
+- Memory:
    - malloc
-   - free
    - mmap (https://people.freebsd.org/~jkim/mmap_test.c)
-   - memcached (https://github.com/s-hironobu/mcb)
 - [micro libc benchmark](https://github.com/vext01/openbsd-libc-benchmarks)
 - crypto functions (openssl speed?)
 - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
-- https://github.com/google/benchmark
 - http://repnop.org/benchmarks.html
 
 
