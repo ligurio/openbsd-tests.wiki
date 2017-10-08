@@ -7,6 +7,7 @@ The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right no
    - packet forwarding
    - proxy
    - network routing
+   - BPF perf http://repnop.org/bpf.html
 - filesystem operations:
    - fsync (https://github.com/hostmaster/POC_fsyncperf)
    - rm/mkdir
@@ -21,6 +22,7 @@ The idea is simple - make a microbenchmarks for critical OpenBSD parts. Right no
 - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
 - https://github.com/google/benchmark
+- http://repnop.org/benchmarks.html
 
 
 ### Resources
