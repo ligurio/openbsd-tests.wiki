@@ -1,4 +1,4 @@
-![OpenBSD testing pipeline]https://github.com/ligurio/openbsd-tests/blob/master/tools/process_diagram.svg
+![OpenBSD testing pipeline](https://github.com/ligurio/openbsd-tests/blob/master/tools/process_diagram.svg)
 
 ### Test environment
 
