@@ -11,7 +11,6 @@
 
 ### References
 
-- [coverage-report-server.py](https://github.com/llvm-mirror/llvm/blob/master/tools/sancov/coverage-report-server.py)
 - See llvm-profdata(1) and llvm-cov(1)
 - [Clang: Source-based Code Coverage](https://clang.llvm.org/docs/SourceBasedCodeCoverage.html)
 - [OpenBSD FAQ - Building the System from Source](https://www.openbsd.org/faq/faq5.html)
