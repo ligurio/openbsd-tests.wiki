@@ -31,7 +31,7 @@ get-coverage: .PHONY
 .endif # COVERAGE
 ```
 
-- Since version OpenBSD 5.9includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data. You will get SIGABRT in target testing binary on attempt to run tests with it:
+- Since version OpenBSD 5.9 includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data. You will get SIGABRT in target testing binary on attempt to run tests with it:
 ```
 Testing suffix "/usr/bin/gcc" "xx"
 ===> bc
