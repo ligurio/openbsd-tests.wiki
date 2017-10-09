@@ -55,3 +55,9 @@ git clone https://github.com/ligurio/openbsd-tests/
 ```
 pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=report-`date +%Y-%m-%d`.xml
 ```
+
+### regress tests dependencies
+
+- python-2.7
+- scapy
+- py-libdnet
