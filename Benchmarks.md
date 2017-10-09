@@ -2,6 +2,8 @@ The idea is simple - make a microbenchmarks for important OpenBSD components.
 
 ### Possible targets/tests:
 
+- CPU
+   - IPI cost
 - Network
    - packet forwarding
    - network routing
