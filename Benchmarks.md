@@ -8,6 +8,7 @@ The idea is simple - make a microbenchmarks for important OpenBSD components.
    - packet forwarding
    - network routing
    - BPF perf http://repnop.org/bpf.html
+   - [ FRuG: A benchmark for packet forwarding in future networks ](https://sci-hub.cc/10.1109/pccc.2010.5682304)
 - Filesystem operations:
    - [fsx](https://codemonkey.org.uk/projects/fsx/)
    - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
