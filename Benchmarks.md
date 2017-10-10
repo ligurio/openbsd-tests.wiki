@@ -7,12 +7,12 @@ The idea is simple - make a microbenchmarks for important OpenBSD components.
 - Network
    - packet forwarding
    - network routing
-   - BPF packet drop
-   - BPF acquisition time (per packet)
-   - Packet drop ratio with read delay
-   - BPF read overhead (2 cores)
-   - BPF read overhead (1 core)
    - BPF perf http://repnop.org/bpf.html
+     - BPF packet drop
+     - BPF acquisition time (per packet)
+     - Packet drop ratio with read delay
+     - BPF read overhead (2 cores)
+     - BPF read overhead (1 core)
 - Filesystem operations:
    - [fsx](https://codemonkey.org.uk/projects/fsx/)
    - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
