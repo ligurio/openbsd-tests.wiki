@@ -14,14 +14,9 @@ The idea is simple - make a microbenchmarks for important OpenBSD components.
    - BPF read overhead (1 core)
    - BPF perf http://repnop.org/bpf.html
 - Filesystem operations:
-   - fsync (https://github.com/hostmaster/POC_fsyncperf)
    - [fsx](https://codemonkey.org.uk/projects/fsx/)
    - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
-- Memory:
-   - malloc
-   - mmap (https://people.freebsd.org/~jkim/mmap_test.c)
-   - [micro libc benchmark](https://github.com/vext01/openbsd-libc-benchmarks)
-- crypto functions (openssl speed?)
+- Crypto functions (openssl speed?)
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
 - http://repnop.org/benchmarks.html
 
