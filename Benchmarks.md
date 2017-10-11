@@ -2,8 +2,6 @@ The idea is simple - make a microbenchmarks for important OpenBSD components.
 
 ### Possible targets/tests:
 
-- CPU
-   - IPI cost
 - Network
    - packet forwarding
    - network routing
@@ -14,6 +12,7 @@ The idea is simple - make a microbenchmarks for important OpenBSD components.
    - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
 - http://repnop.org/benchmarks.html
+- https://github.com/rigtorp/ipc-bench
 
 ### Resources
 
