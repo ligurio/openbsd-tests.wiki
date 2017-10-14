@@ -2,22 +2,15 @@ The idea is simple - make a microbenchmarks for important OpenBSD components.
 
 ### Possible targets/tests:
 
-- Network
-   - packet forwarding
-   - network routing
-   - BPF perf http://repnop.org/bpf.html
-   - [FRuG: A benchmark for packet forwarding in future networks ](https://sci-hub.cc/10.1109/pccc.2010.5682304)
-- Filesystem operations:
-   - [fsx](https://codemonkey.org.uk/projects/fsx/)
-   - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
+- BPF perf http://repnop.org/bpf.html
+- [fsx](https://codemonkey.org.uk/projects/fsx/)
+- [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
 - http://repnop.org/benchmarks.html
 - https://github.com/rigtorp/ipc-bench
 
 ### Resources
 
-- [Evaluating the Cost of Atomic Operations on
-Modern Architectures](https://htor.inf.ethz.ch/publications/img/atomic-bench.pdf)
 - [Comparing the performance of atomic, spinlock and mutex](http://demin.ws/blog/english/2012/05/05/atomic-spinlock-mutex/)
 - [Linux MultiThreading Benchmarks](http://www.roylongbottom.org.uk/linux%20multithreading%20benchmarks.htm)
 - [File and Storage System Benchmarking Portal](http://fsbench.filesystems.org/)
@@ -28,4 +21,3 @@ Modern Architectures](https://htor.inf.ethz.ch/publications/img/atomic-bench.pdf
 - [3rd party benchmarks on OpenBSD](http://openports.se/benchmarks)
 - [3rd party benchmarks on FreeBSD](https://www.freebsd.org/ports/benchmarks.html)
 - [How not to lie with statistics: the correct way to summarize benchmark results](http://citeseerx.ist.psu.edu/viewdoc/download?rep=rep1&type=pdf&doi=10.1.1.174.8565)
-- [Benchmarking network processors](http://www.da.isy.liu.se/pubs/ehliar/ehliar-ssocc2004.pdf)
