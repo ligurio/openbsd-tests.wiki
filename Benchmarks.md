@@ -11,7 +11,6 @@ The idea is simple - make a microbenchmarks for important OpenBSD components.
 
 ### Resources
 
-- [Comparing the performance of atomic, spinlock and mutex](http://demin.ws/blog/english/2012/05/05/atomic-spinlock-mutex/)
 - [Linux MultiThreading Benchmarks](http://www.roylongbottom.org.uk/linux%20multithreading%20benchmarks.htm)
 - [File and Storage System Benchmarking Portal](http://fsbench.filesystems.org/)
 - [Benchmark Comparison of NetBSD 2.0 and FreeBSD 5.3](http://www.feyrer.de/NetBSD/gmcgarry/)  - Gregory McGarry
