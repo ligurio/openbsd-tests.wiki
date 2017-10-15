@@ -1,6 +1,6 @@
-* [ ] Code coverage with Clang
+* [x] Code coverage with Clang
+* [x] Google Benchmarks and atomics
 * [ ] OpenBSD kernel code coverage
 * [ ] cs-execute.py: CloudStack executor for shell scripts. See https://gist.github.com/ligurio/8dcfb9672d74e73f84bade39110dceae
-* [ ] Google Benchmarks and atomics
 * [ ] Check shell scripts with shellcheck
 * [ ] Setup [patchwork](https://github.com/getpatchwork/patchwork) for tech@ and run tests from it. see [example](https://patchwork.criu.org/project/criu/series/?ordering=-last_updated)
