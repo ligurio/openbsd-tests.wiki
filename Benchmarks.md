@@ -1,13 +1,10 @@
-The idea is simple - make a microbenchmarks for important OpenBSD components.
+The idea is simple - make a set of microbenchmarks for critical OpenBSD parts.
 
 ### Possible targets/tests:
 
-- BPF perf http://repnop.org/bpf.html
 - [fsx](https://codemonkey.org.uk/projects/fsx/)
 - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
-- http://repnop.org/benchmarks.html
-- https://github.com/rigtorp/ipc-bench
 
 ### Resources
 
