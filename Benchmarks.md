@@ -1,3 +1,8 @@
+«If you can’t measure it, you can’t improve it» — Peter Drucker 
+
+«Faster crap is still crap.» — [Ingo Molnar](https://lwn.net/Articles/372579/)
+
+
 The idea is simple - make a set of microbenchmarks for critical OpenBSD parts.
 
 ### Possible targets/tests:
