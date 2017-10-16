@@ -10,6 +10,9 @@ The idea is simple - make a set of microbenchmarks for critical OpenBSD parts.
 - [fsx](https://codemonkey.org.uk/projects/fsx/)
 - [postmark](http://fsbench.filesystems.org/bench/postmark-1_5.c)
 - ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/
+- https://github.com/linux-test-project/ltp/tree/master/testcases/open_posix_testsuite/conformance/interfaces/mmap
+- https://github.com/linux-test-project/ltp/blob/master/testcases/kernel/sched/tool/time-schedule.c
+- https://github.com/linux-test-project/ltp/blob/master/testcases/open_posix_testsuite/conformance/interfaces/pthread_rwlock_init/1-1.c
 
 ### Resources
 
