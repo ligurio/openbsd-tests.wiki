@@ -62,6 +62,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
   * [Cardinal Pill Testing of System Virtual Machines](https://www.usenix.org/sites/default/files/conference/protected-files/sec14_slides_shi-hao.pdf)
   * QTest https://www.linux-kvm.org/images/4/43/03x09-TestingQEMU.pdf
   * [Model based tests generation for processor verification](https://www.aaai.org/Papers/IAAI/1994/IAAI94-010.pdf)
+  * [Model Based Test Generation for Microprocessor Architecture Validation](https://s3.amazonaws.com/academia.edu.documents/45593856/Model_Based_Test_Generation_for_Micropro20160513-2990-141d7jt.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1508167618&Signature=2bJ1G3kZKfQaJdUrSIrEz3DjeXY%3D&response-content-disposition=inline%3B%20filename%3DModel_Based_Test_Generation_for_Micropro.pdf)
   * KEmufuzzer: [Testing CPU Emulators](http://roberto.greyhats.it/pubs/issta09.pdf)
   * KEmufuzzer: [Testing system virtual machines](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)
   * KEmufuzzer: [A fistful of red-pills: How to automatically generate procedures to detect CPU emulators](http://roberto.greyhats.it/pubs/woot09.pdf)
