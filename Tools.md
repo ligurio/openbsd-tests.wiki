@@ -57,7 +57,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
   * [Testing the Xen Hypervisor and Linux Virtual Machines](https://www.kernel.org/doc/ols/2005/ols2005v1-pages-279-288.pdf)
   * [When virtualization encounters AFL](https://www.blackhat.com/docs/eu-16/materials/eu-16-Li-When-Virtualization-Encounters-AFL-A-Portable-Virtual-Device-Fuzzing-Framework-With-AFL.pdf)
   * [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
-  * [Virtualization nanobenchmarks](https://www.vmware.com/pdf/asplos235_adams.pdf)
+  * [A Comparison of Software and Hardware Techniques for x86 Virtualization](https://www.vmware.com/pdf/asplos235_adams.pdf) - Keith Adams, Ole Agesen
   * [Cardinal Pill Testing of System Virtual Machines](https://www.usenix.org/sites/default/files/conference/protected-files/sec14_slides_shi-hao.pdf)
   * QTest https://www.linux-kvm.org/images/4/43/03x09-TestingQEMU.pdf
   * [Model based tests generation for processor verification](https://www.aaai.org/Papers/IAAI/1994/IAAI94-010.pdf)
