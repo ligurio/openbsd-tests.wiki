@@ -50,6 +50,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
   * sysutils/crashme
   * https://github.com/rcvalle/vmmfuzzer
   * https://github.com/xoreaxeaxeax/sandsifter
+  * https://github.com/jrmuizel/kemufuzzer/
 * QEMU disk images http://wiki.qemu-project.org/Testing/System_Images
 * LTP http://wiki.qemu-project.org/Testing/LTP
 * USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/)
