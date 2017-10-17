@@ -54,7 +54,9 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 * QEMU disk images http://wiki.qemu-project.org/Testing/System_Images
 * LTP http://wiki.qemu-project.org/Testing/LTP
 * USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/)
-* Papers:
+
+#### Papers
+
   * [Testing the Xen Hypervisor and Linux Virtual Machines](https://www.kernel.org/doc/ols/2005/ols2005v1-pages-279-288.pdf)
   * [When virtualization encounters AFL](https://www.blackhat.com/docs/eu-16/materials/eu-16-Li-When-Virtualization-Encounters-AFL-A-Portable-Virtual-Device-Fuzzing-Framework-With-AFL.pdf)
   * [FrobOS is turning 10: What can you learn from a 10 year old?](https://labs.vmware.com/vmtj/frobos-is-turning-10-what-can-you-learn-from-a-10-year-old)
