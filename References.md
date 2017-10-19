@@ -22,6 +22,8 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 * [System Test Suites](http://www.undeadly.org/cgi?action=article&sid=20030104040723&mode=expanded) - Undeadly, 2003
 * https://github.com/qbit/orts (?)
 * [In-depth fuzz testing of IKE implementations](ftp://ftp.inf.ethz.ch/pub/publications/tech-reports/7xx/747.pdf)
+* Finding Predictors of Field Defects for Open Source Software Systems in Commonly Available Data Sources: a Case Study of OpenBSD - Paul Luo Li, Jim Herbsleb, Mary Shaw
+* Forecasting Field Defect Rates Using a Combined Time-based and Metrics-based Approach: a Case Study of OpenBSD - Paul Luo Li, Jim Herbsleb, Mary Shaw 
 
 ## Solaris
 
