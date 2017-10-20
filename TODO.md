@@ -1,6 +1,6 @@
 * [x] Code coverage with Clang
 * [x] Google Benchmarks and atomics
-* [ ] check CPU bugs in emulator https://github.com/cirosantilli/x86-assembly-cheat/blob/master/cpu-bugs.md
+* [ ] https://github.com/ligurio/kvm-unit-tests
 * [ ] OpenBSD kernel code coverage
 * [ ] cs-execute.py: CloudStack executor for shell scripts. See https://gist.github.com/ligurio/8dcfb9672d74e73f84bade39110dceae
 * [ ] Check shell scripts with shellcheck
