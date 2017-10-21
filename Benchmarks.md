@@ -13,6 +13,8 @@ The idea is simple - make a set of microbenchmarks for critical OpenBSD parts.
 - https://github.com/linux-test-project/ltp/tree/master/testcases/open_posix_testsuite/conformance/interfaces/mmap
 - https://github.com/linux-test-project/ltp/blob/master/testcases/kernel/sched/tool/time-schedule.c
 - https://github.com/linux-test-project/ltp/blob/master/testcases/open_posix_testsuite/conformance/interfaces/pthread_rwlock_init/1-1.c
+- https://git.musl-libc.org/cgit/libc-bench/
+- https://git.musl-libc.org/cgit/libc-testsuite/
 
 ### Resources
 
