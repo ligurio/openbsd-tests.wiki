@@ -7,7 +7,7 @@ The idea is simple - make a set of microbenchmarks for critical OpenBSD parts.
 
 - [Linux MultiThreading Benchmarks](http://www.roylongbottom.org.uk/linux%20multithreading%20benchmarks.htm)
 - [File and Storage System Benchmarking Portal](http://fsbench.filesystems.org/)
-- [Benchmark Comparison of NetBSD 2.0 and FreeBSD 5.3](http://www.feyrer.de/NetBSD/gmcgarry/) ([source](- ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/))  - Gregory McGarry
+- [Benchmark Comparison of NetBSD 2.0 and FreeBSD 5.3](http://www.feyrer.de/NetBSD/gmcgarry/) ([source](ftp://ftp.netbsd.org/pub/NetBSD/misc/gmcgarry/bench/))  - Gregory McGarry
 - [Benchmarks, Round 2](http://bulk.fefe.de/lk2006/talk.pdf) - Linux-Kongress, 2006
 - [Benchmarking BSD and Linux](http://bulk.fefe.de/scalability/) - F. von Leitner 
 - [feyrer.de](http://www.feyrer.de/NetBSD/bx/blosxom.cgi/index.front?-tags=benchmark) - posts with tag 'benchmark'
