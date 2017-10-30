@@ -56,8 +56,22 @@ git clone https://github.com/ligurio/openbsd-tests/
 pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=report-`date +%Y-%m-%d`.xml
 ```
 
-### regress tests dependencies
+### How to run regress tests
 
 - python-2.7
-- scapy
-- py-libdnet
+- scapy (sys/net, sys/netinet, sys/netinet6)
+- py-libdnet (sys/net, sys/netinet, sys/netinet6)
+- p5-Net-Flow (sys/net/pflow)
+- p5-BSD-Socket-Splice (sys/kern/sosplice)
+- p5-IO-Socket-INET6 (usr.sbin/syslogd)
+- p5-File-Slurp (sys/fileops)
+- p5-BSD-Resource (usr.sbin/syslogd)
+- p5-IO-Socket-SSL (usr.sbin/syslogd)
+- p5-ldap (usr.sbin/ldapd)
+- openldap-client (usr.sbin/ldapd)
+- p5-AnyEvent (usr.sbin/ospfd)
+- p5-Hash-Merge (usr.sbin/ospfd)
+- YAML? (usr.sbin/ospfd)
+- p5-NetPacket (usr.sbin/switchd)
+- p5-Net-Pcap (usr.sbin/switchd)
+- p5-Crypt-Random (usr.sbin/switchd)
