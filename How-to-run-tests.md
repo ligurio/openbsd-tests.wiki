@@ -71,7 +71,7 @@ pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=rep
 - openldap-client (usr.sbin/ldapd)
 - p5-AnyEvent (usr.sbin/ospfd)
 - p5-Hash-Merge (usr.sbin/ospfd)
-- YAML? (usr.sbin/ospfd)
+- p5-YAML-1.19 (usr.sbin/ospfd)
 - p5-NetPacket (usr.sbin/switchd)
 - p5-Net-Pcap (usr.sbin/switchd)
 - p5-Crypt-Random (usr.sbin/switchd)
