@@ -74,7 +74,7 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 # cd /usr/src
 # COVERAGE=1 COMPILER_VERSION="clang" make clean
 # COVERAGE=1 COMPILER_VERSION="clang" make
-# make install
+# COVERAGE=1 make install
 # cd regress; make
 # gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
 ```
