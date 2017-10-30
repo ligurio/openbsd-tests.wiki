@@ -2,6 +2,7 @@ The idea is simple - make a set of microbenchmarks for critical OpenBSD parts.
 
 - https://git.musl-libc.org/cgit/libc-bench/
 - https://git.musl-libc.org/cgit/libc-testsuite/
+- https://github.com/mpieuchot/libpthread-regress
 
 ### Resources
 
