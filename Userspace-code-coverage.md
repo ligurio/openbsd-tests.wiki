@@ -119,10 +119,3 @@ index 2c395c0fe..e44e7362e 100644
 
 - continue to use gcc library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
 - ```COMPILER_VERSION=gcc4 COVERAGE=1 make```
-
-
-### TODO
-
-- usr.bin/ssh
-- sys/ - [Kernel code coverage](Kernel-code-coverage)
-- usr.sbin/vmd
