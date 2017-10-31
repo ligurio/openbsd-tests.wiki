@@ -7,6 +7,7 @@
 - [Tiny SCSI emulator](https://hackaday.io/project/18974-tiny-scsi-emulator)
 - [umap2](https://github.com/nccgroup/umap2) is USB host security assessment tool, bugs reported to the [bugs@](https://marc.info/?l=openbsd-bugs&m=147015973429632&w=2)
 - [ddverify](http://www.cprover.org/ddverify/)
+- [Formal Verification of Linux Device Drivers](http://www.cprover.org/dissertations/thesis-Witkowski.pdf)
 
 ### Firmware testing
 
