@@ -36,6 +36,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 * [x11/rendercheck](http://ports.su/x11/rendercheck)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
 * https://github.com/mpieuchot/libpthread-regress
+* https://github.com/djmdjm/openssh-fuzz-cases
 * [GLFuzz](http://www.imperialinnovations.co.uk/media/uploads/files/8213-GLFuzz-WP.pdf)
   * http://glslsandbox.com/
   * http://webglreport.com/
