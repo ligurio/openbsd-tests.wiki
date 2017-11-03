@@ -1,3 +1,5 @@
+Install packages: cmake python-2.7 git
+
 ```
 .if defined(COVERAGE)
 
