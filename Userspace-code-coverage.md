@@ -4,6 +4,7 @@ Install packages
 - llvm (to build compiler-rt)
 - python-2.7
 - git
+- py-pip (gcovr)
 
 ```
 .if defined(COVERAGE)
@@ -77,14 +78,6 @@ index ed28a7f44bf..9a1d17c4a2f 100644
         while ((ch = getopt(argc, argv, "benstuv")) != -1)
 ```
 - Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place. Don't forget to apply patch with adding *-lclang_rt.profile* to LDFLAGS in separate Makefiles.
-```
-# cd /usr/src
-# COVERAGE=1 COMPILER_VERSION="clang" make clean
-# COVERAGE=1 COMPILER_VERSION="clang" make
-# COVERAGE=1 make install
-# cd regress; make
-# gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
-```
 
 ### Clang
 
@@ -117,12 +110,20 @@ index 2c395c0fe..e44e7362e 100644
 ```
 # mkdir build; cd build; cmake ../; make install
 # ln -s /usr/local/lib/openbsd/libclang_rt.profile-x86_64.a /usr/lib/libclang_rt.profile.a
-# cd /usr/src; COMPILER_VERSION=clang COVERAGE=1 make
-# make install
-# gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html
 ```
 
 ### GCC
 
 - continue to use gcc library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
 - ```COMPILER_VERSION=gcc4 COVERAGE=1 make```
+
+
+```
+# cd /usr/src
+# COVERAGE=1 COMPILER_VERSION="clang" make clean
+# COVERAGE=1 COMPILER_VERSION="clang" make
+# COVERAGE=1 make install
+# cd regress; make
+# gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
+# gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html
+```
