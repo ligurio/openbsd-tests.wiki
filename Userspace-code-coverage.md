@@ -123,7 +123,7 @@ index 2c395c0fe..e44e7362e 100644
 # COVERAGE=1 COMPILER_VERSION="clang" make clean
 # COVERAGE=1 COMPILER_VERSION="clang" make
 # COVERAGE=1 make install
-# cd regress; make
+# make -C regress
 # gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
 # gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html
 ```
