@@ -12,24 +12,22 @@
 #### /etc/mk.conf
 
 ```
+COMPILER_VERSION?=clang
+
+SKIPDIR+=       sbin/fsck_ffs sbin/fsdb sbin/newfs_ext2fs
+
 .if defined(COVERAGE)
 
-.if ${.CURDIR} == ${BSDSRCDIR}
 SKIPDIR+=       lib libexec gnu games sys regress/lib regress/libexec regress/sys
 SKIPDIR+=       usr.sbin/bind usr.sbin/nsd usr.sbin/unbound
-.endif
 
-# -fprofile-arcs -ftest-coverage
-# -fprofile-instr-generate -fcoverage-mapping
 CFLAGS+=        --coverage
 CLEANFILES+=    *.gcov *.gcda *.gcno coverage.info
 
-COMPILER_VERSION?="clang"
-
 .if ${COMPILER_VERSION} == "clang"
-LDADD+=         -lclang_rt.profile -lc
-#LDFLAGS+=      -lclang_rt.profile -lc
-LIBS+=         -lclang_rt.profile -lc
+LDADD+=         -lclang_rt.profile
+LDFLAGS+=       -lclang_rt.profile
+LIBS+=          -lclang_rt.profile
 .elif ${COMPILER_VERSION} == "gcc4" || ${COMPILER_VERSION} == "gcc3"
 LDADD+=         -lgcov
 LDFLAGS+=       -lgcov
