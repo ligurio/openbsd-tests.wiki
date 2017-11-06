@@ -136,6 +136,5 @@ index 2c395c0fe..e44e7362e 100644
 # COVERAGE=1 COMPILER_VERSION=clang make
 # make install
 # make -C regress # don't forget to install regress dependencies (https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests#how-to-run-regress-tests)
-# gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
-# gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html
+# gcovr --verbose --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
 ```
