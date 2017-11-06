@@ -131,7 +131,6 @@ index 2c395c0fe..e44e7362e 100644
 # make clean
 # make -C lib
 # make -C libexec
-# make -C gnu
 # COVERAGE=1 COMPILER_VERSION=clang make clean
 # COVERAGE=1 COMPILER_VERSION=clang make
 # make install
