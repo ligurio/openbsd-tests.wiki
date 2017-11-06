@@ -77,7 +77,7 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 
         while ((ch = getopt(argc, argv, "benstuv")) != -1)
 ```
-- Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place. Don't forget to apply patch with adding *-lclang_rt.profile* to LDFLAGS in separate Makefiles.
+- Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place.
 
 ### Clang
 
@@ -114,16 +114,19 @@ index 2c395c0fe..e44e7362e 100644
 
 ### GCC
 
-- continue to use gcc library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
-- ```COMPILER_VERSION=gcc4 COVERAGE=1 make```
-
+- create symlink for gcov library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
+- use COMPILER_VERSION=gcc4 instead of clang
 
 ```
 # cd /usr/src
+# make clean
+# make -C lib
+# make -C libexec
+# make -C gnu
 # COVERAGE=1 COMPILER_VERSION=clang make clean
 # COVERAGE=1 COMPILER_VERSION=clang make
 # make install
-# make -C regress
+# make -C regress # don't forget to install regress dependencies (https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests#how-to-run-regress-tests)
 # gcovr --html --html-details --output=coverage.html --verbose --keep --print-summary --root `pwd` .
 # gcovr -v -r . --html --html-details --gcov-executable="llvm-cov gcov" -o coverage.html
 ```
