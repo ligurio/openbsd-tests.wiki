@@ -9,6 +9,14 @@
 - py-pip (gcovr)
 - pip install gcovr
 
+```
+$ cd /usr/src
+$ ftp https://mirror.yandex.ru/pub/OpenBSD/6.2/src.tar.gz
+$ ftp https://mirror.yandex.ru/pub/OpenBSD/6.2/sys.tar.gz
+$ tar xvzf src.tar.gz
+$ tar xvzf sys.tar.gz
+```
+
 #### /etc/mk.conf
 
 ```
