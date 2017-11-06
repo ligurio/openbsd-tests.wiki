@@ -36,11 +36,6 @@ LDFLAGS+=       -lgcov
 LIBS+=          -lgcov
 .endif
 
-get-coverage: .PHONY
-        lcov --gcov-tool ${GCOV} --capture \
-            --directory ${.OBJDIR} --output-file ${.OBJDIR}/coverage.info
-        genhtml coverage.info --output-directory output
-
 .endif # COVERAGE
 ```
 #### Enhance pledge promises in a source files
