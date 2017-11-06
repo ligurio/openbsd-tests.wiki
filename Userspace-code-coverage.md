@@ -45,7 +45,7 @@ get-coverage: .PHONY
 ```
 #### Enhance pledge promises in a source files
 
-- Since version OpenBSD 5.9 includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data. You will get SIGABRT in target testing binary on attempt to run tests with it:
+Since version 5.9 OpenBSD includes pledge() system call. It is a useful for mitigation security attacks but unfortunately it prevents to collecting of code coverage data. You will get SIGABRT in a target testing binary on attempt to run tests with it:
 ```
 Testing suffix "/usr/bin/gcc" "xx"
 ===> bc
@@ -62,7 +62,8 @@ tee(79812): syscall 5 "rpath"
 Abort trap (core dumped)
 #
 ```
-- To avoid such issues we need to add additional promises to each program where it absent using script [addpromise.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/addpromise.py). From my experience only four promises are required: wpath, rpath, cpath and flock. We assume that ${BSDSRCDIR} is "/usr/src".
+
+To avoid such issues we need to add additional promises to each program where it absent using script [addpromise.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/addpromise.py). From my experience only four promises are required: wpath, rpath, cpath and flock. We assume that ${BSDSRCDIR} is "/usr/src".
 ```
 # find /usr/src -name '*.c' -type f | while read i; do python addpromise.py $i; done
 ```
@@ -123,7 +124,7 @@ index 2c395c0fe..e44e7362e 100644
 - create symlink for gcov library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
 - use COMPILER_VERSION=gcc4 instead of clang
 
-### Coverage measurement
+### Code coverage measurement
 
 ```
 # cd /usr/src
