@@ -1,4 +1,4 @@
-### Preparation
+## Preparation
 
 #### Install required packages:
 
@@ -124,7 +124,7 @@ index 2c395c0fe..e44e7362e 100644
 - create symlink for gcov library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
 - use COMPILER_VERSION=gcc4 instead of clang
 
-### Code coverage measurement
+## Code coverage measurement
 
 ```
 # cd /usr/src
