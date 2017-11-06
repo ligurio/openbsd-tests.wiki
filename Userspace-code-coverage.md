@@ -10,7 +10,7 @@ Install packages
 .if defined(COVERAGE)
 
 .if ${.CURDIR} == ${BSDSRCDIR}
-SKIPDIR+=       lib libexec gnu regress games sys
+SKIPDIR+=       lib libexec gnu games sys regress/lib regress/libexec regress/sys
 SKIPDIR+=       usr.sbin/bind usr.sbin/nsd usr.sbin/unbound
 .endif
 
