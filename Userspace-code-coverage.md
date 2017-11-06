@@ -1,10 +1,15 @@
-Install packages
+### Preparation
+
+#### Install required packages:
 
 - cmake (to build compiler-rt)
 - llvm (to build compiler-rt)
 - python-2.7
 - git
 - py-pip (gcovr)
+- pip install gcovr
+
+#### /etc/mk.conf
 
 ```
 .if defined(COVERAGE)
@@ -38,6 +43,7 @@ get-coverage: .PHONY
 
 .endif # COVERAGE
 ```
+#### Enhance pledge promises in a source files
 
 - Since version OpenBSD 5.9 includes pledge() system call. It is a useful for mitigation security attacks but also it prevents collecting of code coverage data. You will get SIGABRT in target testing binary on attempt to run tests with it:
 ```
@@ -79,7 +85,7 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 ```
 - Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place.
 
-### Clang
+#### Clang
 
 - unfortunately [libcompiler_rt](https://cvsweb.openbsd.org/cgi-bin/cvsweb/src/lib/libcompiler_rt/) is in OpenBSD source tree, but without required functions (libprofile)
 - ```git clone https://github.com/llvm-mirror/compiler-rt```
@@ -112,10 +118,12 @@ index 2c395c0fe..e44e7362e 100644
 # ln -s /usr/local/lib/openbsd/libclang_rt.profile-x86_64.a /usr/lib/libclang_rt.profile.a
 ```
 
-### GCC
+#### GCC
 
 - create symlink for gcov library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
 - use COMPILER_VERSION=gcc4 instead of clang
+
+### Coverage measurement
 
 ```
 # cd /usr/src
