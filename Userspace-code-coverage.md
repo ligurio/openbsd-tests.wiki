@@ -47,6 +47,10 @@ LIBS+=          -lgcov
 .endif
 
 .endif # COVERAGE
+
+.if ${.CURDIR} == "/usr/src/regress/sbin/iked/parser"
+LDADD+=         -lclang_rt.profile
+.endif
 ```
 #### Enhance pledge promises in a source files
 
@@ -139,6 +143,6 @@ index 2c395c0fe..e44e7362e 100644
 # COVERAGE=1 COMPILER_VERSION="clang" make clean
 # COVERAGE=1 COMPILER_VERSION="clang" make
 # COVERAGE=1 COMPILER_VERSION="clang" make install
-# COVERAGE=1 COMPILER_VERSION="clang" make -C regress # don't forget to install regress dependencies (https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests#how-to-run-regress-tests)
+# make -C regress # don't forget to install regress dependencies (https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests#how-to-run-regress-tests)
 # gcovr --html --html-details --output=coverage.html --verbose --exclude-directories="regress" --print-summary --root `pwd` .
 ```
