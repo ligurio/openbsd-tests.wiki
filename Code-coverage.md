@@ -11,6 +11,7 @@
 
 ### TODO
 
-- usr.bin/ssh
+- addpromise.py works wrong with breaking lines, like http://bxr.su/OpenBSD/usr.bin/ftp/main.c#470
+- addpromise.py should process *.y files too (usr.bin/bc)
+- missed aplications: usr.bin/ssh, usr.sbin/vmd
 - sys/ - [Kernel code coverage](Kernel-code-coverage)
-- usr.sbin/vmd
