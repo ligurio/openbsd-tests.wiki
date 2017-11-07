@@ -24,12 +24,14 @@ $ tar xvzf sys.tar.gz
 ```
 COMPILER_VERSION?=clang
 
-SKIPDIR+=       sbin/fsck_ffs sbin/fsdb sbin/newfs_ext2fs
-
-.if defined(COVERAGE)
+#SKIPDIR+=       sbin/fsck_ffs sbin/fsdb sbin/newfs_ext2fs lib/libpcap sbin/fsck_ext2fs sbin/pfctl gnu sys
 
 SKIPDIR+=       lib libexec gnu games sys regress/lib regress/libexec regress/sys
-SKIPDIR+=       usr.sbin/bind usr.sbin/nsd usr.sbin/unbound
+SKIPDIR+=       usr.sbin/bind           # configure: error: C compiler cannot create executables
+SKIPDIR+=       usr.sbin/nsd            # configure: error: C compiler cannot create executables
+SKIPDIR+=       usr.sbin/unbound        # configure: error: C compiler cannot create executables
+
+.if defined(COVERAGE)
 
 CFLAGS+=        --coverage
 CLEANFILES+=    *.gcov *.gcda *.gcno coverage.info
