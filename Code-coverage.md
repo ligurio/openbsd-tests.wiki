@@ -12,7 +12,7 @@
 ### TODO
 
 - addpromise.py works wrong with breaking lines, like http://bxr.su/OpenBSD/usr.bin/ftp/main.c#470
-- addpromise.py should process *.y files too (usr.bin/bc)
+- ~~addpromise.py should process *.y files too (usr.bin/bc)~~
 - missed applications:
   - bin/csh
   - ~~sbin/newfs~~, ~~sbin/ipsecctl~~, ~~sbin/isakmpd~~, ~~sbin/pfctl~~
