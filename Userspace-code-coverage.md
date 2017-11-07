@@ -24,9 +24,14 @@ $ tar xvzf sys.tar.gz
 ```
 COMPILER_VERSION?=clang
 
-#SKIPDIR+=       sbin/fsck_ffs sbin/fsdb sbin/newfs_ext2fs lib/libpcap sbin/fsck_ext2fs sbin/pfctl gnu sys
-
-SKIPDIR+=       lib libexec gnu games sys regress/lib regress/libexec regress/sys
+SKIPDIR+=       lib
+SKIPDIR+=       libexec                 # there are no regress tests for these components except ld.so
+SKIPDIR+=       gnu                     # code coverage of external parts is not interested
+SKIPDIR+=       games                   # code coverage of games is not interested
+SKIPDIR+=       sys
+SKIPDIR+=       regress/lib             # added to save time on running tests
+SKIPDIR+=       regress/libexec         # added to save time on running tests
+SKIPDIR+=       regress/sys             # added to save time on running tests
 SKIPDIR+=       usr.sbin/bind           # configure: error: C compiler cannot create executables
 SKIPDIR+=       usr.sbin/nsd            # configure: error: C compiler cannot create executables
 SKIPDIR+=       usr.sbin/unbound        # configure: error: C compiler cannot create executables
