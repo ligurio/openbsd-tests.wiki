@@ -1,4 +1,18 @@
-### How-To
+## Reasons to measure code coverage
+
+#### Optimization
+
+GCOV identifies the sections in the code that are heavy executed, using which we’ll be able to focus on optimizing the parts of the code which are executed often.
+
+#### Identifying dead code
+
+Any code that got compiled but never got executed on any possible scenario can be found using GCOV. Removing such code can help in reducing the memory footprint of the program. This can be vital information for programs running on embedded platforms.
+
+#### Reliability of testing
+
+The coverage report can help in identifying the gaps in testing. The coverage information can be used for writing test cases to exercise the uncovered area in the code.
+
+## How-To
 
 - [Userspace code coverage](Userspace-code-coverage)
 - [Kernel code coverage](Kernel-code-coverage)
@@ -9,7 +23,7 @@
 - [LibreSSL](http://www.opencoverage.net/libressl/index_html/index.html)
 - [OpenSSH](http://www.opencoverage.net/openssh/index_html/index.html)
 
-### TODO
+## TODO
 
 - addpromise.py works wrong with breaking lines, like http://bxr.su/OpenBSD/usr.bin/ftp/main.c#470
 - ~~addpromise.py should process *.y files too (usr.bin/bc)~~
