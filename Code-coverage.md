@@ -15,3 +15,4 @@
 - addpromise.py should process *.y files too (usr.bin/bc)
 - missed aplications: usr.bin/ssh, usr.sbin/vmd
 - sys/ - [Kernel code coverage](Kernel-code-coverage)
+- don't touch promises in pledge regression tests
