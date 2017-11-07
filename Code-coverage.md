@@ -36,15 +36,15 @@ The coverage report can help in identifying the gaps in testing. The coverage in
   - ~~usr.bin/cap_mkdb~~
   - ~~usr.bin/ctfdump~~
   - ~~usr.bin/cvs~~
-  - usr.bin/file (profiling: /usr/src/usr.bin/file/text.gcda: cannot open: Permission denied)
+  - usr.bin/file ("profiling: /usr/src/usr.bin/file/text.gcda: cannot open: Permission denied")
   - ~~usr.bin/ftp~~
   - usr.bin/gzip (?)
   - ~~usr.bin/sort~~
   - usr.bin/ssh (failed simple connect)
-  - usr.sbin/acme-client (This tests needs a domain reachable from letsencrypt.org.)
+  - usr.sbin/acme-client ("This tests needs a domain reachable from letsencrypt.org.")
   - usr.sbin/ifstated
   - ~~usr.sbin/ldapd~~
   - ~~usr.sbin/ospfd~~
-  - ~~usr.sbin/snmpd~~ (profiling: /usr/src/usr.sbin/snmpctl/agentx.gcda: cannot open: No such file or directory)
+  - ~~usr.sbin/snmpd~~ ("profiling: /usr/src/usr.sbin/snmpctl/agentx.gcda: cannot open: No such file or directory")
   - libexec/ld.so
 - sys/ - [Kernel code coverage](Kernel-code-coverage)
