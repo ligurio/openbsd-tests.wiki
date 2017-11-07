@@ -8,6 +8,8 @@
 - git
 - py-pip (gcovr)
 - pip install gcovr
+- the_silver_searcher (for convenience)
+- vim--no_x11 (for convenience)
 
 ```
 $ cd /usr/src
