@@ -53,7 +53,7 @@ LIBS+=          -lgcov
 
 .endif # COVERAGE
 
-.if ${.CURDIR} == "/usr/src/regress/sbin/iked/parser"
+.if ${.CURDIR} == "/usr/src/regress/sbin/iked/parser" || ${.CURDIR} == "/usr/src/regress/usr.bin/mandoc/db/dbm_dump"  || ${.CURDIR} == "/usr/src/regress/lib"
 LDADD+=         -lclang_rt.profile
 .endif
 ```
