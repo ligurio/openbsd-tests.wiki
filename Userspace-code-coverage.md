@@ -20,7 +20,9 @@ $ tar xvzf sys.tar.gz
 or
 CVS (https://www.openbsd.org/anoncvs.html)
 or
-GIT https://github.com/openbsd
+$ git clone https://github.com/openbsd/src
+$ ftp -o - https://ftp.eu.openbsd.org/pub/OpenBSD/snapshots/timestamp
+$ cd src; git reset --hard $(git rev-list -1 $(git rev-parse --until=TIMESTAMP) master)
 ```
 
 #### /etc/mk.conf
