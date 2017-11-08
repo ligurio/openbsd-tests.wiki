@@ -17,6 +17,10 @@ $ ftp https://mirror.yandex.ru/pub/OpenBSD/6.2/src.tar.gz
 $ ftp https://mirror.yandex.ru/pub/OpenBSD/6.2/sys.tar.gz
 $ tar xvzf src.tar.gz
 $ tar xvzf sys.tar.gz
+or
+CVS (https://www.openbsd.org/anoncvs.html)
+or
+GIT https://github.com/openbsd
 ```
 
 #### /etc/mk.conf
