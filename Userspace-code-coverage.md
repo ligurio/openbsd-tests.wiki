@@ -28,14 +28,13 @@ GIT https://github.com/openbsd
 ```
 COMPILER_VERSION?=clang
 
-SKIPDIR+=       lib
-SKIPDIR+=       libexec                 # there are no regress tests for these components except ld.so
-SKIPDIR+=       gnu                     # code coverage of external parts is not interested
-SKIPDIR+=       games                   # code coverage of games is not interested
+SKIPDIR+=       lib/csu
+SKIPDIR+=       libexec/ld.so
+SKIPDIR+=       games                   # not interested
+SKIPDIR+=       gnu                     # not interested
 SKIPDIR+=       sys
-SKIPDIR+=       regress/lib             # added to save time on running tests
-SKIPDIR+=       regress/libexec         # added to save time on running tests
-SKIPDIR+=       regress/sys             # added to save time on running tests
+SKIPDIR+=       regress/sys             # save time on running tests
+SKIPDIR+=       regress/gnu             # save time on running tests
 SKIPDIR+=       usr.sbin/bind           # configure: error: C compiler cannot create executables
 SKIPDIR+=       usr.sbin/nsd            # configure: error: C compiler cannot create executables
 SKIPDIR+=       usr.sbin/unbound        # configure: error: C compiler cannot create executables
@@ -56,11 +55,8 @@ LIBS+=          -lgcov
 .endif
 
 .endif # COVERAGE
-
-.if ${.CURDIR} == "/usr/src/regress/sbin/iked/parser" || ${.CURDIR} == "/usr/src/regress/usr.bin/mandoc/db/dbm_dump"  || ${.CURDIR} == "/usr/src/regress/lib"
-LDADD+=         -lclang_rt.profile
-.endif
 ```
+
 #### Enhance pledge promises in a source files
 
 Since version 5.9 OpenBSD includes pledge() system call. It is a useful for mitigation security attacks but unfortunately it prevents to collecting of code coverage data. You will get SIGABRT in a target testing binary on attempt to run tests with it:
