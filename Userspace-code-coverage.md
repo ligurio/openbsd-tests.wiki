@@ -152,4 +152,5 @@ index 2c395c0fe..e44e7362e 100644
 # ??? COVERAGE=1 COMPILER_VERSION="clang" make REGRESS_LOG=/var/log/regress-tests regress
 # COVERAGE=1 COMPILER_VERSION="clang" make regression-tests 2>&1 | tee regress.log  # don't forget to install regress dependencies (https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests#how-to-run-regress-tests)
 # gcovr --html --html-details --output=coverage.html --verbose --exclude-directories="regress" --print-summary --root `pwd` .
+# gcovr --xml --xml-pretty --verbose --exclude-directories="regress" --print-summary --root `pwd` .
 ```
