@@ -45,6 +45,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
   * http://glslsandbox.com/
   * http://webglreport.com/
 * [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
+* https://git.2f30.org/fsfuzz/files.html
 
 #### Hypervisor
 
