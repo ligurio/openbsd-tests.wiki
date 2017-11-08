@@ -48,3 +48,4 @@ The coverage report can help in identifying the gaps in testing. The coverage in
   - ~~usr.sbin/snmpd~~ ("profiling: /usr/src/usr.sbin/snmpctl/agentx.gcda: cannot open: No such file or directory")
   - libexec/ld.so
 - sys/ - [Kernel code coverage](Kernel-code-coverage)
+- [Do not open .gcda/.gcno files in write mode unnecessarily.](http://gcc.1065356.n8.nabble.com/Do-not-open-gcda-gcno-files-in-write-mode-unnecessarily-td604371.html)
