@@ -77,7 +77,7 @@ Abort trap (core dumped)
 #
 ```
 
-To avoid such issues we need to add additional promises to each program where it absent using script [addpromise.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/addpromise.py). From my experience only four promises are required: wpath, rpath, cpath and flock. We assume that ${BSDSRCDIR} is "/usr/src".
+To avoid such issues we need to add additional promises to each program where it absent using script [addpromise.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/addpromise.py). From my experience only four promises are required: wpath, rpath, cpath and flock.
 ```
 # find /usr/src \( -path /usr/src/gnu -o -path /usr/src/sys -o -path /usr/src/games -o -path /usr/src/regress \) -prune -o -name '*.[c,y]' -type f -exec addpromise.py {} \;
 # ??? find /usr/src -name '*.[c,y]' -type f | while read i; do python addpromise.py $i; done
