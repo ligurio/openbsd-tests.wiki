@@ -113,7 +113,7 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 #### GCC
 
 - create symlink for gcov library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
-- use COMPILER_VERSION=gcc4 instead of clang
+- use COMPILER_VERSION=**gcc4** instead of **clang**
 
 ## Code coverage measurement
 
