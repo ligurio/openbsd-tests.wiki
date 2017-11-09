@@ -107,33 +107,9 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 
 - unfortunately [libcompiler_rt](https://cvsweb.openbsd.org/cgi-bin/cvsweb/src/lib/libcompiler_rt/) is in OpenBSD source tree, but without required functions (libprofile)
 - ```git clone https://github.com/llvm-mirror/compiler-rt```
-- apply patch:
-```
-diff --git a/cmake/config-ix.cmake b/cmake/config-ix.cmake
-index 2c395c0fe..e44e7362e 100644
---- a/cmake/config-ix.cmake
-+++ b/cmake/config-ix.cmake
-@@ -525,12 +525,14 @@ else()
- endif()
-
- if (PROFILE_SUPPORTED_ARCH AND NOT LLVM_USE_SANITIZER AND
--    OS_NAME MATCHES "Darwin|Linux|FreeBSD|Windows|Android")
-+    OS_NAME MATCHES "Darwin|Linux|FreeBSD|OpenBSD|Windows|Android")
-   set(COMPILER_RT_HAS_PROFILE TRUE)
- else()
-   set(COMPILER_RT_HAS_PROFILE FALSE)
- endif()
-
-+set(COMPILER_RT_HAS_PROFILE TRUE)
-+
- if (COMPILER_RT_HAS_SANITIZER_COMMON AND TSAN_SUPPORTED_ARCH AND
-     OS_NAME MATCHES "Darwin|Linux|FreeBSD|Android")
-   set(COMPILER_RT_HAS_TSAN TRUE)
-```
-
-```
-# mkdir build; cd build; cmake ../; make install
-# ln -s /usr/local/lib/openbsd/libclang_rt.profile-x86_64.a /usr/lib/libclang_rt.profile.a
+- ```echo "set(COMPILER_RT_HAS_PROFILE TRUE)" >> cmake/config-ix.cmake```
+- ```mkdir build; cd build; cmake ../; make install```
+- ```ln -s /usr/local/lib/openbsd/libclang_rt.profile-x86_64.a /usr/lib/libclang_rt.profile.a```
 ```
 
 #### GCC
