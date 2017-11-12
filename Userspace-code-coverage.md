@@ -12,6 +12,7 @@
 - vim--no_x11 (for convenience)
 
 ```
+$ doas pkg_add cmake llvm python-2.7 git py-pip the_silver_searcher vim--no_x11 mc
 $ cd /usr/src
 $ ftp https://mirror.yandex.ru/pub/OpenBSD/6.2/src.tar.gz
 $ ftp https://mirror.yandex.ru/pub/OpenBSD/6.2/sys.tar.gz
