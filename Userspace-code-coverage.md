@@ -130,19 +130,24 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 # gcovr --xml --xml-pretty --verbose --exclude-directories="regress" --print-summary --root `pwd` .
 ```
 
-
 ```
-$ COVERAGE=1 COMPILER_VERSION="clang" make
+$ cd /usr/src
+$ COVERAGE=1 COMPILER_VERSION="clang" make 2>&1 | tee build.log
 $ COVERAGE=1 COMPILER_VERSION="clang" make install
-$ COVERAGE=1 COMPILER_VERSION="clang" make -C sbin/iked/parser/
-$ COVERAGE=1 COMPILER_VERSION="clang" make -C usr.bin/mandoc/db/dbm_dump
-$ make -C regress
+$ pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socket-INET6 p5-Socket6 p5-File-Slurp p5-BSD-Resource p5-IO-Socket-SSL p5-ldap openldap-client-- p5-AnyEvent p5-Hash-Merge p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C regress/sbin/iked/parser/ 2>&1 | tee regress.log
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C regress/usr.bin/mandoc/db/dbm_dump 2>&1 | tee regress.log
+$ make -C regress 2>&1 | tee regress.log
 
-
-$ COVERAGE=1 COMPILER_VERSION="clang" make -C libexec (without ld.so)
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C libexec 2>&1 | tee -a build.log
 $ COVERAGE=1 COMPILER_VERSION="clang" make -C libexec install
-$ make -C regress/libexec
-$ COVERAGE=1 COMPILER_VERSION="clang" make -C lib (without csu)
+$ make -C regress/libexec 2>&1 | tee -a regress.log
+
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C lib 2>&1 | tee -a build.log
 $ COVERAGE=1 COMPILER_VERSION="clang" make -C lib install
-$ make -C regress/lib
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C regress/lib 2>&1 | tee -a regress.log
+
+$ ln lib/libcurses/tinfo/doalloc.c lib/libcurses/doalloc.c
+$ gcovr --html --html-details --output=coverage.html --exclude-directories="regress" --print-summary --root `pwd` .
+$ gcovr --xml --xml-pretty --exclude-directories="regress" --print-summary --root `pwd` .
 ```
