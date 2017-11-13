@@ -129,3 +129,20 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 # gcovr --html --html-details --output=coverage.html --verbose --exclude-directories="regress" --print-summary --root `pwd` .
 # gcovr --xml --xml-pretty --verbose --exclude-directories="regress" --print-summary --root `pwd` .
 ```
+
+
+```
+$ COVERAGE=1 COMPILER_VERSION="clang" make
+$ COVERAGE=1 COMPILER_VERSION="clang" make install
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C sbin/iked/parser/
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C usr.bin/mandoc/db/dbm_dump
+$ make -C regress
+
+
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C libexec (without ld.so)
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C libexec install
+$ make -C regress/libexec
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C lib (without csu)
+$ COVERAGE=1 COMPILER_VERSION="clang" make -C lib install
+$ make -C regress/lib
+```
