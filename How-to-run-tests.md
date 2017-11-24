@@ -1,10 +1,8 @@
 ![OpenBSD testing pipeline](https://github.com/ligurio/openbsd-tests/blob/master/tools/process_diagram.svg)
 
-### Test environment
+### Where to run the tests?
 
-There are two types of environment: physical hardware and virtual instance. There are some pros at contras for each of them. Definitely physical hardware is better because it is an environment used by the most part of OpenBSD users and with physical hardware you avoid bugs and side effects brought to you by virtualization. But not everyone are ready to buy and have [machine room](http://miod.online.fr/machineroom/index.html) for testing purpose. So using virtualization is a tradeoff here.
-
-### Where to run OpenBSD
+OpenBSD supports [many](https://www.openbsd.org/plat.html) hardware platforms. There are two types of environment: physical hardware and virtual instance. There are some pros at contras for each of them. Definitely physical hardware is better because it is an environment used by the most part of OpenBSD users and with physical hardware you avoid bugs and side effects brought to you by virtualization. But not everyone are ready to buy and have [machine room](http://miod.online.fr/machineroom/index.html) for testing purpose. So using virtualization is a tradeoff here.
 
 #### Virtual instance in a cloud
 
@@ -22,7 +20,7 @@ Paid access to hardware:
 - Power - [SoftLayer](https://www.ibm.com/cloud-computing/bluemix/power-servers)
 - ARM - [Scaleway](https://community.online.net/t/openbsd-on-a-vc1/1933)
 
-### Tuning OpenBSD
+### Tuning OpenBSD before testing
 
 It is recommended to tune OpenBSD no matter where you will run it. Steps below helps you to investigate problems in case of bugs.
 - IPMI in hardware may help you to get remote access to the display and keyboard when operating system is unaccessible. Learn manpage [ipmi(4)](http://man.openbsd.org/ipmi.4) to know how to setup it.
@@ -79,7 +77,7 @@ pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=rep
 - net-snmp (usr.sbin/snmpd)
 
 ```
-pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socket-INET6 p5-Socket6 p5-File-Slurp p5-BSD-Resource p5-IO-Socket-SSL p5-ldap openldap-client-- p5-AnyEvent p5-Hash-Merge p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random
+single line: pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socket-INET6 p5-Socket6 p5-File-Slurp p5-BSD-Resource p5-IO-Socket-SSL p5-ldap openldap-client-- p5-AnyEvent p5-Hash-Merge p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random
 ```
 
 ```
