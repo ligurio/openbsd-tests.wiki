@@ -88,4 +88,5 @@ $ cd usr.bin/ctags/test; make
 $ cd lib/libssl/test; make
 $ cd gnu/usr.bin/binutils/gdb/testsuite; make
 $ cd gnu/usr.bin/gcc/gcc/testsuite; make
+$ cd lib/libkeynote/testsuite
 ```
