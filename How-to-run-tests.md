@@ -84,5 +84,6 @@ single line: pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice 
 $ cd /usr/src
 $ make regress
 $ cd bin/ed/test; make
+$ cd usr.bin/ctags/test; make
 $ cd lib/libssl/test; make
 ```
