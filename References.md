@@ -19,11 +19,11 @@
 * [Evaluating implementations of SSH by means of model-based testing](http://www.cs.ru.nl/bachelorscripties/2012/Erik_Boss___3007731___Evaluating_implementations_of_SSH_by_means_of_model-based_testing.pdf) - Erik Boss
 * [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html) - 
 Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
-* [Undeadly: System Test Suites](http://www.undeadly.org/cgi?action=article&sid=20030104040723&mode=expanded) - Undeadly, 2003
+* [System Test Suites](http://www.undeadly.org/cgi?action=article&sid=20030104040723&mode=expanded) - Undeadly, 2003
+* [afl-fuzz - American Fuzzy Lop](https://www.undeadly.org/cgi?action=article&sid=20150121093259) - Undeadly, 2015
 * Finding Predictors of Field Defects for Open Source Software Systems in Commonly Available Data Sources: a Case Study of OpenBSD - Paul Luo Li, Jim Herbsleb, Mary Shaw
 * Forecasting Field Defect Rates Using a Combined Time-based and Metrics-based Approach: a Case Study of OpenBSD - Paul Luo Li, Jim Herbsleb, Mary Shaw 
 * [Are all BSDs created equally? A survey of BSD kernel vulnerabilites.](https://media.defcon.org/DEF%20CON%2025/DEF%20CON%2025%20presentations/DEFCON-25-Ilja-van-Sprundel-BSD-Kern-Vulns.pdf) - Ilja van Sprundel
-* [Undeadly: afl-fuzz - American Fuzzy Lop](https://www.undeadly.org/cgi?action=article&sid=20150121093259)
 
 ## Solaris
 
