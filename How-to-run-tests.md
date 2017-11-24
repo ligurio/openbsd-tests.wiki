@@ -89,4 +89,9 @@ $ cd lib/libssl/test; make
 $ cd gnu/usr.bin/binutils/gdb/testsuite; make
 $ cd gnu/usr.bin/gcc/gcc/testsuite; make
 $ cd lib/libkeynote/testsuite
+$ lib/libkeynote/testsuite
+$ lib/libexpat/tests/runtests.c
+$ usr.bin/sed/TEST
+$ usr.bin/m4/TEST
+
 ```
