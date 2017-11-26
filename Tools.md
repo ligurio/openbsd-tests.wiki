@@ -5,10 +5,10 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 - C:
   - GCC (```CFLAGS+= -Wall -Werror``` by default)
-  - Coverity, [experience](http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4)
-  - scan-build (clang), [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
-  - cppcheck, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
-  - Coccinelle, [experience](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
+  - Coverity, [results](http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4)
+  - scan-build (clang), [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
+  - cppcheck, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
+  - Coccinelle, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
 - Shell:
   - [shellcheck](http://www.shellcheck.net/)
 - Makefile:
@@ -47,6 +47,8 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
   * http://webglreport.com/
 * [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
 * https://git.2f30.org/fsfuzz/files.html
+* https://github.com/mwrlabs/KernelFuzzer
+* https://github.com/isislab/HaikuSyscallFuzzer
 
 #### Hypervisor
 
