@@ -14,7 +14,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 - Makefile:
   - [SyMake](http://home.engineering.iastate.edu/~atamrawi/SYMake/SyMake-ICSE12-Demo.pdf), [checkmake](https://github.com/mrtazz/checkmake) ?
 
-### Tests in the OpenBSD ports
+### Third-party tests in the OpenBSD ports
 
 * see [WIP ports](https://github.com/ligurio/openbsd-wip/blob/master/README.md#testing-tools)
 * [devel/csmith](http://ports.su/devel/csmith)
