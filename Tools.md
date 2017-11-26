@@ -16,7 +16,6 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 ### Third-party tests in the OpenBSD ports
 
-* see [WIP ports](https://github.com/ligurio/openbsd-wip/blob/master/README.md#testing-tools)
 * [devel/csmith](http://ports.su/devel/csmith)
 * [devel/afl](http://ports.su/devel/afl), see [cvs@](https://www.marc.info/?l=openbsd-cvs&r=1&s=afl&q=b&w=2)
 * [misc/vttest](http://ports.su/misc/vttest)
@@ -36,10 +35,11 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 * [x11/rendercheck](http://ports.su/x11/rendercheck)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
 
+### Third-party tests 
 
+* see [WIP ports](https://github.com/ligurio/openbsd-wip/blob/master/README.md#testing-tools)
 * https://github.com/mpieuchot/libpthread-regress
 * [Set of test suites for POSIX operating systems](https://sortix.org/os-test/)
-
 
 ### Fuzzing tests
 
