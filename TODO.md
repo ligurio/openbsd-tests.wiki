@@ -8,3 +8,4 @@
 * https://github.com/ligurio/kvm-unit-tests
 * cs-execute.py: CloudStack executor for shell scripts. See https://gist.github.com/ligurio/8dcfb9672d74e73f84bade39110dceae
 * check shell scripts with shellcheck
+* fpgen and libc: [FPgen](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.68.7675&rep=rep1&type=pdf) and [fptest](https://hackage.haskell.org/package/fptest)
