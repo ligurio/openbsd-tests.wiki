@@ -9,7 +9,7 @@
 
 ## DragonFlyBSD
 
-* regression tests: [gitweb](https://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/tools/regression) and [github](https://github.com/DragonFlyBSD/DragonFlyBSD/tree/master/test)
+* regression tests: [tools/regression](https://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/tools/regression) and [test](https://github.com/DragonFlyBSD/DragonFlyBSD/tree/master/test)
 
 ## OpenBSD
 
