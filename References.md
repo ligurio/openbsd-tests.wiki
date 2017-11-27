@@ -24,6 +24,7 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 * Finding Predictors of Field Defects for Open Source Software Systems in Commonly Available Data Sources: a Case Study of OpenBSD - Paul Luo Li, Jim Herbsleb, Mary Shaw
 * Forecasting Field Defect Rates Using a Combined Time-based and Metrics-based Approach: a Case Study of OpenBSD - Paul Luo Li, Jim Herbsleb, Mary Shaw 
 * [Are all BSDs created equally? A survey of BSD kernel vulnerabilites.](https://media.defcon.org/DEF%20CON%2025/DEF%20CON%2025%20presentations/DEFCON-25-Ilja-van-Sprundel-BSD-Kern-Vulns.pdf) - Ilja van Sprundel
+* [Fuzzing the OpenSSH daemon using AFL](http://www.vegardno.net/2017/03/fuzzing-openssh-daemon-using-afl.html)
 
 ## Solaris
 
