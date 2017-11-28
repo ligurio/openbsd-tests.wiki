@@ -15,7 +15,7 @@ index 0015d259e90..14d313ac45c 100644
 
 ```
 
-
+- keynote(5) crash
 ```
 # keynote verify -l keynote
 Segmentation fault (core dumped)
@@ -34,3 +34,6 @@ Segmentation fault (core dumped)
 Current language:  auto; currently minimal
 (gdb)
 ```
+
+- 75 make(1) crashes
+- 1 hostapd(8) crash
