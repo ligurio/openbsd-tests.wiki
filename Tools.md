@@ -35,7 +35,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 * [x11/rendercheck](http://ports.su/x11/rendercheck)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
 
-### Third-party tests 
+### Third-party tests in the wild
 
 * see [WIP ports](https://github.com/ligurio/openbsd-wip/blob/master/README.md#testing-tools)
 * https://github.com/mpieuchot/libpthread-regress
