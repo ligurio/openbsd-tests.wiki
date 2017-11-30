@@ -1,5 +1,3 @@
-### How to run regress tests
-
 # OpenBSD regression tests have some requirements:
 
 - python-2.7
