@@ -15,6 +15,7 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 * [Code coverage](wiki/Code-coverage)
 * [Device drivers testing](wiki/Device-drivers-testing)
 * [How to contribute](wiki/How-to-contribute)
+* [Testing environment](wiki/Testing-environment)
 * [How to run tests](wiki/How-to-run-tests)
 * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
 * [Tools](wiki/Tools)
