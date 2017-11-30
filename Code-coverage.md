@@ -15,7 +15,7 @@ The coverage report can help in identifying the gaps in testing. The coverage in
 ## How-To
 
 - [Userspace code coverage](Userspace-code-coverage)
-- [Kernel code coverage](Kernel-code-coverage)
+- [Kernel code coverage](Kernel-code-coverage) (WIP)
 
 ## Results
 
@@ -54,4 +54,4 @@ The coverage report can help in identifying the gaps in testing. The coverage in
 - sys/ - [Kernel code coverage](Kernel-code-coverage)
 - [Do not open .gcda/.gcno files in write mode unnecessarily.](http://gcc.1065356.n8.nabble.com/Do-not-open-gcda-gcno-files-in-write-mode-unnecessarily-td604371.html)
 - chroot()
-- privelege separation
+- privilege separation
