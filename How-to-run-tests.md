@@ -66,5 +66,9 @@ $ cd lib/libexpat/tests/runtests.c # requires external unit testing framework
 $ cd usr.bin/sed/TEST # the same tests are present in regress
 $ cd usr.bin/m4/TEST
 $ cd gnu/usr.bin/binutils/gdb/testsuite; pkg_add dejagnu; sh ./configure; make; make check # many fails
-$ cd gnu/usr.bin/gcc/gcc/testsuite # 
+...
+# of expected passes            5811
+# of unexpected failures        273
+...
+$ cd gnu/usr.bin/gcc/gcc/testsuite
 ```
