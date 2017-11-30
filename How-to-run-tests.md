@@ -1,19 +1,6 @@
-### Run tests
-
-- Install PyTest extension, it allows to produce HTML-based reports:
-```
-pip install pytest-html
-```
-- Checkout latest version of testsuite:
-```
-git clone https://github.com/ligurio/openbsd-tests/
-```
-- And finally execute tests:
-```
-pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=report-`date +%Y-%m-%d`.xml
-```
-
 ### How to run regress tests
+
+# OpenBSD regression tests have some requirements:
 
 - python-2.7
 - scapy (sys/net, sys/netinet, sys/netinet6)
@@ -36,21 +23,38 @@ pytest --self-contained-html --html=report-`date +%Y-%m-%d`.html --junit-xml=rep
 - net-snmp (usr.sbin/snmpd)
 
 ```
-single line: pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socket-INET6 p5-Socket6 p5-File-Slurp p5-BSD-Resource p5-IO-Socket-SSL p5-ldap openldap-client-- p5-AnyEvent p5-Hash-Merge p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random
+$ pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socket-INET6 p5-Socket6 p5-File-Slurp p5-BSD-Resource p5-IO-Socket-SSL p5-ldap openldap-client-- p5-AnyEvent p5-Hash-Merge p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random
 ```
 
 ```
-$ cd /usr/src
-$ make regress
-$ cd bin/ed/test; make
-$ cd usr.bin/ctags/test; make
-$ cd lib/libssl/test; make
-$ cd gnu/usr.bin/binutils/gdb/testsuite; make
-$ cd gnu/usr.bin/gcc/gcc/testsuite; make
-$ cd lib/libkeynote/testsuite
+$ bin/ed/test # connected to Makefile, may be move to regress?
+$ make                                                           
+building test scripts for ../ed ...                                        
+testing ../ed ...                                  
+*** The script =.red exited abnormally  ***               
+*** The script a1.red exited abnormally  ***       
+*** The script i1.red exited abnormally  ***       
+*** The script i3.red exited abnormally  ***                    
+*** The script k1.red exited abnormally  ***            
+*** The script nl.red exited abnormally  ***        
+*** The script r1.red exited abnormally  ***         
+*** The script s2.red exited abnormally  ***       
+*** The script =.red exited abnormally  ***        
+*** The script a1.red exited abnormally  ***         
+*** The script i1.red exited abnormally  ***       
+*** The script i3.red exited abnormally  ***         
+*** The script k1.red exited abnormally  ***         
+*** The script nl.red exited abnormally  ***      
+*** The script r1.red exited abnormally  ***      
+*** The script s2.red exited abnormally  ***     
+
+$ usr.bin/ctags/test
+$ lib/libssl/test
 $ lib/libkeynote/testsuite
-$ lib/libexpat/tests/runtests.c
-$ usr.bin/sed/TEST
+$ lib/libexpat/tests/runtests.c # requires external unit testing framework
+$ usr.bin/sed/TEST # the same tests are present in regress
 $ usr.bin/m4/TEST
 
+$ gnu/usr.bin/binutils/gdb/testsuite
+$ gnu/usr.bin/gcc/gcc/testsuite
 ```
