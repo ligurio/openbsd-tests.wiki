@@ -7,20 +7,18 @@ OpenBSD supports [many](https://www.openbsd.org/plat.html) hardware platforms. T
 #### Virtual instance in a cloud
 
 There are many cloud providers which allows to use your own images: Amazon EC2, Google Cloud Engine, Digital Ocean, Azure and providers using CloudStack (for example Exoscale, I use it personally).
-Regular testing requires rebuilding image with OpenBSD and there are few ways for this. First one is using [Packer](https://www.packer.io/). It allows to build image in a proper format for any of [cloud providers](https://www.packer.io/docs/templates/provisioners.html). Example of Packer config for the OpenBSD is in the repository. Feel free to use it. Second one is building AWS image using [script](https://github.com/ajacoutot/aws-openbsd) from ajacoutot@.
+Regular testing requires rebuilding image with OpenBSD for each new snapshot.
 
-Building of virtual appliance is possible with:
+Building of OpenBSD virtual appliance is possible with:
 
-* Packer (VirtualBox, VMware, QEMU and [others](https://www.packer.io/docs/builders/index.html))
+* [Packer](https://github.com/ligurio/openbsd-tests/tree/master/packer-templates): VirtualBox, VMware, QEMU and [others](https://www.packer.io/docs/builders/index.html)
 * [aws-openbsd](https://github.com/ajacoutot/aws-openbsd) script:  Amazon AWS
-* [Microsoft Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/create-upload-openbsd)
-
 
 #### Physical hardware
 
 Using physical hardware requires some resources from you: power energy, free space. You should have infrastructure to allow install and upgrade OpenBSD in unattended mode on your hardware. Learn [autoinstall(8)](http://man.openbsd.org/autoinstall) for details. Using [serial console](https://www.openbsd.org/faq/faq7.html#SerCon) connected to system under test is highly recommended.
 
-Paid access to hardware:
+Paid access to hardware with various architectures:
 
 - x86_64 - many
 - MIPS - [Oracle](https://cloud.oracle.com/tryit?intcmp=ocom-cloud)
@@ -30,6 +28,7 @@ Paid access to hardware:
 ### Tuning OpenBSD before testing
 
 It is recommended to tune OpenBSD no matter where you will run it. Steps below helps you to investigate problems in case of bugs.
+
 - IPMI in hardware may help you to get remote access to the display and keyboard when operating system is unaccessible. Learn manpage [ipmi(4)](http://man.openbsd.org/ipmi.4) to know how to setup it.
 - hardware watchdog help machines automatically recover from system hangs. Watchdog is useful when IPMI device is not available in your hardware. Learn [watchdogd(8)](http://man.openbsd.org/watchdogd.8) for the details.
 - steps below helps to gather required information before [sending bug report](https://www.openbsd.org/report.html).
