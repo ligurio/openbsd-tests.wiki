@@ -25,7 +25,7 @@ $ pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socke
 ```
 
 ```
-$ bin/ed/test # connected to Makefile, may be move to regress?
+$ cd bin/ed/test # connected to Makefile, may be move to regress?
 $ make                                                           
 building test scripts for ../ed ...                                        
 testing ../ed ...                                  
@@ -45,14 +45,12 @@ testing ../ed ...
 *** The script nl.red exited abnormally  ***      
 *** The script r1.red exited abnormally  ***      
 *** The script s2.red exited abnormally  ***     
-
-$ usr.bin/ctags/test
-$ lib/libssl/test
-$ lib/libkeynote/testsuite
-$ lib/libexpat/tests/runtests.c # requires external unit testing framework
-$ usr.bin/sed/TEST # the same tests are present in regress
-$ usr.bin/m4/TEST
-
-$ gnu/usr.bin/binutils/gdb/testsuite
-$ gnu/usr.bin/gcc/gcc/testsuite
+$ cd usr.bin/ctags/test
+$ cd lib/libssl/test
+$ cd lib/libkeynote/testsuite
+$ cd lib/libexpat/tests/runtests.c # requires external unit testing framework
+$ cd usr.bin/sed/TEST # the same tests are present in regress
+$ cd usr.bin/m4/TEST
+$ cd gnu/usr.bin/binutils/gdb/testsuite; pkg_add dejagnu; sh ./configure; make; make check # meny fails
+$ cd gnu/usr.bin/gcc/gcc/testsuite # 
 ```
