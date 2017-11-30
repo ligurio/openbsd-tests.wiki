@@ -1,16 +1,3 @@
-## FreeBSD
-
-* [QA community](https://wiki.freebsd.org/TestSuite)
-* regression tests: [tools/regression](https://svnweb.freebsd.org/base/head/tools/regression/), [tests](https://svnweb.freebsd.org/base/head/tests/)
-
-## NetBSD
-
-* regression tests: [src/regress](http://cvsweb.netbsd.org/bsdweb.cgi/src/tests/?only_with_tag=MAIN#dirlist)
-
-## DragonFlyBSD
-
-* regression tests: [tools/regression](https://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/tools/regression) and [test](https://github.com/DragonFlyBSD/DragonFlyBSD/tree/master/test)
-
 ## OpenBSD
 
 * regression tests: [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
@@ -25,6 +12,19 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 * Forecasting Field Defect Rates Using a Combined Time-based and Metrics-based Approach: a Case Study of OpenBSD - Paul Luo Li, Jim Herbsleb, Mary Shaw 
 * [Are all BSDs created equally? A survey of BSD kernel vulnerabilites.](https://media.defcon.org/DEF%20CON%2025/DEF%20CON%2025%20presentations/DEFCON-25-Ilja-van-Sprundel-BSD-Kern-Vulns.pdf) - Ilja van Sprundel
 * [Fuzzing the OpenSSH daemon using AFL](http://www.vegardno.net/2017/03/fuzzing-openssh-daemon-using-afl.html)
+
+## FreeBSD
+
+* [QA community](https://wiki.freebsd.org/TestSuite)
+* regression tests: [tools/regression](https://svnweb.freebsd.org/base/head/tools/regression/), [tests](https://svnweb.freebsd.org/base/head/tests/)
+
+## NetBSD
+
+* regression tests: [src/regress](http://cvsweb.netbsd.org/bsdweb.cgi/src/tests/?only_with_tag=MAIN#dirlist)
+
+## DragonFlyBSD
+
+* regression tests: [tools/regression](https://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/tools/regression) and [test](https://github.com/DragonFlyBSD/DragonFlyBSD/tree/master/test)
 
 ## Solaris
 
