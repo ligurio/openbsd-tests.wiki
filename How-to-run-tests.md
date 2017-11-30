@@ -9,6 +9,13 @@ OpenBSD supports [many](https://www.openbsd.org/plat.html) hardware platforms. T
 There are many cloud providers which allows to use your own images: Amazon EC2, Google Cloud Engine, Digital Ocean, Azure and providers using CloudStack (for example Exoscale, I use it personally).
 Regular testing requires rebuilding image with OpenBSD and there are few ways for this. First one is using [Packer](https://www.packer.io/). It allows to build image in a proper format for any of [cloud providers](https://www.packer.io/docs/templates/provisioners.html). Example of Packer config for the OpenBSD is in the repository. Feel free to use it. Second one is building AWS image using [script](https://github.com/ajacoutot/aws-openbsd) from ajacoutot@.
 
+Building of virtual appliance is possible with:
+
+* Packer (VirtualBox, VMware, QEMU and [others](https://www.packer.io/docs/builders/index.html))
+* [aws-openbsd](https://github.com/ajacoutot/aws-openbsd) script:  Amazon AWS
+* [Microsoft Azure](https://docs.microsoft.com/en-us/azure/virtual-machines/linux/create-upload-openbsd)
+
+
 #### Physical hardware
 
 Using physical hardware requires some resources from you: power energy, free space. You should have infrastructure to allow install and upgrade OpenBSD in unattended mode on your hardware. Learn [autoinstall(8)](http://man.openbsd.org/autoinstall) for details. Using [serial console](https://www.openbsd.org/faq/faq7.html#SerCon) connected to system under test is highly recommended.
