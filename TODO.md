@@ -3,6 +3,7 @@
 * ~~microbenchmarks~~
 * ~~setup [patchwork](https://github.com/getpatchwork/patchwork) for tech@ and run tests from it. see [example](https://patchwork.criu.org/project/criu/series/?ordering=-last_updated) (implemented by bluhm@ on http://bluhm.genua.de/regress/results/regress.html)~~
 * ~~make a simple tcpdump regression test with scapy~~
+* describe how to run [regression tests](wiki/How-to-run-tests)
 * integrate [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD), [LibreSSL](https://github.com/libressl-portable/portable), [OpenNTPD](https://github.com/openntpd-portable/openntpd-openbsd), [OpenIKED](https://github.com/reyk/openiked), mandoc, OpenBGPD, [httpd](https://github.com/reyk/httpd) with OSS-Fuzz
 * kernel code coverage
 * https://github.com/ligurio/kvm-unit-tests
