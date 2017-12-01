@@ -8,7 +8,7 @@
   * [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD)
   * [LibreSSL](https://github.com/libressl-portable/portable)
   * [OpenNTPD](https://github.com/openntpd-portable/openntpd-openbsd)
-  * [OpenIKED](https://github.com/reyk/openiked)
+  * [OpenIKED](https://github.com/reyk/openiked) - development of portable version is suspended
   * OpenBGPD
   * ~~[OpenSSH](https://github.com/google/oss-fuzz/tree/master/projects/openssh)~~
   * [httpd](https://github.com/reyk/httpd)
