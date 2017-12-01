@@ -7,11 +7,10 @@
 * integrate with OSS-Fuzz, [results](https://oss-fuzz-build-logs.storage.googleapis.com/status.html):
   * [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD)
   * [LibreSSL](https://github.com/libressl-portable/portable)
+  * [httpd](https://github.com/reyk/httpd)
   * [OpenNTPD](https://github.com/openntpd-portable/openntpd-openbsd)
   * [OpenIKED](https://github.com/reyk/openiked) - development of portable version is suspended
-  * OpenBGPD
   * ~~[OpenSSH](https://github.com/google/oss-fuzz/tree/master/projects/openssh)~~
-  * [httpd](https://github.com/reyk/httpd)
 * kernel code coverage
 * https://github.com/ligurio/kvm-unit-tests
 * cs-execute.py: CloudStack executor for shell scripts. See https://gist.github.com/ligurio/8dcfb9672d74e73f84bade39110dceae
