@@ -1,6 +1,6 @@
-* ~~userspace code coverage with GCC~~
-* ~~userspace code coverage with Clang~~
-* ~~microbenchmarks~~
+* ~~how to measure userspace code coverage with GCC~~
+* ~~how to measure userspace code coverage with Clang~~
+* ~~[microbenchmarks](https://github.com/ligurio/openbsd-tests/tree/master/tests/atomics)~~
 * ~~setup [patchwork](https://github.com/getpatchwork/patchwork) for tech@ and run tests from it. see [example](https://patchwork.criu.org/project/criu/series/?ordering=-last_updated) (implemented by bluhm@ on http://bluhm.genua.de/regress/results/regress.html)~~
 * ~~make a simple tcpdump regression test with scapy~~
 * ~~describe how to run regression tests https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests~~
