@@ -4,7 +4,7 @@
 * ~~setup [patchwork](https://github.com/getpatchwork/patchwork) for tech@ and run tests from it. see [example](https://patchwork.criu.org/project/criu/series/?ordering=-last_updated) (implemented by bluhm@ on http://bluhm.genua.de/regress/results/regress.html)~~
 * ~~make a simple tcpdump regression test with scapy~~
 * describe how to run regression tests https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests
-* integrate [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD), [LibreSSL](https://github.com/libressl-portable/portable), [OpenNTPD](https://github.com/openntpd-portable/openntpd-openbsd), [OpenIKED](https://github.com/reyk/openiked), mandoc, OpenBGPD, [httpd](https://github.com/reyk/httpd) with OSS-Fuzz, [results](https://oss-fuzz-build-logs.storage.googleapis.com/status.html). OpenSSH already [there](https://github.com/google/oss-fuzz/tree/master/projects/openssh).
+* integrate [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD), [LibreSSL](https://github.com/libressl-portable/portable), [OpenNTPD](https://github.com/openntpd-portable/openntpd-openbsd), [OpenIKED](https://github.com/reyk/openiked), mandoc, OpenBGPD, [httpd](https://github.com/reyk/httpd) with OSS-Fuzz, [results](https://oss-fuzz-build-logs.storage.googleapis.com/status.html). OpenSSH is already [there](https://github.com/google/oss-fuzz/tree/master/projects/openssh).
 * kernel code coverage
 * https://github.com/ligurio/kvm-unit-tests
 * cs-execute.py: CloudStack executor for shell scripts. See https://gist.github.com/ligurio/8dcfb9672d74e73f84bade39110dceae
