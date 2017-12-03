@@ -41,7 +41,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 * https://github.com/mpieuchot/libpthread-regress
 * [Set of test suites for POSIX operating systems](https://sortix.org/os-test/)
 
-### Fuzzing tests
+#### Fuzzing tests
 
 * [A Genetic File, Syscall and Network Fuzzer](https://github.com/hbowden/nextgen)
 * https://github.com/djmdjm/openssh-fuzz-cases
