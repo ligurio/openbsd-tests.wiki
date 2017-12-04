@@ -9,7 +9,7 @@ $ config COVERAGE
 $ cd ../compile/COVERAGE
 $ make COVERAGE=1
 ```
-##### TODO
+####### TODO
 
 * compile kernel with code coverage support
 * fix ld.script
