@@ -4,6 +4,8 @@
 * ~~setup [patchwork](https://github.com/getpatchwork/patchwork) for tech@ and run tests from it. see [example](https://patchwork.criu.org/project/criu/series/?ordering=-last_updated) (implemented by bluhm@ on http://bluhm.genua.de/regress/results/regress.html)~~
 * ~~make a simple tcpdump regression test with scapy~~
 * ~~describe how to run regression tests https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests~~
+* ~~fuzz config parsers in daemons and other OpenBSD utilities~~
+* create an config grammar generator to make config parser fuzzing more effective
 * integrate with OSS-Fuzz, [results](https://oss-fuzz-build-logs.storage.googleapis.com/status.html):
   * [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD)
   * [LibreSSL](https://github.com/libressl-portable/portable)
