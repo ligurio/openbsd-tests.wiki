@@ -4,9 +4,10 @@ So it would be easily for you to install all these requirements manually before 
 The whole list of required packages:
 
 ```
-$ pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socket-INET6 \
-p5-Socket6 p5-File-Slurp p5-BSD-Resource p5-IO-Socket-SSL p5-ldap openldap-client-- \
-p5-AnyEvent p5-Hash-Merge p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random
+$ pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice \
+p5-IO-Socket-INET6 p5-Socket6 p5-File-Slurp p5-BSD-Resource \
+p5-IO-Socket-SSL p5-ldap openldap-client-- p5-AnyEvent p5-Hash-Merge \
+p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random
 ```
 Command below will start tests placed in regress directory where each directory contains tests for appropriate component:
 
