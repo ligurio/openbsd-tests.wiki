@@ -19,37 +19,12 @@ $ make regress
 But some tests in the source tree are not connected to Makefiles and placed in a separate directory.
 You can run these tests manually:
 
-```
-$ cd bin/ed/test # connected to Makefile, may be move to regress?
-$ make                                                           
-building test scripts for ../ed ...                                        
-testing ../ed ...                                  
-*** The script =.red exited abnormally  ***               
-*** The script a1.red exited abnormally  ***       
-*** The script i1.red exited abnormally  ***       
-*** The script i3.red exited abnormally  ***                    
-*** The script k1.red exited abnormally  ***            
-*** The script nl.red exited abnormally  ***        
-*** The script r1.red exited abnormally  ***         
-*** The script s2.red exited abnormally  ***       
-*** The script =.red exited abnormally  ***        
-*** The script a1.red exited abnormally  ***         
-*** The script i1.red exited abnormally  ***       
-*** The script i3.red exited abnormally  ***         
-*** The script k1.red exited abnormally  ***         
-*** The script nl.red exited abnormally  ***      
-*** The script r1.red exited abnormally  ***      
-*** The script s2.red exited abnormally  ***     
-$ cd usr.bin/ctags/test
-$ cd lib/libssl/test
-$ cd lib/libkeynote/testsuite
-$ cd lib/libexpat/tests/runtests.c # requires external unit testing framework
-$ cd usr.bin/sed/TEST # the same tests are present in regress
-$ cd usr.bin/m4/TEST
-$ cd gnu/usr.bin/binutils/gdb/testsuite; pkg_add dejagnu; sh ./configure; make; make check # many fails
-...
-# of expected passes            5811
-# of unexpected failures        273
-...
-$ cd gnu/usr.bin/gcc/gcc/testsuite
-```
+- bin/ed/test
+- usr.bin/ctags/test
+- lib/libssl/test
+- lib/libkeynote/testsuite
+- lib/libexpat/tests/
+- usr.bin/sed/TEST
+- usr.bin/m4/TEST
+- gnu/usr.bin/binutils/gdb/testsuite
+- gnu/usr.bin/gcc/gcc/testsuite
