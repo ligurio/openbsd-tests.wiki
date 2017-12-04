@@ -16,4 +16,3 @@
 * kernel code coverage
 * testenv.py: CloudStack tests executor
 * check shell scripts with shellcheck
-* fpgen and libc: [FPgen](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.68.7675&rep=rep1&type=pdf) and [fptest](https://hackage.haskell.org/package/fptest)
