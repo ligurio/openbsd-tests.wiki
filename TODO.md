@@ -6,12 +6,12 @@
 * ~~describe how to run regression tests https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests~~
 * ~~fuzz config parsers in daemons and other OpenBSD utilities~~
 * connect lost tests to regress
-  - bin/ed/test
+  - ~~bin/ed/test~~
   - ~~usr.bin/ctags/test~~
   - lib/libssl/test
   - ~~lib/libkeynote/testsuite~~
   - lib/libexpat/tests/
-  - usr.bin/sed/TEST
+  - ~~usr.bin/sed/TEST~~
   - ~~usr.bin/m4/TEST~~
   - gnu/usr.bin/binutils/gdb/testsuite
   - gnu/usr.bin/gcc/gcc/testsuite
