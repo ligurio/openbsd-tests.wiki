@@ -32,4 +32,4 @@
  - usr.bin/sed/TEST
  - ~~usr.bin/m4/TEST~~
  - gnu/usr.bin/binutils/gdb/testsuite
-- gnu/usr.bin/gcc/gcc/testsuite
+ - gnu/usr.bin/gcc/gcc/testsuite
