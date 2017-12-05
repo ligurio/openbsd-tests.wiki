@@ -14,7 +14,6 @@ $ make COVERAGE=1
 * compile kernel with code coverage support
 * fix ld.script
 * support extracting of code coverage from running kernel with [kgmon(8)](http://man.openbsd.org/kgmon.8) or kernbb
-* https://gcc.gnu.org/onlinedocs/gcc-3.0.4/gcc/Profiling.html
 
 #### FreeBSD
 
