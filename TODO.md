@@ -22,5 +22,14 @@
   - pkg_required
   - parallel mode
   - multiarch
-  - connect lost tests to regress
   - describe REGRESS_MAIL in man man.regress.mk
+* connect lost tests to regress
+ - bin/ed/test
+ - ~~usr.bin/ctags/test~~
+ - lib/libssl/test
+ - ~~lib/libkeynote/testsuite~~
+ - lib/libexpat/tests/
+ - usr.bin/sed/TEST
+ - ~~usr.bin/m4/TEST~~
+ - gnu/usr.bin/binutils/gdb/testsuite
+- gnu/usr.bin/gcc/gcc/testsuite
