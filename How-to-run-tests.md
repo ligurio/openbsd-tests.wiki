@@ -16,7 +16,9 @@ $ cd /usr/src/
 $ make regress
 ```
 
-But some tests in the source tree are not connected to Makefiles and placed in a separate directory.
+See more in [bsd.regress.mk(5)](https://man.openbsd.org/bsd.regress.mk#GUIDELINES).
+
+Some tests in the source tree are not connected to Makefiles and placed in a separate directory.
 You can run these tests manually:
 
 - bin/ed/test
