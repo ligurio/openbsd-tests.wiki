@@ -20,7 +20,7 @@ But some tests in the source tree are not connected to Makefiles and placed in a
 You can run these tests manually:
 
 - bin/ed/test
-- usr.bin/ctags/test
+- [x] usr.bin/ctags/test
 - lib/libssl/test
 - lib/libkeynote/testsuite
 - lib/libexpat/tests/
