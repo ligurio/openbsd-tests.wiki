@@ -18,8 +18,7 @@ $ make COVERAGE=1
 
 #### FreeBSD
 
-* Support was [added](http://unix.derkeiler.com/Mailing-Lists/FreeBSD/current/2004-02/1832.html) to the kernel in 2004 by Jun Su
-* Patch - https://web.archive.org/web/20040814160933/http://www.arbornet.org/~junsu/gcov.diff
+* Support was [added](http://unix.derkeiler.com/Mailing-Lists/FreeBSD/current/2004-02/1832.html) to the kernel in 2004 by Jun Su ([patch](https://web.archive.org/web/20040814160933/http://www.arbornet.org/~junsu/gcov.diff))
 * Userspace support was implemented by Poul-Henning Kamp in a [kernbb](http://bxr.su/DragonFly/usr.sbin/kernbb/)
 
 #### Linux
