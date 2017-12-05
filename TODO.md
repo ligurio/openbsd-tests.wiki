@@ -5,7 +5,7 @@
 * ~~make a simple tcpdump regression test with scapy~~
 * ~~describe how to run regression tests https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests~~
 * ~~fuzz config parsers in daemons and other OpenBSD utilities~~
-* connect lost tests to regress
+* connect missed tests to regress:
   - ~~bin/ed/test~~
   - ~~usr.bin/ctags/test~~
   - lib/libssl/test
