@@ -31,5 +31,5 @@
   - TAP support
   - PKG_REQUIRED
   - parallel mode?
-  - describe missed variables in bsd.regress.mk(5): REGRESS_MAIL, REGRESS_SKIP_TARGETS, CLEANFILES
+  - describe missed variables in bsd.regress.mk(5): REGRESS_MAIL, REGRESS_SKIP_TARGETS
   - move staff from regress/Makefile to bsd.regress.mk
