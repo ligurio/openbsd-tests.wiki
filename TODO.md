@@ -23,3 +23,4 @@
   - parallel mode
   - multiarch
   - connect lost tests to regress
+  - describe REGRESS_MAIL in man man.regress.mk
