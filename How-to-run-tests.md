@@ -22,7 +22,7 @@ You can run these tests manually:
 - bin/ed/test
 - [x] usr.bin/ctags/test
 - lib/libssl/test
-- lib/libkeynote/testsuite
+- [x] lib/libkeynote/testsuite
 - lib/libexpat/tests/
 - usr.bin/sed/TEST
 - [x] usr.bin/m4/TEST
