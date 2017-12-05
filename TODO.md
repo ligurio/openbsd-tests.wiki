@@ -16,3 +16,10 @@
 * kernel code coverage
 * testenv.py: CloudStack tests executor
 * check shell scripts with shellcheck
+* bsd.regress.mk
+  - silent mode
+  - tap support
+  - pkg_required
+  - parallel mode
+  - multiarch
+  - connect lost tests to regress
