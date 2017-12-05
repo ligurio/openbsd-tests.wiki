@@ -28,8 +28,8 @@
 * check shell scripts with shellcheck
 * bsd.regress.mk
   - silent mode
-  - tap support
-  - pkg_required
-  - parallel mode
-  - multiarch
-  - describe missed variables in bsd.regress.mk(5): REGRESS_MAIL, REGRESS_SKIP_TARGETS
+  - TAP support
+  - PKG_REQUIRED
+  - parallel mode?
+  - describe missed variables in bsd.regress.mk(5): REGRESS_MAIL, REGRESS_SKIP_TARGETS, CLEANFILES
+  - move staff from regress/Makefile to bsd.regress.mk
