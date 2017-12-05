@@ -18,15 +18,4 @@ $ make regress
 
 See more in [bsd.regress.mk(5)](https://man.openbsd.org/bsd.regress.mk#GUIDELINES).
 
-Some tests in the source tree are not connected to Makefiles and placed in a separate directory.
-You can run these tests manually:
-
-- bin/ed/test
-- [x] usr.bin/ctags/test
-- lib/libssl/test
-- [x] lib/libkeynote/testsuite
-- lib/libexpat/tests/
-- usr.bin/sed/TEST
-- [x] usr.bin/m4/TEST
-- gnu/usr.bin/binutils/gdb/testsuite
-- gnu/usr.bin/gcc/gcc/testsuite
+NOTE: some regression tests are placed with source files (like bin/ed/test).
