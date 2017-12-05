@@ -5,6 +5,16 @@
 * ~~make a simple tcpdump regression test with scapy~~
 * ~~describe how to run regression tests https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests~~
 * ~~fuzz config parsers in daemons and other OpenBSD utilities~~
+* connect lost tests to regress
+  - bin/ed/test
+  - ~~usr.bin/ctags/test~~
+  - lib/libssl/test
+  - ~~lib/libkeynote/testsuite~~
+  - lib/libexpat/tests/
+  - usr.bin/sed/TEST
+  - ~~usr.bin/m4/TEST~~
+  - gnu/usr.bin/binutils/gdb/testsuite
+  - gnu/usr.bin/gcc/gcc/testsuite
 * create an config grammar generator to make config parser fuzzing more effective
 * integrate with OSS-Fuzz, [results](https://oss-fuzz-build-logs.storage.googleapis.com/status.html):
   * [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD)
@@ -23,13 +33,3 @@
   - parallel mode
   - multiarch
   - describe missed variables in bsd.regress.mk(5): REGRESS_MAIL, REGRESS_SKIP_TARGETS
-* connect lost tests to regress
-  - bin/ed/test
-  - ~~usr.bin/ctags/test~~
-  - lib/libssl/test
-  - ~~lib/libkeynote/testsuite~~
-  - lib/libexpat/tests/
-  - usr.bin/sed/TEST
-  - ~~usr.bin/m4/TEST~~
-  - gnu/usr.bin/binutils/gdb/testsuite
-  - gnu/usr.bin/gcc/gcc/testsuite
