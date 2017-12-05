@@ -22,7 +22,7 @@
   - pkg_required
   - parallel mode
   - multiarch
-  - describe REGRESS_MAIL in man man.regress.mk
+  - describe missed variables in bsd.regress.mk(5): REGRESS_MAIL, REGRESS_SKIP_TARGETS
 * connect lost tests to regress
   - bin/ed/test
   - ~~usr.bin/ctags/test~~
