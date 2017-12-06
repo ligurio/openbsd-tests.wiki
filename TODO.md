@@ -15,6 +15,7 @@
   - ~~usr.bin/m4/TEST~~
   - gnu/usr.bin/binutils/gdb/testsuite
   - gnu/usr.bin/gcc/gcc/testsuite
+  - lib/libstdc++/libstdc++/testsuite/
 * create an config grammar generator to make config parser fuzzing more effective
 * integrate with OSS-Fuzz, [results](https://oss-fuzz-build-logs.storage.googleapis.com/status.html):
   * [OpenSMTPD](https://github.com/OpenSMTPD/OpenSMTPD)
