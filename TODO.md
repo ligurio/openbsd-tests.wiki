@@ -10,7 +10,7 @@
   - ~~usr.bin/ctags/test~~
   - ~~lib/libssl/test~~
   - ~~lib/libkeynote/testsuite~~
-  - lib/libexpat/tests/
+  - ~~lib/libexpat/tests/~~
   - ~~usr.bin/sed/TEST~~
   - ~~usr.bin/m4/TEST~~
   - gnu/usr.bin/binutils/gdb/testsuite
