@@ -13,11 +13,11 @@
   - ~~lib/libexpat/tests/~~
   - ~~usr.bin/sed/TEST~~
   - ~~usr.bin/m4/TEST~~
-  - gnu/gcc/libmudflap/testsuite
-  - gnu/gcc/libgomp/testsuite/
-  - gnu/usr.bin/binutils/gdb/testsuite
-  - gnu/usr.bin/gcc/gcc/testsuite
-  - lib/libstdc++/libstdc++/testsuite/
+  - gnu/gcc/libmudflap/testsuite (Makefile.bsd-wrapper)
+  - gnu/gcc/libgomp/testsuite/  (Makefile.bsd-wrapper)
+  - gnu/usr.bin/binutils/gdb/testsuite  (Makefile.bsd-wrapper)
+  - gnu/usr.bin/gcc/gcc/testsuite  (Makefile.bsd-wrapper)
+  - lib/libstdc++/libstdc++/testsuite/  (Makefile.bsd-wrapper)
   - usr.bin/binutils-2.17/ ???
 * create an config grammar generator to make config parser fuzzing more effective
 * integrate with OSS-Fuzz, [results](https://oss-fuzz-build-logs.storage.googleapis.com/status.html):
