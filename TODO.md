@@ -8,7 +8,7 @@
 * connect missed tests to regress:
   - ~~bin/ed/test~~
   - ~~usr.bin/ctags/test~~
-  - lib/libssl/test
+  - ~~lib/libssl/test~~
   - ~~lib/libkeynote/testsuite~~
   - lib/libexpat/tests/
   - ~~usr.bin/sed/TEST~~
