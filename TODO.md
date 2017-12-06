@@ -13,6 +13,7 @@
   - ~~lib/libexpat/tests/~~
   - ~~usr.bin/sed/TEST~~
   - ~~usr.bin/m4/TEST~~
+  - gnu/usr.bin/perl
   - gnu/gcc/libmudflap/testsuite (Makefile.bsd-wrapper)
   - gnu/gcc/libgomp/testsuite/  (Makefile.bsd-wrapper)
   - gnu/usr.bin/binutils/gdb/testsuite  (Makefile.bsd-wrapper)
