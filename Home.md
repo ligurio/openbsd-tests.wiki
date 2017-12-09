@@ -10,15 +10,16 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 
 ### Topics
 
-* [Add a new test](wiki/Add-a-new-test)
-* [Benchmarks](wiki/Benchmarks)
 * [Code coverage](wiki/Code-coverage)
-* [Device drivers testing](wiki/Device-drivers-testing)
-* [Testing environment](wiki/Testing-environment)
-* [How to run tests](wiki/How-to-run-tests)
 * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
-* [Testing tools](wiki/Tools)
 * [Resource leaks](wiki/Resource-leaks)
+* Testing:
+  * [Testing environment](wiki/Testing-environment)
+  * [How to run tests](wiki/How-to-run-tests)
+  * [Device drivers testing](wiki/Device-drivers-testing)
+  * [Benchmarks](wiki/Benchmarks)
+  * [Testing tools](wiki/Tools)
+  * [Add a new test](wiki/Add-a-new-test)
 * [References](wiki/References)
 * [TODO](wiki/TODO)
 * [Bugs](wiki/Bugs)
