@@ -18,6 +18,7 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
   * [How to run tests](wiki/How-to-run-tests)
   * [Device drivers testing](wiki/Device-drivers-testing)
   * [Benchmarks](wiki/Benchmarks)
+  * [Hypervisor](wiki/Hypervisor)
   * [Testing tools](wiki/Tools)
   * [Add a new test](wiki/Add-a-new-test)
 * [References](wiki/References)
