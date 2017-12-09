@@ -10,6 +10,7 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 
 ### Topics
 
+* [Static analysis](wiki/static-analysis)
 * [Code coverage](wiki/Code-coverage)
 * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
 * [Resource leaks](wiki/Resource-leaks)
