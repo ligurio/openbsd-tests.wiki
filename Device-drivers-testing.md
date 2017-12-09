@@ -7,7 +7,9 @@
 - [ddverify](http://www.cprover.org/ddverify/)
 - [Formal Verification of Linux Device Drivers](http://www.cprover.org/dissertations/thesis-Witkowski.pdf)
 
-### Statistics
+### References
 
 - 85% kernel crashes comes from drivers ([source](http://d3s.mff.cuni.cz/seminar/download/2009-12-08-Khoroshilov-LinuxDriverVerification.pdf), slide 27)
 - Statistics about errors in Linux device drivers ([source](http://www.cprover.org/dissertations/thesis-Witkowski.pdf), p. 24)
+- [OpenBSD device quirks](http://bxr.su/search?&q=quirks&project=OpenBSD&sort=relevancy)
+- [Linux USB quirks](https://elixir.free-electrons.com/linux/latest/source/drivers/usb/core/quirks.c)
