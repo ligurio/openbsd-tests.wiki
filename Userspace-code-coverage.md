@@ -60,7 +60,7 @@ LIBS+=          -lgcov
 .endif # COVERAGE
 ```
 
-#### Enhance pledge promises in a source files
+#### Disable pledge(2)
 
 Since version 5.9 OpenBSD includes pledge() system call. It is a useful for mitigation security attacks but unfortunately it prevents to collecting of code coverage data. You will get SIGABRT in a target testing binary on attempt to run tests with it:
 ```
@@ -103,7 +103,22 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 ```
 - Now we are ready to build a system from sources. All required steps are described in the [release(8)](http://man.openbsd.org/release). But there is one note: don't do 'make obj' because we should place obj files to the same directory where sources are place.
 
-#### Clang
+#### Disable chroot(2)
+
+#### Disable privilege separation in daemons
+
+```
+setgroups(1, &pw->pw_gid) == -1)
+        err(1, "setgroups() failed");
+if (setresgid(pw->pw_gid, pw->pw_gid, pw->pw_gid) == -1)
+        err(1, "setresgid() failed");
+if (setresuid(pw->pw_uid, pw->pw_uid, pw->pw_uid) == -1)
+        err(1, "setresuid() failed");
+```
+
+#### Compiler-specific tweaks in a system
+
+##### Clang
 
 - unfortunately [libcompiler_rt](https://cvsweb.openbsd.org/cgi-bin/cvsweb/src/lib/libcompiler_rt/) is in OpenBSD source tree, but without required functions (libprofile)
 - ```git clone https://github.com/llvm-mirror/compiler-rt```
@@ -111,7 +126,7 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 - ```mkdir build; cd build; cmake ../; make install```
 - ```ln -s /usr/local/lib/openbsd/libclang_rt.profile-x86_64.a /usr/lib/libclang_rt.profile.a```
 
-#### GCC
+##### GCC
 
 - create symlink for gcov library: ```ln -s /usr/lib/gcc-lib/amd64-unknown-openbsd6.2/4.2.1/libgcov.a /usr/lib/libgcov.a```
 - use COMPILER_VERSION=**gcc4** instead of **clang**
