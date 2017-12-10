@@ -26,8 +26,6 @@ The coverage report can help in identifying the gaps in testing. The coverage in
 ## TODO
 
 - addpromise.py works wrong with breaking lines, like http://bxr.su/OpenBSD/usr.bin/ftp/main.c#470
-- ~~addpromise.py should process *.y files too (usr.bin/bc)~~
-- ~~don't touch promises in pledge regression tests~~
 - missed applications:
   - ~~sbin/newfs~~
   - ~~sbin/ipsecctl~~
@@ -53,5 +51,3 @@ The coverage report can help in identifying the gaps in testing. The coverage in
   - usr.sbin/unbound
 - sys/ - [Kernel code coverage](Kernel-code-coverage)
 - [Do not open .gcda/.gcno files in write mode unnecessarily.](http://gcc.1065356.n8.nabble.com/Do-not-open-gcda-gcno-files-in-write-mode-unnecessarily-td604371.html)
-- chroot()
-- privilege separation
