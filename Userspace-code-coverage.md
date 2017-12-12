@@ -105,8 +105,12 @@ index ed28a7f44bf..9a1d17c4a2f 100644
 
 #### Disable chroot(2)
 
+There is only one way to disable chroot - comment out appropriate lines in a source code.
+
 #### Disable privilege separation in daemons
 
+There two ways to disable privilege separation:
+ - comment out appropriate lines in a source code
 ```
 setgroups(1, &pw->pw_gid) == -1)
         err(1, "setgroups() failed");
@@ -115,6 +119,10 @@ if (setresgid(pw->pw_gid, pw->pw_gid, pw->pw_gid) == -1)
 if (setresuid(pw->pw_uid, pw->pw_uid, pw->pw_uid) == -1)
         err(1, "setresuid() failed");
 ```
+I did it for each component in userspace except: unbound, nsd, inetd, lpd, chroot and authpf.
+ - give more rights to user account using as separation account
+
+
 
 #### Compiler-specific tweaks in a system
 
