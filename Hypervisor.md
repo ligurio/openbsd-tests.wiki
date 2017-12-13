@@ -7,7 +7,7 @@
   * https://github.com/rcvalle/vmmfuzzer
   * https://github.com/xoreaxeaxeax/sandsifter
   * https://github.com/jrmuizel/kemufuzzer/
-* QEMU disk images http://wiki.qemu-project.org/Testing/System_Images
+* Guest OS installation tests and run ([QEMU disk images](http://wiki.qemu-project.org/Testing/System_Images), Packer?)
 * OS regression testsuites ([LTP](http://wiki.qemu-project.org/Testing/LTP), FreeBSD regress)
 * operating systems quirks in hypervisor
 
