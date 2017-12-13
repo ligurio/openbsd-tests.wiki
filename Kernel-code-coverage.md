@@ -11,9 +11,9 @@ $ make COVERAGE=1
 ```
 ###### TODO
 
-* compile kernel with code coverage support
-* fix ld.script
-* support extracting of code coverage from running kernel with [kgmon(8)](http://man.openbsd.org/kgmon.8) or kernbb
+* Compile kernel with code coverage support
+* Fix ld.script
+* Support extracting of code coverage from running kernel with [kgmon(8)](http://man.openbsd.org/kgmon.8) or kernbb
 
 #### FreeBSD
 
