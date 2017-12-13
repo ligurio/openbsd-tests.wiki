@@ -8,11 +8,10 @@
   * https://github.com/xoreaxeaxeax/sandsifter
   * https://github.com/jrmuizel/kemufuzzer/
 * QEMU disk images http://wiki.qemu-project.org/Testing/System_Images
-* LTP http://wiki.qemu-project.org/Testing/LTP
-* USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/)
+* OS regression testsuites ([LTP](http://wiki.qemu-project.org/Testing/LTP), FreeBSD regress)
 * operating systems quirks in hypervisor
 
-#### Papers
+#### References
   
 - [KVM unit tests. Past, present, and future](https://events.linuxfoundation.org/sites/events/files/slides/kvmforum2015-drew-jones.pdf)
 - [Testing the Xen Hypervisor and Linux Virtual Machines](https://www.kernel.org/doc/ols/2005/ols2005v1-pages-279-288.pdf)
