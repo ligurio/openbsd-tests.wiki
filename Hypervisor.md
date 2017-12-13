@@ -9,7 +9,7 @@
   * https://github.com/jrmuizel/kemufuzzer/
 * Guest OS installation tests and run ([QEMU disk images](http://wiki.qemu-project.org/Testing/System_Images), Packer?)
 * OS regression testsuites ([LTP](http://wiki.qemu-project.org/Testing/LTP), FreeBSD regress)
-* operating systems quirks in hypervisor
+* Operating systems quirks in hypervisor
 
 #### References
   
