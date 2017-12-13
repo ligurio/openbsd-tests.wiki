@@ -25,3 +25,4 @@ $ make COVERAGE=1
 * Kernel support was sponsored by IBM Linux Technology Center. See paper ["Improving the Linux Test Project with Kernel Code Coverage Analysis"](http://ltp.sourceforge.net/documentation/technical_papers/gcov-ols2003.pdf)
 * [Gcov on an embedded system](http://sysrun.haifa.il.ibm.com/hrl/greps2007/papers/gcov-on-an-embedded-system.pdf)
 * [Patch](http://ltp.cvs.sourceforge.net/viewvc/ltp/utils/analysis/gcov-kernel/linux-2.4.21-gcov.patch?revision=1.1&view=markup) with code coverage support in a Linux kernel
+* [GCOV kernel support for Linux](https://lwn.net/2002/0207/a/gcov-kernel.php3) -- LWN.net
