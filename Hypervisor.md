@@ -28,4 +28,4 @@
 - KEmufuzzer: [Testing system virtual machines](http://roberto.greyhats.it/pubs/issta10-kemufuzzer.pdf)
 - KEmufuzzer: [A fistful of red-pills: How to automatically generate procedures to detect CPU emulators](http://roberto.greyhats.it/pubs/woot09.pdf)
 - crashme: [An Empirical Study into the Security Exposure to Hosts of Hostile Virtualized Environments](http://taviso.decsystem.org/virtsec.pdf)
-- https://github.com/LordNoteworthy/cpu-internals/blob/master/pdf/VMCS.pdf
+- [Virtual machine control structure](https://github.com/LordNoteworthy/cpu-internals/blob/master/pdf/VMCS.pdf)
