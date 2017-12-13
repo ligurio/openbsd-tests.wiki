@@ -31,3 +31,4 @@ The coverage report can help in identifying the gaps in testing. The coverage in
 - https://llvm.org/docs/CoverageMappingFormat.html
 - [Do not open .gcda/.gcno files in write mode unnecessarily.](http://gcc.1065356.n8.nabble.com/Do-not-open-gcda-gcno-files-in-write-mode-unnecessarily-td604371.html)
 - https://gcc.gnu.org/onlinedocs/gcc/Gcov-Data-Files.html
+- http://www.chennainerd.in/blog/2014/06/08/gcov-c-slash-c-plus-plus-code-coverage-testing-tool/
