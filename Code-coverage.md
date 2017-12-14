@@ -12,6 +12,11 @@ Any code that got compiled but never got executed on any possible scenario can b
 
 The coverage report can help in identifying the gaps in testing. The coverage information can be used for writing test cases to exercise the uncovered area in the code.
 
+#### Feedback-driven fuzzing
+
+#### Criteria of testing completion
+
+
 ## How-To
 
 - [Userspace code coverage](Userspace-code-coverage)
