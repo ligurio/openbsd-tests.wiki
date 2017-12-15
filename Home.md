@@ -14,6 +14,7 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 * [Code coverage](wiki/Code-coverage)
 * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
 * [Resource leaks](wiki/Resource-leaks)
+* [Cyclomatic complexity](wiki/Cyclomatic-complexity)
 * Testing:
   * [Testing environment](wiki/Testing-environment)
   * [How to run tests](wiki/How-to-run-tests)
