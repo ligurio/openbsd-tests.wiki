@@ -61,3 +61,7 @@ Compute cyclomatic complexity of functions using lizard. [Lizard](https://github
 * [usr.bin](https://gist.github.com/ligurio/6be3c4c1a67026b785d7d443a33534b9)
 * [usr.sbin](https://gist.github.com/ligurio/fc8c5108cd7ca655838edf7f86d21ec2)
 * [sys](https://gist.github.com/ligurio/f210910e04f47160e6a25bba93c15128)
+
+### References
+
+- [What threshold value should I choose?](https://github.com/JetBrains/resharper-cyclomatic-complexity/blob/master/docs/ThresholdGuidance.md)
