@@ -14,4 +14,4 @@
 - review [errata](https://github.com/ligurio/openbsd-tests/wiki/OpenBSD-errata-statistics) and make a tests for a *less reliable parts* of OpenBSD
 - review [latest results of code coverage](https://github.com/ligurio/openbsd-tests/wiki/Code-coverage) and make tests for  *less covered parts*
 - review OpenBSD code churn rate and make tests for the most often updated components
-- components with high cyclomatic complexity
+- components with high [cyclomatic complexity](https://github.com/ligurio/openbsd-tests/wiki/Cyclomatic-complexity)
