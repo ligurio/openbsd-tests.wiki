@@ -25,5 +25,6 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
   * [Testing tools](wiki/Tools)
   * [Add a new test](wiki/Add-a-new-test)
 * [References](wiki/References)
+* [Bug tracker](wiki/Bug-tracker)
 * [TODO](wiki/TODO)
 * [Bugs](wiki/Bugs)
