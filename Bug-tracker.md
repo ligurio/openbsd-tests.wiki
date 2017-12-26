@@ -1,5 +1,4 @@
 <blockquote class="twitter-tweet" data-lang="ru"><p lang="en" dir="ltr">About six years without any bug tracker in the OpenBSD project. Because all bug trackers sucks.  <a href="https://t.co/43f1Q8hwbW">https://t.co/43f1Q8hwbW</a></p>&mdash; Sergey Bronnikov (@estet) <a href="https://twitter.com/estet/status/798209127948304384">14 ноября 2016 г.</a></blockquote>
-<script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 ### Bugtrackers in other opensource projects
 
@@ -32,4 +31,5 @@ opensource projects and took a look on the answers to a simple question: *Who is
 
 ### References
 
+- [DebBugs](https://en.wikipedia.org/wiki/Debbugs)
 - [A bug tracker for PostgreSQL?](https://lwn.net/Articles/660468/)
