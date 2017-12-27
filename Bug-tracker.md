@@ -32,3 +32,9 @@ opensource projects and took a look on the answers to a simple question: *Who is
 > We have a wonderful group of community members who help keep bugs triaged on
 > Launchpad. You can find out more about the triage work and team (and even pitch in!)
 > [here](https://wiki.ubuntu.com/HelpingWithBugs).
+
+### Requirements
+
+- Triage, ability to change "Fix version" field
+- Add new issue via mail
+- 
