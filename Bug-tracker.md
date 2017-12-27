@@ -33,8 +33,7 @@ opensource projects and took a look on the answers to a simple question: *Who is
 > Launchpad. You can find out more about the triage work and team (and even pitch in!)
 > [here](https://wiki.ubuntu.com/HelpingWithBugs).
 
-### Requirements
+### OpenBSD bugtracker tips
 
-- Triage, ability to change "Fix version" field
-- Add new issue via mail
-- 
+- Subscribe to all tickets https://www.fossil-scm.org/xfer/help?cmd=rss
+- Subscribe to specific updates https://www.fossil-scm.org/xfer/help?cmd=rss
