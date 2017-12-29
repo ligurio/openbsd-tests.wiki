@@ -7,7 +7,7 @@
 - [A bug tracker for PostgreSQL?](https://lwn.net/Articles/660468/)
 
 I have dig into a [series of interview](http://bronevichok.ru/blog/tags/interview.html) with leaders of other
-opensource projects and took a look on the answers to a simple question: *Who is responsible in tracking of open bugs?*
+opensource projects and took a look on the answers to a simple question: *Who is responsible in tracking of bugs in opensource projects?*
 
 - [Wine](http://bronevichok.ru/blog/2014/09/23/testing-of-wine.html):
 
