@@ -1,7 +1,7 @@
 * userspace code coverage
   * ~~prepare how to with userspace code coverage measuring process using GCC~~
   * ~~prepare how to with userspace code coverage measuring process using CLANG~~
-  * disable some mitigations: privilege separation, chroot, ~~pledge~~ (waiting LLVM 5 in ports)
+  * disable some mitigations: privilege separation, chroot, ~~pledge~~ (waiting for LLVM 5 in ports)
 * ~~[microbenchmarks](https://github.com/ligurio/openbsd-tests/tree/master/tests/atomics)~~
 * ~~setup [patchwork](https://github.com/getpatchwork/patchwork) for tech@ and run tests from it. see [example](https://patchwork.criu.org/project/criu/series/?ordering=-last_updated) (implemented by bluhm@ on http://bluhm.genua.de/regress/results/regress.html)~~
 * ~~make a simple tcpdump regression test with scapy~~
