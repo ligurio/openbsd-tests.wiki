@@ -35,6 +35,5 @@ opensource projects and took a look on the answers to a simple question: *Who is
 
 ### OpenBSD bugtracker tips
 
-- Subscribe to all tickets https://www.fossil-scm.org/xfer/help?cmd=rss
-- Subscribe to specific updates https://www.fossil-scm.org/xfer/help?cmd=rss
+- Subscribe to tickets via RSS https://www.fossil-scm.org/xfer/help?cmd=/timeline.rss
 - Manage tickets using CLI https://www.fossil-scm.org/xfer/help?cmd=ticket
