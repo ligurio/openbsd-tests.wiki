@@ -2,7 +2,6 @@
 
 * [A Genetic File, Syscall and Network Fuzzer](https://github.com/hbowden/nextgen)
 * https://github.com/mwrlabs/KernelFuzzer
-* https://github.com/isislab/HaikuSyscallFuzzer
 
 ### Userspace
 
