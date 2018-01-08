@@ -33,7 +33,6 @@ opensource projects and took a look on the answers to a simple question: *Who is
 > Launchpad. You can find out more about the triage work and team (and even pitch in!)
 > [here](https://wiki.ubuntu.com/HelpingWithBugs).
 
-### OpenBSD bugtracker tips
+### References
 
-- Subscribe to tickets via RSS https://www.fossil-scm.org/xfer/help?cmd=/timeline.rss
-- Manage tickets using CLI https://www.fossil-scm.org/xfer/help?cmd=ticket
+- [DeepTriage: Exploring the Effectiveness of Deep Learning for Bug Triaging](http://bugtriage.mybluemix.net/)
