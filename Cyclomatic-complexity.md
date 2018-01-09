@@ -53,14 +53,9 @@ In [JPL Institutional Coding Standard for the C Programming Language](https://yu
 > spans multiple screens on a computer display or multiple pages when printed.
 > Excessively long functions are often a sign of poorly structured code.
 
-Compute cyclomatic complexity of functions using lizard. [Lizard](https://github.com/terryyin/lizard) is an extensible Cyclomatic Complexity Analyzer for many imperative programming languages including C.
+Compute cyclomatic complexity of functions using lizard. [Lizard](https://github.com/terryyin/lizard) is an extensible cyclomatic complexity analyzer for many imperative programming languages including C.
 
-* [lib](https://gist.github.com/ligurio/b990a65bb51c90f678e9b13da0c07667)
-* [bin](https://gist.github.com/ligurio/8576d44ef25e09f375b03ce777813922)
-* [sbin](https://gist.github.com/ligurio/3da2f138623e23fe5726892deb52286f)
-* [usr.bin](https://gist.github.com/ligurio/6be3c4c1a67026b785d7d443a33534b9)
-* [usr.sbin](https://gist.github.com/ligurio/fc8c5108cd7ca655838edf7f86d21ec2)
-* [sys](https://gist.github.com/ligurio/f210910e04f47160e6a25bba93c15128)
+[OpenBSD code complexity data](https://ligurio.github.io/openbsd-tests/)
 
 ### References
 
