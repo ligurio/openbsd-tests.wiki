@@ -5,6 +5,7 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
 * [devel/csmith](http://ports.su/devel/csmith)
 * [devel/afl](http://ports.su/devel/afl), see [cvs@](https://www.marc.info/?l=openbsd-cvs&r=1&s=afl&q=b&w=2)
+* [graphics/piglit](http://ports.su/graphics/piglit)
 * [misc/vttest](http://ports.su/misc/vttest)
 * [misc/zzuf](http://ports.su/misc/zzuf)
 * [net/queryperf](http://ports.su/net/queryperf)
