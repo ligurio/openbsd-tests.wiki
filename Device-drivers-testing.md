@@ -15,3 +15,4 @@
 - Statistics about errors in Linux device drivers ([source](http://www.cprover.org/dissertations/thesis-Witkowski.pdf), p. 24)
 - [OpenBSD device quirks](http://bxr.su/search?&q=quirks&project=OpenBSD&sort=relevancy)
 - [Linux USB quirks](https://elixir.free-electrons.com/linux/latest/source/drivers/usb/core/quirks.c)
+- [Thorough Static Analysis of Device Drivers](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/eurosys2006-1.pdf): "Bugs in kernel-level device drivers cause 85% of the system crashes in the Windows XP operating system" 
