@@ -5,6 +5,7 @@
   - scan-build (clang), [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
   - cppcheck, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
   - Coccinelle, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
+  - [Infer](http://fbinfer.com/)
 - Shell:
   - [shellcheck](http://www.shellcheck.net/)
 - Makefile:
