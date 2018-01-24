@@ -26,6 +26,10 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 
 * regression tests: [tools/regression](https://gitweb.dragonflybsd.org/dragonfly.git/tree/HEAD:/tools/regression) and [test](https://github.com/DragonFlyBSD/DragonFlyBSD/tree/master/test)
 
+## Android
+
+* network regression tests: https://android.googlesource.com/kernel/tests/+/sdk-release/net/
+
 ## Solaris
 
 * regression tests: https://bitbucket.org/illumos/illumos-stc
