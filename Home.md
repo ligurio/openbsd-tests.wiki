@@ -28,6 +28,5 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
   * [Add a new test](wiki/Add-a-new-test)
   * [Ports testing](wiki/Ports-testing)
 * [References](wiki/References)
-* [Bug tracker](wiki/Bug-tracker)
 * [TODO](wiki/TODO)
 * [Bugs](wiki/Bugs)
