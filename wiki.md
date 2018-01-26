@@ -5,5 +5,6 @@
 
 #### How-to
 
-- pkg_add py-gunicorn postgresql-client postgresql-server postgresql-contrib py-django
-
+```
+$ pkg_add py-gunicorn postgresql-client postgresql-server postgresql-contrib py-django
+```
