@@ -18,7 +18,7 @@ Regular testing requires rebuilding image with OpenBSD for each new snapshot.
 Building of OpenBSD virtual appliance is possible with:
 
 * [Packer](https://github.com/ligurio/openbsd-tests/tree/master/packer-templates): VirtualBox, VMware, QEMU and [others](https://www.packer.io/docs/builders/index.html)
-* [aws-openbsd](https://github.com/ajacoutot/aws-openbsd) script:  Amazon AWS
+* [cloud-openbsd](https://github.com/reyk/cloud-openbsd) script:  Amazon AWS and Microsoft Azure
 
 #### Physical hardware
 
