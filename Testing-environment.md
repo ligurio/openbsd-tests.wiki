@@ -2,7 +2,7 @@
 
 ### What should trigger a testrun?
 
-* per-patch tests: [patchwork](https://github.com/getpatchwork/patchwork) - [Setup patchwork on OpenBSD](Setup-patchwork)
+* per-patch tests: [patchwork](https://github.com/getpatchwork/patchwork) ([Setup patchwork on OpenBSD](Setup-patchwork))
 * per-snapshot tests: [snapmon.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/snapmon.py)
 * by schedule: via crontab(1) or Continuous Integration system (for example Concourse CI)
 
