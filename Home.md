@@ -15,8 +15,10 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
 * [Resource leaks](wiki/Resource-leaks)
 * [Cyclomatic complexity](wiki/Cyclomatic-complexity)
-* Testing:
+* Infrastructure
+  * [Bug tracker](wiki/Bug-tracker)
   * [Testing environment](wiki/Testing-environment)
+* Testing:
   * [How to run tests](wiki/How-to-run-tests)
   * [Device drivers testing](wiki/Device-drivers-testing)
   * [Benchmarks](wiki/Benchmarks)
