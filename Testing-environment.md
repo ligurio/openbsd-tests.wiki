@@ -1,5 +1,11 @@
 ![OpenBSD testing pipeline](https://github.com/ligurio/openbsd-tests/blob/master/tools/process_diagram.svg)
 
+### What should trigger a testrun?
+
+* per-patch tests: [patchwork](https://github.com/getpatchwork/patchwork)
+* per-snapshot tests: [snapmon.py](https://github.com/ligurio/openbsd-tests/blob/master/tools/snapmon.py)
+* by schedule: via crontab(1) or Continuous Integration system (for example Concourse CI)
+
 ### Where to run the tests?
 
 OpenBSD supports [many](https://www.openbsd.org/plat.html) hardware platforms. There are two types of environment: physical hardware and virtual instance. There are some pros at contras for each of them. Definitely physical hardware is better because it is an environment used by the most part of OpenBSD users and with physical hardware you avoid bugs and side effects brought to you by virtualization. But not everyone are ready to buy and have [machine room](http://miod.online.fr/machineroom/index.html) for testing purpose. So using virtualization is a tradeoff here.
