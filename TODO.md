@@ -34,6 +34,7 @@
 * kernel code coverage
 * testenv.py: CloudStack tests executor
 * check shell scripts with shellcheck
+* add HTML output support to a Lizard (https://github.com/terryyin/lizard/pull/220) and create code complexity report
 * bsd.regress.mk
   - silent mode with TAP support
   - ~~PKG_REQUIRED~~
