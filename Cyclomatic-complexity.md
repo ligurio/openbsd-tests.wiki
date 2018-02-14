@@ -1,5 +1,9 @@
-**OpenBSD 6.3**: [bin](https://ligurio.github.io/openbsd-tests/complexity/bin_63.html), [sbin](https://ligurio.github.io/openbsd-tests/complexity/sbin_63.html), [lib](https://ligurio.github.io/openbsd-tests/complexity/lib_63.html), [usr.bin](https://ligurio.github.io/openbsd-tests/complexity/usr.bin_63.html), [usr.sbin](https://ligurio.github.io/openbsd-tests/complexity/usr.sbin_63.html), [sys](https://ligurio.github.io/openbsd-tests/complexity/sys_63.html)
+### OpenBSD complexity metrics 
 
+* **OpenBSD 6.3**: [bin](https://ligurio.github.io/openbsd-tests/complexity/bin_63.html), [sbin](https://ligurio.github.io/openbsd-tests/complexity/sbin_63.html), [lib](https://ligurio.github.io/openbsd-tests/complexity/lib_63.html), [usr.bin](https://ligurio.github.io/openbsd-tests/complexity/usr.bin_63.html), [usr.sbin](https://ligurio.github.io/openbsd-tests/complexity/usr.sbin_63.html), [sys](https://ligurio.github.io/openbsd-tests/complexity/sys_63.html)
+* **OpenBSD 6.2**: TODO
+
+### Description
 
 The term is used to measure complexity of a function. Complex functions are usually evil, because they are hard to maintain, hard to test, etc.
 
@@ -57,8 +61,6 @@ In [JPL Institutional Coding Standard for the C Programming Language](https://yu
 > Excessively long functions are often a sign of poorly structured code.
 
 Compute cyclomatic complexity of functions using lizard. [Lizard](https://github.com/terryyin/lizard) is an extensible cyclomatic complexity analyzer for many imperative programming languages including C.
-
-[OpenBSD code complexity data](https://ligurio.github.io/openbsd-tests/)
 
 ### References
 
