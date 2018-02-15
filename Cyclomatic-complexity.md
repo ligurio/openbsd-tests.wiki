@@ -1,6 +1,6 @@
 ### OpenBSD complexity metrics 
 
-* **OpenBSD 6.3**: [bin](https://ligurio.github.io/openbsd-tests/complexity/bin_63.html), [sbin](https://ligurio.github.io/openbsd-tests/complexity/sbin_63.html), [lib](https://ligurio.github.io/openbsd-tests/complexity/lib_63.html), [usr.bin](https://ligurio.github.io/openbsd-tests/complexity/usr.bin_63.html), [usr.sbin](https://ligurio.github.io/openbsd-tests/complexity/usr.sbin_63.html), [sys](https://ligurio.github.io/openbsd-tests/complexity/sys_63.html)
+* **OpenBSD 6.3**: [src](https://ligurio.github.io/openbsd-tests/complexity/src_63.html)
 * **OpenBSD 6.2**: TODO
 
 ```python ../lizard/lizard.py --exclude "./distrib/*" --exclude "./etc/*" --exclude "./games/*" --exclude "./gnu/*" --exclude "./include/*" --exclude "./libexec/*" --exclude "./regress/*" --exclude "./share/*" --html --working_threads 5 . > src_`uname -r`.html```
