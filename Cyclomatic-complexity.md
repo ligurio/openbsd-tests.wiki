@@ -5,8 +5,7 @@
 
 ```python ../lizard/lizard.py --exclude "./distrib/*" --exclude "./etc/*" --exclude "./games/*" --exclude "./gnu/*" --exclude "./include/*" --exclude "./libexec/*" --exclude "./regress/*" --exclude "./share/*" --html --working_threads 5 . > src_`uname -r`.html```
 
-```python ../lizard/lizard.py --exclude "./data/*" --exclude "./dist/*" --exclude "./distrib/*" --exclude "
-./doc/*" --exclude "./etc/*" --exclude "./font/*" --exclude "./share/*" --html --working_threads 5 . > xenocara_`uname -r`.html```
+```python ../lizard/lizard.py --exclude "./data/*" --exclude "./dist/*" --exclude "./distrib/*" --exclude "./doc/*" --exclude "./etc/*" --exclude "./font/*" --exclude "./share/*" --html --working_threads 5 . > xenocara_`uname -r`.html```
 
 ### Description
 
