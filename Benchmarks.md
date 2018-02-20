@@ -9,6 +9,7 @@ The idea is simple - make a set of microbenchmarks for critical OpenBSD parts.
 
 ### Resources
 
+- http://www.brendangregg.com/blog/2014-04-26/the-noploop-cpu-benchmark.html
 - [Linux Kernel Performance tests](https://github.com/fengguang/lkp-tests)
 - [Linux MultiThreading Benchmarks](http://www.roylongbottom.org.uk/linux%20multithreading%20benchmarks.htm)
 - [File and Storage System Benchmarking Portal](http://fsbench.filesystems.org/)
