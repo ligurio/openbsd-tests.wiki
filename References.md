@@ -30,6 +30,10 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 
 * network regression tests: https://android.googlesource.com/kernel/tests/+/sdk-release/net/
 
+## ChromeOS
+
+* [GTAC 2015: Chrome OS Test Automation Lab](https://www.youtube.com/watch?v=08CyrK2d1t0)
+
 ## Solaris
 
 * regression tests: https://bitbucket.org/illumos/illumos-stc
