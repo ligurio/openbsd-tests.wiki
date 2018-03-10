@@ -38,3 +38,4 @@ The coverage report can help in identifying the gaps in testing. The coverage in
 - https://gcc.gnu.org/onlinedocs/gcc/Gcov-Data-Files.html
 - http://www.chennainerd.in/blog/2014/06/08/gcov-c-slash-c-plus-plus-code-coverage-testing-tool/
 - [Add -fprofile-dir= to clang](https://reviews.llvm.org/D23734) (since LLVM 6.0)
+- https://twitter.com/vegard_no/status/842125693727170570 (OpenBSD code is not friendly for testing)
