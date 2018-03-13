@@ -17,6 +17,7 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 
 * [QA community](https://wiki.freebsd.org/TestSuite)
 * regression tests: [tools/regression](https://svnweb.freebsd.org/base/head/tools/regression/), [tests](https://svnweb.freebsd.org/base/head/tests/)
+* [FreeBSD Test Cluster Automation](https://www.youtube.com/watch?v=FXE9zMVmU1o) -- Kamil Czekirda
 
 ## NetBSD
 
