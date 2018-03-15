@@ -41,6 +41,6 @@ The coverage report can help in identifying the gaps in testing. The coverage in
 - https://twitter.com/vegard_no/status/842125693727170570 (OpenBSD code is not friendly for testing)
 
 
-```
-A more interesting analysis would be to run a series of kernel tests prior to generating the code coverage report. To get a more accurate report, it would also be best to zero out the counters before running the tests: sudo lcov --zerocounters Then run the series of kernel tests.
-```
+
+A more interesting analysis would be to run a series of kernel tests prior to generating the code coverage report.
+To get a more accurate report, it would also be best to zero out the counters before running the tests: ```sudo lcov --zerocounters```. Then run the series of kernel tests.
