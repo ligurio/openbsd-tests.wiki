@@ -34,6 +34,7 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 ## ChromeOS
 
 * [GTAC 2015: Chrome OS Test Automation Lab](https://www.youtube.com/watch?v=08CyrK2d1t0)
+* https://chromium.googlesource.com/chromiumos/third_party/autotest/+/master/client/tests/
 
 ## Solaris
 
