@@ -10,7 +10,7 @@
 * Guest OS installation tests and run ([QEMU disk images](http://wiki.qemu-project.org/Testing/System_Images), Packer?)
 * OS regression testsuites ([LTP](http://wiki.qemu-project.org/Testing/LTP), FreeBSD regress)
 * Operating systems quirks in hypervisor
-* https://github.com/cirosantilli/x86-bare-metal-examples
+* https://github.com/cirosantilli/x86-bare-metal-examples (https://stackoverflow.com/questions/22054578/how-to-run-a-program-without-an-operating-system)
 
 #### References
   
