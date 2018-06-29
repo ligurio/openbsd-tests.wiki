@@ -8,6 +8,7 @@
 * ~~describe how to run regression tests https://github.com/ligurio/openbsd-tests/wiki/How-to-run-tests~~
 * ~~fuzz config parsers in daemons and other OpenBSD utilities~~
 * ~~create an config grammar generator to make config parser fuzzing more effective~~
+* ~~add HTML output support to a Lizard (https://github.com/terryyin/lizard/pull/220) and create code complexity report~~
 * connect missed tests to regress:
   - ~~bin/ed/test~~
   - ~~usr.bin/ctags/test~~
@@ -34,7 +35,6 @@
 * kernel code coverage
 * testenv.py: CloudStack tests executor
 * check shell scripts with shellcheck
-* add HTML output support to a Lizard (https://github.com/terryyin/lizard/pull/220) and create code complexity report
 * bsd.regress.mk
   - silent mode with TAP support
   - ~~PKG_REQUIRED~~
