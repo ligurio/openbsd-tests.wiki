@@ -9,6 +9,7 @@
 * ~~fuzz config parsers in daemons and other OpenBSD utilities~~
 * ~~create an config grammar generator to make config parser fuzzing more effective~~
 * ~~add HTML output support to a Lizard (https://github.com/terryyin/lizard/pull/220) and create code complexity report~~
+* ~~make an infrastructure around openbsd bugs@~~
 * connect missed tests to regress:
   - ~~bin/ed/test~~
   - ~~usr.bin/ctags/test~~
@@ -31,7 +32,6 @@
   * [OpenNTPD](https://github.com/openntpd-portable/openntpd-openbsd)
   * [OpenIKED](https://github.com/reyk/openiked) - development of portable version is suspended
   * ~~[OpenSSH](https://github.com/google/oss-fuzz/tree/master/projects/openssh)~~
-* make an infrastructure around openbsd bugs@
 * kernel code coverage
 * testenv.py: CloudStack tests executor
 * check shell scripts with shellcheck
