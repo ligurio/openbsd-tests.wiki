@@ -1,5 +1,7 @@
 ### OpenBSD complexity metrics 
 
+There are at least two tools to measure cyclomatic code complexity on OpenBSD: devel/py-mccabe and [lizard](https://github.com/terryyin/lizard) in Python PIP. I have used second one because with my patches it can generate nice HTML reports.
+
 * **OpenBSD 6.3**: [src](https://ligurio.github.io/openbsd-tests/complexity/src_63.html), [xenocara](https://ligurio.github.io/openbsd-tests/complexity/xenocara_63.html)
 * **OpenBSD 6.2**: TODO
 
