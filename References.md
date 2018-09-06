@@ -1,5 +1,7 @@
 ## OpenBSD
 
+* [Contracts in OpenBSD](http://kindsoftware.com/documents/reports/Torlakcik10.pdf) - Murat Torlakcik
+* [Fuzzing the OpenBSD Kernel](https://mptre.github.io/talks/obsd-fuzz.pdf) - Anton Lindqvist 
 * regression tests: [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
 * [Continuous Integration](http://bluhm.genua.de/) made by Alexander Bluhm (bluhm@)
 * [OpenBSD Testing Infrastructure Behind bluhm.genua.de](https://www.youtube.com/watch?v=VMDPyD0FYq8) - Jan Klemkow, EuroBSDcon 2017
