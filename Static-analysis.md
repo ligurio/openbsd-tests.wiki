@@ -2,6 +2,8 @@
 - C:
   - GCC (```CFLAGS+= -Wall -Werror``` by default)
   - Coverity, [results](http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4)
+    - https://scan.coverity.com/projects/openbsd-userland
+    - https://scan.coverity.com/projects/openbsd-kernel
   - scan-build (clang), [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
   - cppcheck, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
   - Coccinelle, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
