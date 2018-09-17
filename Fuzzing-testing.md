@@ -1,5 +1,6 @@
-### Syscalls
+### Kernel
 
+* [Fuzzing the OpenBSD Kernel](https://www.openbsd.org/papers/fuzz-slides.pdf)
 * [A Genetic File, Syscall and Network Fuzzer](https://github.com/hbowden/nextgen)
 * https://github.com/mwrlabs/KernelFuzzer
 
