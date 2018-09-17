@@ -1,28 +1,12 @@
 #### OpenBSD
 
+Build kernel with enabled [kcov](https://man.openbsd.org/kcov) support:
+
 ```
-$ cd /usr/src
-$ patch -p1 < coverage.patch
-$ cd /sys/arch/$(machine)/conf
-$ cp GENERIC COVERAGE
-$ config COVERAGE
-$ cd ../compile/COVERAGE
-$ make COVERAGE=1
+- cd /usr/src/sys/arch
+- echo 'device kcov' >> GENERIC
+- config GENERIC.MP
+- cd ../compile/GENERIC.MP
+- make && make install
+- TODO
 ```
-###### TODO
-
-* Compile kernel with code coverage support
-* Fix ld.script
-* Support extracting of code coverage from running kernel with [kgmon(8)](http://man.openbsd.org/kgmon.8) or kernbb
-
-#### FreeBSD
-
-* Support was [added](http://unix.derkeiler.com/Mailing-Lists/FreeBSD/current/2004-02/1832.html) to the kernel in 2004 by Jun Su ([patch](https://web.archive.org/web/20040814160933/http://www.arbornet.org/~junsu/gcov.diff))
-* Userspace support was implemented by Poul-Henning Kamp in a [kernbb](http://bxr.su/DragonFly/usr.sbin/kernbb/)
-
-#### Linux
-
-* Kernel support was sponsored by IBM Linux Technology Center. See paper ["Improving the Linux Test Project with Kernel Code Coverage Analysis"](http://ltp.sourceforge.net/documentation/technical_papers/gcov-ols2003.pdf)
-* [Gcov on an embedded system](http://sysrun.haifa.il.ibm.com/hrl/greps2007/papers/gcov-on-an-embedded-system.pdf)
-* [Patch](http://ltp.cvs.sourceforge.net/viewvc/ltp/utils/analysis/gcov-kernel/linux-2.4.21-gcov.patch?revision=1.1&view=markup) with code coverage support in a Linux kernel
-* [GCOV kernel support for Linux](https://lwn.net/2002/0207/a/gcov-kernel.php3) -- LWN.net
