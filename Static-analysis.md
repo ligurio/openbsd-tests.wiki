@@ -8,6 +8,8 @@
   - cppcheck, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
   - Coccinelle, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
   - [Infer](http://fbinfer.com/)
+  - FlexLint?
+  - PVS Studio?
   - Splint [results](https://marc.info/?l=openbsd-tech&w=2&r=1&s=splint&q=b)
 - Shell:
   - [shellcheck](http://www.shellcheck.net/)
