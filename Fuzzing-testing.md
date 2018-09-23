@@ -12,6 +12,7 @@
 * [regress/usr.bin/ssh/unittests/sshkey](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/sshkey/)
 * [regress/usr.bin/ssh/unittests/test_helper](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/test_helper/)
 * [regress/usr.bin/ssh/unittests/sshbuf](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/sshbuf/)
+* crashme: see patch in 2.4 - https://ftp.openbsd.org/pub/OpenBSD/patches/2.4/i386/tss.patch
 
 ### Video
 
