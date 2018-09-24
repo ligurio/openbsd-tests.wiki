@@ -1,6 +1,6 @@
 ### Kernel
 
-* [Fuzzing the OpenBSD Kernel](https://www.openbsd.org/papers/fuzz-slides.pdf)
+* syzcaller: [Fuzzing the OpenBSD Kernel](https://www.openbsd.org/papers/fuzz-slides.pdf) ([bugs found by syzcaller](https://syzkaller.appspot.com/#openbsd))
 * [A Genetic File, Syscall and Network Fuzzer](https://github.com/hbowden/nextgen)
 * https://github.com/mwrlabs/KernelFuzzer
 
