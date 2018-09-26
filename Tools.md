@@ -28,4 +28,5 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 * see [WIP ports](https://github.com/ligurio/openbsd-wip/blob/master/README.md#testing-tools)
 * https://github.com/mpieuchot/libpthread-regress
 * http://pracrand.sourceforge.net/
+* Windows FS https://github.com/billziss-gh/winfsp/tree/master/tst/winfsp-tests
 * [Set of test suites for POSIX operating systems](https://sortix.org/os-test/)
