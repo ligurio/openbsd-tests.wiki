@@ -14,5 +14,7 @@ Build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support:
 /usr/src/sys/dev/ic/rtsx.c:757
 ...
 ```
+- download lcov http://downloads.sourceforge.net/ltp/lcov-1.13.tar.gz
+- 
 
 Example of using kcov(4) http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/sys/dev/kcov/kcov.c?rev=1.1&content-type=text/x-cvsweb-markup
