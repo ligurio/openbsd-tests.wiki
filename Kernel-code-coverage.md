@@ -1,15 +1,16 @@
 #### How-To
 
 - build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support and option "-ftest-coverage"
-- reboot to the new kernel and make sure it works:
-```./sample -v | awk '{ print $2 }' | while read a; do addr2line -e /usr/src/sys/arch/amd64/compile/GENERIC.kcov/bsd.gdb $a; done```
+- reboot to the new kernel and make sure it works with a sample app:
 - download lcov http://downloads.sourceforge.net/ltp/lcov-1.13.tar.gz
-- create baseline coverage data file
+- create baseline coverage data file:
 ```lcov --no-external --capture --initial --directory . --output-file kernel_base.info```
-- perform tests
-- create test coverage data file
-```lcov --no-external --capture --directory . --output-file kernel_test.info```
-- combine baseline and test coverage data
+- perform regression tests
+- create test coverage data file:
+```./sample -v | awk '{ print $2 }' | while read a; do addr2line -e /usr/src/sys/arch/amd64/compile/GENERIC.kcov/bsd.gdb $a; done > addr2line-output```
+- convert addr2line to test coverage data file:
+```cat addr2line-output | python addr2info.py > kernel_test.info```
+- combine baseline and test coverage data:
 ```lcov -a app_base.info -a app_test.info --output-file kernel_total.info```
 - generate HTML report:
 ```genhtml --prefix /usr/src/sys --ignore-errors source kernel_total.info --legend --title "commit SHA1" --output-directory=coverage-html```
