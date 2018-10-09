@@ -1,19 +1,8 @@
 #### OpenBSD
 
-Build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support:
-
-```
-- cd /usr/src/sys/arch/`uname -m`/conf/
-- echo 'pseudo-device      kcov' >> GENERIC
-- config -p GENERIC.MP
-- cd ../compile/GENERIC.MP
-- make && make install && reboot
-- ./sample -v | awk '{ print $2 }' | while read a; do addr2line -e /usr/src/sys/arch/amd64/compile/GENERIC.MP.kcov/bsd.gdb $a; done
-/usr/src/sys/dev/pci/drm/radeon/si.c:6314
-/usr/src/sys/dev/ic/rtsx.c:1011
-/usr/src/sys/dev/ic/rtsx.c:757
-...
-```
+- build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support:
+- reboot to the new kernel and make sure it works:
+```./sample -v | awk '{ print $2 }' | while read a; do addr2line -e /usr/src/sys/arch/amd64/compile/GENERIC.MP.kcov/bsd.gdb $a; done```
 - download lcov http://downloads.sourceforge.net/ltp/lcov-1.13.tar.gz
 - create baseline coverage data file
 ```lcov --no-external --capture --initial --directory . --output-file kernel_base.info```
