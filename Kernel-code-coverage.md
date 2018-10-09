@@ -1,4 +1,4 @@
-#### OpenBSD
+#### How-To
 
 - build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support and option "-ftest-coverage"
 - reboot to the new kernel and make sure it works:
