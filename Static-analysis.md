@@ -9,7 +9,7 @@
   - Coccinelle, [results](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
   - Infer http://fbinfer.com/
   - FlexLint?
-  - PVS Studio? https://github.com/viva64/how-to-use-pvs-studio-free
+  - PVS Studio? (Discussion: https://marc.info/?l=openbsd-misc&m=153824260611795&w=2)
   - Splint [results](https://marc.info/?l=openbsd-tech&w=2&r=1&s=splint&q=b)
 - Shell:
   - [shellcheck](http://www.shellcheck.net/)
