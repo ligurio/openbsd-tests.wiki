@@ -1,6 +1,6 @@
 #### OpenBSD
 
-- build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support:
+- build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support and option "-ftest-coverage"
 - reboot to the new kernel and make sure it works:
 ```./sample -v | awk '{ print $2 }' | while read a; do addr2line -e /usr/src/sys/arch/amd64/compile/GENERIC.kcov/bsd.gdb $a; done```
 - download lcov http://downloads.sourceforge.net/ltp/lcov-1.13.tar.gz
