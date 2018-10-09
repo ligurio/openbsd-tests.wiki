@@ -1,6 +1,6 @@
 #### OpenBSD
 
-Build kernel with enabled [kcov](https://man.openbsd.org/kcov) support:
+Build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support:
 
 ```
 - cd /usr/src/sys/arch/`uname -m`/conf/
