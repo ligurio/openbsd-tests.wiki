@@ -11,10 +11,9 @@
 - convert addr2line to test coverage data file:
 ```cat addr2line-output | python addr2info.py > kernel_test.info```
 - combine baseline and test coverage data:
-```lcov -a app_base.info -a app_test.info --output-file kernel_total.info```
+```lcov -a kernel_base.info -a kernel_test.info --output-file kernel_total.info```
 - generate HTML report:
 ```genhtml --prefix /usr/src/sys --ignore-errors source kernel_total.info --legend --title "commit SHA1" --output-directory=coverage-html```
-
 
 Example of using kcov(4) http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/sys/dev/kcov/kcov.c?rev=1.1&content-type=text/x-cvsweb-markup
 
