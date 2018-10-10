@@ -17,3 +17,9 @@
 
 
 Example of using kcov(4) http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/sys/dev/kcov/kcov.c?rev=1.1&content-type=text/x-cvsweb-markup
+
+```
+getconf ARG_MAX (== 262144)
+wc -c `head -1 addr2line1_` (== 19)
+bc -l -e 'scale = 1; 262144/19' -e quit (== 13797)
+```
