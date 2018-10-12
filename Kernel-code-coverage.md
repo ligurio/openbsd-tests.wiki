@@ -19,6 +19,6 @@
 
 Example of using kcov(4) http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/sys/dev/kcov/kcov.c?rev=1.1&content-type=text/x-cvsweb-markup
 
-```
-getconf ARG_MAX
-```
+- ```getconf ARG_MAX```
+- https://gist.github.com/apsun/1e144bf7639b22ff0097171fa0f8c6b1
+- __libc_start_main()
