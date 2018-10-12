@@ -7,7 +7,9 @@
 ```lcov --no-external --capture --initial --directory . --output-file kernel_base.info```
 - perform regression tests
 - create test coverage data file:
-```./sample -v | awk '{ print $2 }' | while read a; do addr2line -e /usr/src/sys/arch/amd64/compile/GENERIC.kcov/bsd.gdb $a; done > addr2line-output```
+```./sample -v > kernel_coverage```
+- ```KERNEL = $(dmesg | sed -n '2p' | cut -d':' -f2)/bsd.gdb```
+- ```cat kernel_coverage | xargs -n 100 -P 10 -I % addr2line -e $KERNEL %```
 - convert addr2line to test coverage data file:
 ```cat addr2line-output | python addr2info.py > kernel_test.info```
 - combine baseline and test coverage data:
@@ -18,7 +20,5 @@
 Example of using kcov(4) http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/sys/dev/kcov/kcov.c?rev=1.1&content-type=text/x-cvsweb-markup
 
 ```
-getconf ARG_MAX (== 262144)
-wc -c `head -1 addr2line1_` (== 19)
-bc -l -e 'scale = 1; 262144/19' -e quit (== 13797)
+getconf ARG_MAX
 ```
