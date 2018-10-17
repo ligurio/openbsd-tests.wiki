@@ -5,11 +5,11 @@
 - download lcov http://downloads.sourceforge.net/ltp/lcov-1.13.tar.gz
 - create baseline coverage data file:
 ```lcov --no-external --capture --initial --directory . --output-file kernel_base.info```
+- build ```kcovprint```
 - perform regression tests
-- create test coverage data file:
-```./sample -v > kernel_coverage```
+```SUDO="LD_PRELOAD=/root/kcovprint/libinitdemo.so.1.0.0" make > sys_coverage.txt```
 - ```KERNEL = $(dmesg | sed -n '2p' | cut -d':' -f2)/bsd.gdb```
-- ```cat kernel_coverage | xargs -n 100 -P 10 -I % addr2line -e $KERNEL %```
+- ```cat sys_coverage.txt | xargs -n 100 -P 10 -I % addr2line -e $KERNEL %```
 - convert addr2line to test coverage data file:
 ```cat addr2line-output | python addr2info.py > kernel_test.info```
 - combine baseline and test coverage data:
@@ -18,7 +18,3 @@
 ```genhtml --prefix /usr/src/sys --ignore-errors source kernel_total.info --legend --title "commit SHA1" --output-directory=coverage-html```
 
 Example of using kcov(4) http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/sys/dev/kcov/kcov.c?rev=1.1&content-type=text/x-cvsweb-markup
-
-- ```getconf ARG_MAX```
-- https://gist.github.com/apsun/1e144bf7639b22ff0097171fa0f8c6b1
-- __libc_start_main()
