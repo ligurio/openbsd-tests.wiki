@@ -1,7 +1,7 @@
 #### How-To
 
 - build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support and option "-ftest-coverage"
-- reboot to the new kernel and make sure it works with a sample app:
+- reboot to the new kernel and make sure it works with a sample app (see kcov(4))
 - download lcov http://downloads.sourceforge.net/ltp/lcov-1.13.tar.gz
 - create baseline coverage data file:
 ```lcov --no-external --capture --initial --directory . --output-file kernel_base.info```
