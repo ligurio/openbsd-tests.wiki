@@ -2,6 +2,8 @@
 
 #### Install required packages:
 
+- Regression suite requirements: ```pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socket-INET6 p5-Socket6 p5-File-Slurp p5-BSD-Resource p5-IO-Socket-SSL p5-ldap openldap-client-- p5-AnyEvent p5-Hash-Merge p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random```
+
 - cmake (to build compiler-rt)
 - llvm (to build compiler-rt)
 - python-2.7
@@ -157,7 +159,6 @@ I did it for each component in userspace except: unbound, nsd, inetd, lpd, chroo
 $ cd /usr/src
 $ COVERAGE=1 COMPILER_VERSION="clang" make 2>&1 | tee build.log
 $ COVERAGE=1 COMPILER_VERSION="clang" make install
-$ pkg_add net-snmp scapy py-libdnet p5-Net-Flow p5-BSD-Socket-Splice p5-IO-Socket-INET6 p5-Socket6 p5-File-Slurp p5-BSD-Resource p5-IO-Socket-SSL p5-ldap openldap-client-- p5-AnyEvent p5-Hash-Merge p5-YAML-1.19  p5-NetPacket  p5-Net-Pcap p5-Crypt-Random
 $ COVERAGE=1 COMPILER_VERSION="clang" make -C regress/sbin/iked/parser/ 2>&1 | tee regress.log
 $ COVERAGE=1 COMPILER_VERSION="clang" make -C regress/usr.bin/mandoc/db/dbm_dump 2>&1 | tee regress.log
 $ make -C regress 2>&1 | tee regress.log
