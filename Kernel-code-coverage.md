@@ -1,5 +1,9 @@
 #### How-To
 
+- Requirements:
+  - ```pkg_add p5-File-Slurp scapy python2.7 p5-IO-Socket-INET6```
+  - ```sysctl net.inet.ip.forwarding=1```
+  - ```sysctl net.inet.etherip.allow=1```
 - build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support and option "-ftest-coverage"
 - reboot to the new kernel and make sure it works with a sample app (see kcov(4))
 - download lcov http://downloads.sourceforge.net/ltp/lcov-1.13.tar.gz
