@@ -4,11 +4,11 @@
   - ```pkg_add p5-File-Slurp scapy python2.7 p5-IO-Socket-INET6```
   - ```sysctl net.inet.ip.forwarding=1```
   - ```sysctl net.inet.etherip.allow=1```
-- build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support, enabled profiler (`config -p`) and option "-ftest-coverage" (arch/`uname -m`/conf/Makefile.`uname -m`)
-- reboot to the new kernel and make sure it works with a sample app (see kcov(4))
+- build kernel with enabled [kcov(4)](https://man.openbsd.org/kcov) support, enabled profiler(?) (`config -p`) and option '-ftest-coverage' (see /usr/src/sys/arch/`uname -m`/conf/Makefile.`uname -m`)
+- reboot to the new kernel and make sure kcov-example app works (see kcov(4))
 - download lcov http://downloads.sourceforge.net/ltp/lcov-1.13.tar.gz
 - create baseline coverage data file:
-```lcov --no-external --capture --initial --directory . --output-file kernel_base.info```
+```lcov --capture --initial --directory /usr/obj/sys/arch/amd64/compile/GENERIC.MP.kcov/ --output-file kernel_base.info```
 - build ```kcovprint```
 - perform regression tests
 ```SUDO="LD_PRELOAD=/root/kcovprint/libkcovprint.so.1.0.0" make > sys_coverage.txt```
