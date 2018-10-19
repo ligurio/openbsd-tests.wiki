@@ -15,7 +15,7 @@
 - ```KERNEL=$(dmesg | sed -n '2p' | cut -d':' -f2)/bsd.gdb```
 - ```xargs -n 100 -P 10 -J % addr2line -e /usr/src/sys/arch/amd64/compile/GENERIC.MP.kcov/obj/bsd.gdb % < kernel_test.addr```
 - convert addr2line to test coverage data file:
-```cat addr2line-output | python addr2info.py > kernel_test.info```
+```./addr2info < kernel_test.resolved > kernel_test.info```
 - combine baseline and test coverage data:
 ```lcov -a kernel_base.info -a kernel_test.info --output-file kernel_total.info```
 - generate HTML report:
