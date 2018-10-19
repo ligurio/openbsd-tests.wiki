@@ -12,8 +12,8 @@
 - build ```kcovprint```
 - perform regression tests
 ```SUDO="LD_PRELOAD=/root/kcovprint/libkcovprint.so.1.0.0" make > sys_coverage.txt```
-- ```KERNEL = $(dmesg | sed -n '2p' | cut -d':' -f2)/bsd.gdb```
-- ```cat sys_coverage.txt | xargs -n 100 -P 10 -I % addr2line -e $KERNEL %```
+- ```KERNEL=$(dmesg | sed -n '2p' | cut -d':' -f2)/bsd.gdb```
+- ```xargs -n 100 -P 10 -J % addr2line -e /usr/src/sys/arch/amd64/compile/GENERIC.MP.kcov/obj/bsd.gdb % < kernel_test.addr```
 - convert addr2line to test coverage data file:
 ```cat addr2line-output | python addr2info.py > kernel_test.info```
 - combine baseline and test coverage data:
