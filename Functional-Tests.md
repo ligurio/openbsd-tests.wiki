@@ -72,7 +72,8 @@
 
 ### Network
 
-- [packetdrill](https://github.com/google/packetdrill), [TCP-IP-Regression-TestSuite](https://github.com/shivrai/TCP-IP-Regression-TestSuite)
+- [packetdrill](https://github.com/google/packetdrill)
+- isic
 
 ### POSIX
 
