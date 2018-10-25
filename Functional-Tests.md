@@ -78,3 +78,10 @@
 
 - https://sortix.org/os-test/
 - ~~[Open Posix Tests](http://posixtest.sourceforge.net/)~~
+
+### USB
+
+- [MUTT](https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/microsoft-usb-test-tool--mutt--devices) (https://docs.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-driver-testing-guide)
+- NGW100
+- [Tomu](https://tomu.im/) (see [tomu-samples](https://github.com/im-tomu/tomu-samples))
+- https://www.usb.org/usb2tools
