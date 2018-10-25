@@ -22,11 +22,3 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 * [xenocara/app/glxgears](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/glxgears/)
 * [x11/rendercheck](http://ports.su/x11/rendercheck)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
-
-### Third-party tests in the wild
-
-* see [WIP ports](https://github.com/ligurio/openbsd-wip/blob/master/README.md#testing-tools)
-* https://github.com/mpieuchot/libpthread-regress
-* http://pracrand.sourceforge.net/
-* Windows FS https://github.com/billziss-gh/winfsp/tree/master/tst/winfsp-tests
-* [Set of test suites for POSIX operating systems](https://sortix.org/os-test/)
