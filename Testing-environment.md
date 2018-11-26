@@ -24,12 +24,7 @@ Building of OpenBSD virtual appliance is possible with:
 
 Using physical hardware requires some resources from you: power energy, free space. You should have infrastructure to allow install and upgrade OpenBSD in unattended mode on your hardware. Learn [autoinstall(8)](http://man.openbsd.org/autoinstall) for details. Using [serial console](https://www.openbsd.org/faq/faq7.html#SerCon) connected to system under test is highly recommended.
 
-Paid access to hardware with various architectures:
-
-- x86_64 - many
-- MIPS - [Oracle](https://cloud.oracle.com/tryit?intcmp=ocom-cloud)
-- Power - [SoftLayer](https://www.ibm.com/cloud-computing/bluemix/power-servers)
-- ARM - [Scaleway](https://community.online.net/t/openbsd-on-a-vc1/1933)
+Hardware-as-a-Service - see https://github.com/testingress/wiki/wiki/Remote-Access-To-Hardware
 
 ### Tuning OpenBSD before testing
 
