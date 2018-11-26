@@ -23,7 +23,6 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
   * [Device drivers testing](wiki/Device-drivers-testing)
   * [Benchmarks](wiki/Benchmarks)
   * [Fuzzing testing](wiki/Fuzzing-testing)
-  * [Hypervisor](wiki/Hypervisor)
   * [Testing tools](wiki/Tools)
   * [Add a new test](wiki/Add-a-new-test)
   * [Ports testing](wiki/Ports-testing)
