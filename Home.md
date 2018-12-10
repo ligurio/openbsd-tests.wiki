@@ -12,6 +12,7 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 
 * [Static analysis](wiki/static-analysis)
 * [Code coverage](wiki/Code-coverage)
+* [API/ABI changes](wiki/ABI)
 * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
 * [Resource leaks](wiki/Resource-leaks)
 * [Cyclomatic complexity](wiki/Cyclomatic-complexity)
