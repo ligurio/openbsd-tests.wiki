@@ -1,1 +1,0 @@
-The idea is simple - make a set of microbenchmarks for critical OpenBSD parts.
