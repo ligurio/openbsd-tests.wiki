@@ -22,7 +22,6 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 * Testing:
   * [How to run tests](wiki/How-to-run-tests)
   * [Device drivers testing](wiki/Device-drivers-testing)
-  * [Benchmarks](wiki/Benchmarks)
   * [Fuzzing testing](wiki/Fuzzing-testing)
   * [Testing tools](wiki/Tools)
   * [Add a new test](wiki/Add-a-new-test)
