@@ -4,10 +4,11 @@
 
 ### Userspace
 
-* TODO: describe experience with afl
+* [LibreSSL integration with oss-fuzz](https://twitter.com/nJoyneer/status/1082585884417974272)
+* Fuzzing userspace with afl https://github.com/ligurio/openbsd-tests/tree/master/tests/afl-fuzz
 * https://github.com/djmdjm/openssh-fuzz-cases
 * [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
 * [regress/usr.bin/ssh/unittests/sshkey](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/sshkey/)
 * [regress/usr.bin/ssh/unittests/test_helper](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/test_helper/)
 * [regress/usr.bin/ssh/unittests/sshbuf](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/sshbuf/)
-* crashme: see patch in 2.4 - https://ftp.openbsd.org/pub/OpenBSD/patches/2.4/i386/tss.patch
+* Fixed bug found by crashme - see [patch in 2.4](https://ftp.openbsd.org/pub/OpenBSD/patches/2.4/i386/tss.patch)
