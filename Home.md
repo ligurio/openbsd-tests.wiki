@@ -11,11 +11,8 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
 ### Topics
 
 * [Static analysis](wiki/static-analysis)
-* [Code coverage](wiki/Code-coverage)
 * [API/ABI changes](wiki/ABI)
-* [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
 * [Resource leaks](wiki/Resource-leaks)
-* [Cyclomatic complexity](wiki/Cyclomatic-complexity)
 * Infrastructure
   * [Bug tracker](wiki/Bug-tracker)
   * [Testing environment](wiki/Testing-environment)
@@ -26,6 +23,10 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
   * [Testing tools](wiki/Tools)
   * [Add a new test](wiki/Add-a-new-test)
   * [Ports testing](wiki/Ports-testing)
+* Metrics
+  * [Cyclomatic complexity](wiki/Cyclomatic-complexity)
+  * [Code coverage](wiki/Code-coverage)
+  * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
 * [References](wiki/References)
 * [TODO](wiki/TODO)
 * [Bugs](wiki/Bugs)
