@@ -1,4 +1,4 @@
-See [oss-metrics/OpenBSD](https://github.com/ligurio/openbsd-tests/tree/master/metrics).
+See [openbsd-tests/metrics](https://github.com/ligurio/openbsd-tests/tree/master/metrics).
 
 This page aggregates statistics regarding [OpenBSD Errata and Patches](https://www.openbsd.org/errata.html). Such information helps to understand the most weak places of the OpenBSD and helps to focus software testing efforts.
 
