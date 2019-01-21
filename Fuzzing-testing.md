@@ -1,6 +1,10 @@
 ### Kernel
 
 * syzcaller: [Fuzzing the OpenBSD Kernel](https://www.openbsd.org/papers/fuzz-slides.pdf) ([bugs found by syzcaller](https://syzkaller.appspot.com/#openbsd))
+* oss-fuzz ([bugs found by oss-fuzz](https://bugs.chromium.org/p/oss-fuzz/issues/list)):
+  - [expat](https://github.com/google/oss-fuzz/tree/master/projects/expat)
+  - [openssh](https://github.com/google/oss-fuzz/tree/master/projects/openssh)
+  - libressl: [patch](https://marc.info/?l=libressl&m=154694115125905&w=2), [PR](https://github.com/google/oss-fuzz/pull/2075)
 
 ### Userspace
 
