@@ -16,3 +16,4 @@
   - USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/) 
 - [ddverify](http://www.cprover.org/ddverify/)
 - [Formal Verification of Linux Device Drivers](http://www.cprover.org/dissertations/thesis-Witkowski.pdf)
+- [DR.CHECKER : A Soundy Vulnerability Detection Tool for Linux Kernel Drivers](https://github.com/ucsb-seclab/dr_checker)
