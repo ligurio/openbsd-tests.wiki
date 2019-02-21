@@ -9,6 +9,7 @@
 
 ### Userspace
 
+* [Fuzzing the OpenSSH daemon using AFL](http://www.vegardno.net/2017/03/fuzzing-openssh-daemon-using-afl.html)
 * [LibreSSL integration with oss-fuzz](https://twitter.com/nJoyneer/status/1082585884417974272)
 * Fuzzing userspace with afl https://github.com/ligurio/openbsd-tests/tree/master/tests/afl-fuzz
 * https://github.com/djmdjm/openssh-fuzz-cases
