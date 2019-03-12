@@ -35,8 +35,9 @@
 * kernel code coverage
 * testenv.py: CloudStack tests executor
 * check shell scripts with shellcheck
-* bsd.regress.mk
-  - silent mode with TAP support
+* [runtest tool](https://github.com/ligurio/openbsd-tests/tree/master/tools/runtest)
+* ~~bsd.regress.mk~~
+  - ~~silent mode with TAP support~~
   - ~~PKG_REQUIRED~~
-  - describe missed variables in bsd.regress.mk(5): REGRESS_MAIL, REGRESS_SKIP_TARGETS
-  - move staff from regress/Makefile to bsd.regress.mk
+  - ~~describe missed variables in bsd.regress.mk(5): REGRESS_MAIL, REGRESS_SKIP_TARGETS~~
+  - ~~move staff from regress/Makefile to bsd.regress.mk~~
