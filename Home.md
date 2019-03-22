@@ -23,7 +23,7 @@ Asynchronously notify developers (e.g. by sending an email to a mailing list) of
   * [Testing tools](wiki/Tools)
   * [Add a new test](wiki/Add-a-new-test)
   * [Ports testing](wiki/Ports-testing)
-  * [Conformance/wiki/Conformance]
+  * [Conformance testing/wiki/Conformance]
 * Metrics
   * [Cyclomatic complexity](wiki/Cyclomatic-complexity)
   * [Code coverage](wiki/Code-coverage)
