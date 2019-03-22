@@ -1,1 +1,1 @@
-[Planet OpenBSD](https://openbsdnow.org/)
+[Planet OpenBSD](https://bronevichok.ru/openbsdnow/)
