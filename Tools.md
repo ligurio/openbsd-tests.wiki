@@ -1,6 +1,11 @@
 This page describes different techniques and tools aimed to improved OpenBSD quality. 
 There is a list of tools made by 3rd parties and used in OpenBSD testing:
 
+###
+
+- https://github.com/moritzbuhl/syscall-regress
+- https://github.com/moritzbuhl/msun-regress
+
 ### Third-party tests in the OpenBSD ports
 
 * [devel/csmith](http://ports.su/devel/csmith)
