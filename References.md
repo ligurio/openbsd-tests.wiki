@@ -1,8 +1,11 @@
-* [Searchable *BSD dmesgs](http://dmesgd.nycbug.org/index.cgi)
+### Papers
+
 * [Contracts in OpenBSD](http://kindsoftware.com/documents/reports/Torlakcik10.pdf) - Murat Torlakcik
 * [Measuring Performance on OpenBSD](https://www.openbsd.org/papers/bsdcan2019-perform-slides.pdf)
-* regression tests: [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
 * [Continuous Integration](http://bluhm.genua.de/) made by Alexander Bluhm (bluhm@)
+* Alexander Bluhm - Visualization of Regression and Performance
+* Fuzzing the OpenBSD Kernel - Anton Lindqvist ([slides](https://www.openbsd.org/papers/fuzz-slides.pdf))
+* Measuring Performance on OpenBSD - Alexander Bluhm ([slides](https://www.openbsd.org/papers/bsdcan2019-perform-slides.pdf), [video](https://www.youtube.com/watch?v=s6rAXaHylFM))
 * [OpenBSD Testing Infrastructure Behind bluhm.genua.de](https://www.youtube.com/watch?v=VMDPyD0FYq8) - Jan Klemkow, EuroBSDcon 2017
 * [Evaluating implementations of SSH by means of model-based testing](http://www.cs.ru.nl/bachelorscripties/2012/Erik_Boss___3007731___Evaluating_implementations_of_SSH_by_means_of_model-based_testing.pdf) - Erik Boss
 * [BPF and formal verification](https://www.sccs.swarthmore.edu/users/16/mmcconv1/pl-reflection.html) - 
@@ -16,3 +19,8 @@ Michael McConville ([Source code](https://github.com/mmcco/Verified-BPF))
 * [Using OpenBSD Security Features to Find Software Bugs](https://www.openbsd.org/papers/rp2007-slides.pdf) - Peter Valchev
 * [Writing Exploit-Resistant Code with OpenBSD](https://lteo.net/blog/2019/04/27/carolinacon-15-writing-exploit-resistant-code-with-openbsd/) - Lawrence Teo
 * [Обеспечение качества в проекте OpenBSD](https://bronevichok.ru/blog/2014/05/23/quality-of-openbsd.html)
+
+### Tools
+
+* [Searchable *BSD dmesgs](http://dmesgd.nycbug.org/index.cgi)
+* regression tests: [src/regress](http://cvsweb.openbsd.org/cgi-bin/cvsweb/src/regress/)
