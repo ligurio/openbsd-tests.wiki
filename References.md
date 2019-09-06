@@ -1,5 +1,6 @@
 ### Papers
 
+* [Empirical Notes on the Interaction Between Continuous Kernel Fuzzing and Development](http://users.utu.fi/kakrind/publications/19/vulnfuzz_camera.pdf) - Jukka Ruohonen, Kalle Rindell
 * [Contracts in OpenBSD](http://kindsoftware.com/documents/reports/Torlakcik10.pdf) - Murat Torlakcik
 * [Measuring Performance on OpenBSD](https://www.openbsd.org/papers/bsdcan2019-perform-slides.pdf)
 * [Continuous Integration](http://bluhm.genua.de/) made by Alexander Bluhm (bluhm@)
