@@ -10,7 +10,9 @@
 ### Userspace
 
 * [Fuzzing the OpenSSH daemon using AFL](http://www.vegardno.net/2017/03/fuzzing-openssh-daemon-using-afl.html)
-* [LibreSSL integration with oss-fuzz](https://twitter.com/nJoyneer/status/1082585884417974272)
+* LibreSSL:
+  - [LibreSSL integration with oss-fuzz](https://twitter.com/nJoyneer/status/1082585884417974272)
+  - https://github.com/libressl-portable/fuzz
 * Fuzzing userspace with afl https://github.com/ligurio/openbsd-tests/tree/master/tests/afl-fuzz
 * https://github.com/djmdjm/openssh-fuzz-cases
 * [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
