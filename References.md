@@ -1,5 +1,6 @@
 ### Papers
 
+* [Another Path for Software Quality? Automated Software Verification and OpenBSD](https://doi.asiabsdcon.org/10.25263/asiabsdcon2019/p10b) -- Moritz Buhl
 * Visualization of Regression and Performance by Alexander Bluhm [Video](https://www.youtube.com/watch?v=as5gCNgWjmY), [Slides](https://www.openbsd.org/papers/eurobsdcon2019-perform-slides.pdf)
 * [Empirical Notes on the Interaction Between Continuous Kernel Fuzzing and Development](http://users.utu.fi/kakrind/publications/19/vulnfuzz_camera.pdf) - Jukka Ruohonen, Kalle Rindell
 * [Contracts in OpenBSD](http://kindsoftware.com/documents/reports/Torlakcik10.pdf) - Murat Torlakcik
