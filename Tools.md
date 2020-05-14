@@ -27,3 +27,10 @@ There is a list of tools made by 3rd parties and used in OpenBSD testing:
 * [xenocara/app/glxgears](http://cvsweb.openbsd.org/cgi-bin/cvsweb/xenocara/app/glxgears/)
 * [x11/rendercheck](http://ports.su/x11/rendercheck)
 * [www/slowhttptest](http://ports.su/www/slowhttptest)
+
+### Formal verification tools in the OpenBSD ports
+
+* [lang/spin](http://ports.su/lang/spin)
+* [math/coq](http://ports.su/math/coq)
+* [devel/cbmc](http://ports.su/devel/cbmc)
+* [devel/frama-c](http://ports.su/devel/frama-c)
