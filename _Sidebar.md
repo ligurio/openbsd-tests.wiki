@@ -8,7 +8,7 @@
 * [API/ABI changes](wiki/ABI)
 * [Resource leaks](wiki/Resource-leaks)
 * Infrastructure
-  * [Bug tracker](wiki/Bug-tracker)
+  * [Bug tracker](Bug-tracker)
   * [Testing environment](wiki/Testing-environment)
 * Testing:
   * [How to run tests](wiki/How-to-run-tests)
