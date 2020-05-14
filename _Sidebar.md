@@ -22,6 +22,6 @@
   * [Cyclomatic complexity](wiki/Cyclomatic-complexity)
   * [Code coverage](wiki/Code-coverage)
   * [OpenBSD errata statistics](wiki/OpenBSD-errata-statistics)
-* [References](wiki/References)
+* [References](References)
 * [TODO](wiki/TODO)
 * [Bugs](wiki/Bugs)
