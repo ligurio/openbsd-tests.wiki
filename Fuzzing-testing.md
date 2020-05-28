@@ -4,7 +4,7 @@
 * oss-fuzz ([bugs found by oss-fuzz](https://bugs.chromium.org/p/oss-fuzz/issues/list)):
   - [expat](https://github.com/google/oss-fuzz/tree/master/projects/expat)
   - [openssh](https://github.com/google/oss-fuzz/tree/master/projects/openssh)
-  - [libressl](https://github.com/google/oss-fuzz/tree/master/projects/libressl)
+  - [libressl](https://github.com/google/oss-fuzz/tree/master/projects/libressl) ([story](https://blog.doyensec.com/2020/04/08/libressl-fuzzer.html))
   - [openssl fuzz code ported to libressl](https://github.com/busterb/libressl-fuzz)
 
 ### Userspace
