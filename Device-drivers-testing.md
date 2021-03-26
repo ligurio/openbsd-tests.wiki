@@ -15,10 +15,10 @@
   - [umap2](https://github.com/nccgroup/umap2) is USB host security assessment tool, bugs reported to the [bugs@](https://marc.info/?l=openbsd-bugs&m=147015973429632&w=2)
   - USB stack [Facedancer21](http://goodfet.sourceforge.net/hardware/facedancer21/) 
 - [ddverify](http://www.cprover.org/ddverify/)
-- [Formal Verification of Linux Device Drivers](http://www.cprover.org/dissertations/thesis-Witkowski.pdf)
-- [DR.CHECKER : A Soundy Vulnerability Detection Tool for Linux Kernel Drivers](https://github.com/ucsb-seclab/dr_checker)
 
 ### Papers
 
+- [Formal Verification of Linux Device Drivers](http://www.cprover.org/dissertations/thesis-Witkowski.pdf)
+- [DR.CHECKER : A Soundy Vulnerability Detection Tool for Linux Kernel Drivers](https://github.com/ucsb-seclab/dr_checker)
 - Model Checking Concurrent Linux Device Drivers http://www.kroening.com/papers/ase2007-ddverify.pdf
 - SymDrive: Testing Drivers without Devices https://www.usenix.org/system/files/conference/osdi12/osdi12-final-4.pdf
