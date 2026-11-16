@@ -29,3 +29,6 @@
 - zlib: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=zlib), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/zlib.svg"></a>
 - LibreSSL: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libressl), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libressl.svg"></a>
 - tmux: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=tmux), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/tmux.svg"></a>
+- mandoc: no OSS Fuzz
+- [rpki-client](https://man.openbsd.org/rpki-client): no OSS Fuzz
+- [OpenSMTPD](https://www.opensmtpd.org/): no OSS Fuzz
