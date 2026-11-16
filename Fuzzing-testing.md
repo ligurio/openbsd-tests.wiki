@@ -6,14 +6,9 @@
   - [open bugs](https://syzkaller.appspot.com/#openbsd)
   - [How To Setup Syzcaller With OpenBSD](https://github.com/google/syzkaller/blob/master/docs/openbsd/setup.md)
 
-### Userspace
+### Userspace components
 
-#### 
-
-* [Triforce OpenBSD Fuzzer](https://github.com/nccgroup/TriforceOpenBSDFuzzer) is a system call fuzzer, see [tech@](https://marc.info/?l=openbsd-tech&m=147794054122294&w=2)
 * Fixed bug found by crashme - see [patch in 2.4](https://ftp.openbsd.org/pub/OpenBSD/patches/2.4/i386/tss.patch)
-
-#### Third-party components
 
 - GCC: no OSS Fuzz
 - Awk: no OSS Fuzz
