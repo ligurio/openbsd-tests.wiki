@@ -19,9 +19,6 @@
 - gdb: no OSS Fuzz
 - Ncurses: no OSS Fuzz
 - OpenSSH: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=openssh), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/openssh.svg"></a>
-  * [regress/usr.bin/ssh/unittests/sshkey](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/sshkey/)
-  * [regress/usr.bin/ssh/unittests/test_helper](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/test_helper/)
-  * [regress/usr.bin/ssh/unittests/sshbuf](http://bxr.su/OpenBSD/regress/usr.bin/ssh/unittests/sshbuf/)
 - Unbound: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=unbound), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/unbound.svg"></a>
 - Binutils: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=binutils), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/binutils.svg"></a>
 - libfido2: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libfido2), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libfido2.svg"></a>
