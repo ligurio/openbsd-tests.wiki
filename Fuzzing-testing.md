@@ -29,3 +29,9 @@
 - mandoc: no OSS Fuzz
 - [rpki-client](https://man.openbsd.org/rpki-client): no OSS Fuzz
 - [OpenSMTPD](https://www.opensmtpd.org/): no OSS Fuzz
+- libexpat
+- libedit
+- libcurses
+- libevent
+- libpcap
+- libunwind
