@@ -34,3 +34,8 @@
 - libevent: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libevent), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libevent.svg"></a>
 - libpcap: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libpcap), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libpcap.svg"></a>
 - libunwind: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libunwind), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libunwind.svg"></a>
+
+### Log
+
+- https://github.com/google/oss-fuzz/pull/16562
+- https://github.com/NLnetLabs/unbound/issues/1554
