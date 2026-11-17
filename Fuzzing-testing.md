@@ -22,16 +22,15 @@
 - Unbound: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=unbound), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/unbound.svg"></a>
 - Binutils: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=binutils), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/binutils.svg"></a>
 - libfido2: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libfido2), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libfido2.svg"></a>
-- Expat: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=expat), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/expat.svg"></a>
 - zlib: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=zlib), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/zlib.svg"></a>
 - LibreSSL: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libressl), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libressl.svg"></a>
 - tmux: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=tmux), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/tmux.svg"></a>
 - mandoc: no OSS Fuzz
 - [rpki-client](https://man.openbsd.org/rpki-client): no OSS Fuzz
 - [OpenSMTPD](https://www.opensmtpd.org/): no OSS Fuzz
-- libexpat
+- libexpat: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=expat), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/expat.svg"></a>
 - libedit
 - libcurses
-- libevent
-- libpcap
-- libunwind
+- libevent: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libevent), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libevent.svg"></a>
+- libpcap: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libpcap), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libpcap.svg"></a>
+- libunwind: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libunwind), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libunwind.svg"></a>
