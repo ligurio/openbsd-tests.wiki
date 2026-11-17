@@ -35,6 +35,9 @@
 | libunwind | https://github.com/libunwind/libunwind | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libunwind.svg)](https://introspector.oss-fuzz.com/project-profile?project=libunwind) |
 | libcbor | https://github.com/PJK/libcbor | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libcbor.svg)](https://introspector.oss-fuzz.com/project-profile?project=libcbor)  |
 | pkgconf | https://github.com/pkgconf/pkgconf | Yes |  |
+| libsndio | https://github.com/ratchov/sndio | No | |
+
+See https://man.openbsd.org/intro.3
 
 ### Log
 
