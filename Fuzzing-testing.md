@@ -34,6 +34,7 @@
 - libevent: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libevent), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libevent.svg"></a>
 - libpcap: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libpcap), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libpcap.svg"></a>
 - libunwind: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libunwind), <img src="https://oss-fuzz-build-logs.storage.googleapis.com/badges/libunwind.svg"></a>
+- libcbor: [OSS Fuzz](https://introspector.oss-fuzz.com/project-profile?project=libcbor)
 
 ### Log
 
