@@ -42,5 +42,6 @@ See https://man.openbsd.org/intro.3
 ### Log
 
 - Unbound: https://github.com/google/oss-fuzz/pull/16562
-- https://github.com/NLnetLabs/unbound/issues/1554
+- Unbound: https://github.com/NLnetLabs/unbound/issues/1554
 - LibreSSL: https://github.com/google/oss-fuzz/pull/16570
+- Unbound: https://github.com/NLnetLabs/unbound/pull/1555
