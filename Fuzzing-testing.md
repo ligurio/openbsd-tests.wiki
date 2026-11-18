@@ -19,7 +19,7 @@
 | GDB | https://www.sourceware.org/gdb/current/ | No | — |
 | OpenSSH | https://github.com/openssh/openssh-portable | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/openssh.svg)](https://introspector.oss-fuzz.com/project-profile?project=openssh) |
 | Unbound | https://github.com/nlnetlabs/unbound | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/unbound.svg)](https://introspector.oss-fuzz.com/project-profile?project=unbound) |
-| Binutils | — | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/binutils.svg)](https://introspector.oss-fuzz.com/project-profile?project=binutils) |
+| Binutils | https://sourceware.org/git/binutils-gdb.git | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/binutils.svg)](https://introspector.oss-fuzz.com/project-profile?project=binutils) |
 | libfido2 | https://github.com/yubico/libfido2 | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libfido2.svg)](https://introspector.oss-fuzz.com/project-profile?project=libfido2) |
 | zlib | https://github.com/madler/zlib | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/zlib.svg)](https://introspector.oss-fuzz.com/project-profile?project=zlib) |
 | LibreSSL | https://github.com/libressl/openbsd | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libressl.svg)](https://introspector.oss-fuzz.com/project-profile?project=libressl) |
