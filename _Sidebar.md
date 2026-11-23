@@ -4,7 +4,7 @@
 
 [[[https://www.openbsd.org/art/puffy/puf200X172.gif|alt="OpenBSD Logo"]]](https://openbsd.org/)
 
-* [Static analysis](wiki/static-analysis)
+* [Static analysis](wiki/Static-analysis)
 * [API/ABI changes](wiki/ABI)
 * [Resource leaks](wiki/Resource-leaks)
 * Infrastructure
