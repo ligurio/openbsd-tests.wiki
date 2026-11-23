@@ -1,14 +1,42 @@
+- OpenSMTPD, [![Coverity Scan analysis](https://scan.coverity.com/projects/278/badge.svg)](https://scan.coverity.com/projects/opensmtpd-opensmtpd)
+- OpenBSD Userspace, https://scan.coverity.com/projects/openbsd-userland
+- OpenBSD Kernel, https://scan.coverity.com/projects/openbsd-kernel
+- GCC, https://scan.coverity.com/projects/gcc
+- Perl, https://scan.coverity.com/projects/perl5
+- NSD, https://scan.coverity.com/projects/nlnetlabs-nsd
+- GDB, https://scan.coverity.com/projects/gdb
+- Bitutils, https://scan.coverity.com/projects/binutils-gdb
+- OpenSSH, https://scan.coverity.com/projects/openssh-portable
+- Unbound, https://scan.coverity.com/projects/unbound
+- libfido2, https://scan.coverity.com/projects/libfido2
+- zlib
+- libressl, https://scan.coverity.com/projects/libressl-portable-portable
+- tmux, 
+- rpki-client, https://scan.coverity.com/projects/rpki-client
+- libexpat (no Coverity), https://scan.coverity.com/projects/libexpat-libexpat
+- libedit
+- libcurses
+- libevent, https://scan.coverity.com/projects/libevent
+- libpcap, https://scan.coverity.com/projects/the-tcpdump-group-libpcap
+- libunwind, https://scan.coverity.com/projects/libunwind
+- libcbor
+- pkgconf, https://scan.coverity.com/projects/pkgconf-pkgconf
+- libsndio
+
 These static analyzers used in OpenBSD:
 
 - C:
   - GCC (```CFLAGS+= -Wall -Werror``` enabled by default)
-  - Coverity, [fixes](http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4)
-    - https://scan.coverity.com/projects/openbsd-userland
-    - https://scan.coverity.com/projects/openbsd-kernel
-  - scan-build (clang), [fixes](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b)
-  - cppcheck, [fixes](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b)
-  - Coccinelle, [fixes](http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b)
-  - Splint [fixes](https://marc.info/?l=openbsd-tech&w=2&r=1&s=splint&q=b)
+  - Coverity
+    - http://marc.info/?l=openbsd-cvs&r=1&s=coverity&q=b&w=4
+  - scan-build (clang)
+    - http://marc.info/?l=openbsd-cvs&w=4&r=1&s=clang&q=b
+  - cppcheck
+    - http://marc.info/?l=openbsd-cvs&w=4&r=1&s=cppcheck&q=b
+  - Coccinelle
+    - http://marc.info/?l=openbsd-cvs&w=4&r=1&s=Coccinelle&q=b
+  - Splint
+    - https://marc.info/?l=openbsd-tech&w=2&r=1&s=splint&q=b
   - FlexLint?
   - PVS Studio? (Discussion: https://marc.info/?l=openbsd-misc&m=153824260611795&w=2)
 - Shell:
