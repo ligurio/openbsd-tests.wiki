@@ -41,7 +41,10 @@ See https://man.openbsd.org/intro.3
 
 ### Log
 
+2026 Nov
+
 - Unbound: https://github.com/google/oss-fuzz/pull/16562
 - Unbound: https://github.com/NLnetLabs/unbound/issues/1554
 - LibreSSL: https://github.com/google/oss-fuzz/pull/16570
 - Unbound: https://github.com/NLnetLabs/unbound/pull/1555
+- OpenSMTPD: https://github.com/OpenSMTPD/OpenSMTPD/issues/1324
