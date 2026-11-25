@@ -8,7 +8,7 @@
 
 ### OpenBSD Userspace Components
 
-| Name | Source | Fuzzing | OSS Fuzz / Fuzz Introspector |
+| Name | Upstream | Fuzzing | OSS Fuzz / Fuzz Introspector |
 |---|---|---|---|
 | GCC | — | No | — |
 | Awk | https://github.com/onetrueawk/awk | No | — |
