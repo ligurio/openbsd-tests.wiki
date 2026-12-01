@@ -51,4 +51,5 @@ See https://man.openbsd.org/intro.3
 
 2026 Dec
 
-- 
+- tmux: https://github.com/tmux/tmux/pull/5948
+- tmux: https://github.com/google/oss-fuzz/pull/16723
