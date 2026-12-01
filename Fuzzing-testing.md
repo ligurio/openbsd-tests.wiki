@@ -48,3 +48,7 @@ See https://man.openbsd.org/intro.3
 - LibreSSL: https://github.com/google/oss-fuzz/pull/16570
 - Unbound: https://github.com/NLnetLabs/unbound/pull/1555
 - OpenSMTPD: https://github.com/OpenSMTPD/OpenSMTPD/issues/1324
+
+2026 Dec
+
+- 
