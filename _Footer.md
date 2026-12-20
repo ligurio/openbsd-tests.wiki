@@ -1,1 +1,1 @@
-[[Project OpenBSD Now!](https://bronevichok.ru/openbsdnow/)] [[OpenBSD Now! in Twitter](https://twitter.com/openbsdnow)] [[OpenBSD Now! in Mastodon](https://bsd.network/@openbsdnow)]
+[[OpenBSD Now! in X](https://x.com/openbsdnow)] [[OpenBSD Now! in Mastodon](https://bsd.network/@openbsdnow)]
