@@ -91,3 +91,4 @@ See https://man.openbsd.org/intro.3
 - tmux: https://github.com/google/oss-fuzz/pull/16723
 - openssh: https://github.com/google/oss-fuzz/pull/16726
 - openssh: https://github.com/openssh/openssh-portable/pull/750
+- flex: https://github.com/google/oss-fuzz/pull/16849
