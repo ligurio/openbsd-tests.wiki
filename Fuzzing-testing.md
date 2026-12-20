@@ -10,12 +10,12 @@
 
 | Name | Upstream | Fuzzing | OSS Fuzz / Fuzz Introspector |
 |---|---|---|---|
-| GCC | — | No | — |
+| GCC | https://gcc.gnu.org/ | No | — |
 | Awk | https://github.com/onetrueawk/awk | No | — |
-| X.org | — | No | — |
-| LLVM/Clang | — | No | — |
+| X.org | https://x.org/ | No | — |
+| LLVM/Clang | https://github.com/llvm/llvm-project | No | — |
 | Perl | https://github.com/Perl/perl5 | No | — |
-| NSD | https://github.com/nlnetlabs/nsd | No | — |
+| NSD | https://github.com/NLnetLabs/nsd | No | — |
 | GDB | https://www.sourceware.org/gdb/current/ | No | — |
 | OpenSSH | https://github.com/openssh/openssh-portable | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/openssh.svg)](https://introspector.oss-fuzz.com/project-profile?project=openssh) |
 | Unbound | https://github.com/nlnetlabs/unbound | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/unbound.svg)](https://introspector.oss-fuzz.com/project-profile?project=unbound) |
@@ -28,14 +28,50 @@
 | rpki-client | https://github.com/rpki-client/rpki-client-openbsd | No | — |
 | OpenSMTPD | https://github.com/opensmtpd/opensmtpd | No | — |
 | libexpat | https://github.com/libexpat/libexpat | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/expat.svg)](https://introspector.oss-fuzz.com/project-profile?project=expat) |
-| libedit | — | — | — |
-| libcurses | — | — | — |
+| libedit | https://github.com/NetBSD/src/tree/trunk/lib/libedit | — | — |
+| ncurses | https://invisible-island.net/ncurses/ | — | — |
 | libevent | https://github.com/libevent/libevent | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libevent.svg)](https://introspector.oss-fuzz.com/project-profile?project=libevent) |
 | libpcap | https://github.com/the-tcpdump-group/libpcap | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libpcap.svg)](https://introspector.oss-fuzz.com/project-profile?project=libpcap) |
-| libunwind | https://github.com/libunwind/libunwind | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libunwind.svg)](https://introspector.oss-fuzz.com/project-profile?project=libunwind) |
-| libcbor | https://github.com/PJK/libcbor | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libcbor.svg)](https://introspector.oss-fuzz.com/project-profile?project=libcbor)  |
-| pkgconf | https://github.com/pkgconf/pkgconf | Yes |  |
-| libsndio | https://github.com/ratchov/sndio | No | |
+| libunwind (LLVM) | https://github.com/llvm/llvm-project | — | — |
+| libcbor | https://github.com/PJK/libcbor | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/libcbor.svg)](https://introspector.oss-fuzz.com/project-profile?project=libcbor) |
+| pkgconf | https://github.com/pkgconf/pkgconf | Yes | — |
+| libsndio | https://github.com/ratchov/sndio | No | — |
+| Flex | https://github.com/westes/flex | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/flex.svg)](https://introspector.oss-fuzz.com/project-profile?project=flex) |
+| BIND utilities (`dig`, `host`, `nslookup`) | https://gitlab.isc.org/isc-projects/bind9 | Yes | [![Fuzz Introspector](https://oss-fuzz-build-logs.storage.googleapis.com/badges/bind9.svg)](https://introspector.oss-fuzz.com/project-profile?project=bind9) |
+| tcpdump | https://github.com/the-tcpdump-group/tcpdump | — | — |
+| GNU Readline | https://www.gnu.org/software/readline/ | — | — |
+| GNU Texinfo | https://www.gnu.org/software/texinfo/ | — | — |
+| GNU CVS | https://savannah.nongnu.org/projects/cvs | — | — |
+| less | https://github.com/gwsw/less | — | — |
+| unifdef | https://dotat.at/prog/unifdef/ | — | — |
+| libelf (elftoolchain) | https://github.com/elftoolchain/elftoolchain | — | — |
+| tzcode/tzdata (`zic`, `zdump`) | https://github.com/eggert/tz | — | — |
+| OpenNTPD | https://github.com/openntpd-portable/openntpd-portable | — | — |
+| OpenBGPD/OpenOSPFD | https://github.com/openbgpd/openbgpd-portable | — | — |
+| OpenIKED | https://github.com/openiked/openiked-portable | — | — |
+| openrsync | https://github.com/kristapsdz/openrsync | — | — |
+
+#### Legacy / strongly forked imports
+
+| Name | Upstream | Fuzzing | OSS Fuzz / Fuzz Introspector |
+|---|---|---|---|
+| nvi (`vi`) | — | — | — |
+| yacc / byacc | https://invisible-island.net/byacc/ | — | — |
+| mkhybrid / mkisofs | https://sourceforge.net/projects/cdrtools/ | — | — |
+| patch | — | — | — |
+| units | — | — | — |
+| indent | — | — | — |
+| mg | — | — | — |
+| BSD grep | https://github.com/freebsd/freebsd-src/tree/main/usr.bin/grep | — | — |
+| ISC DHCP (`dhcpd`, `dhcrelay`) | https://gitlab.isc.org/isc-projects/dhcp | — | — |
+| Vixie cron | https://github.com/vixie/cron | — | — |
+| pppd | https://github.com/ppp-project/ppp | — | — |
+| npppd | — | — | — |
+| mopd | — | — | — |
+| mrouted | — | — | — |
+| libkeynote | — | — | — |
+| libexecinfo | https://github.com/NetBSD/src/tree/trunk/lib/libexecinfo | — | — |
+| libossaudio | https://github.com/NetBSD/src/tree/trunk/lib/libossaudio | — | — |
 
 See https://man.openbsd.org/intro.3
 
